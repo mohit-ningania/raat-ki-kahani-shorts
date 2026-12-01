@@ -1,0 +1,18 @@
+{
+  "title": "Phone ka default editor",
+  "series": "Galti mat karna",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 46.4 s",
+  "shots": [
+    { "id": "open",   "t": [0.0, 3.14],   "set": "room", "image": "Night room: gallery grid on the wall screen, giant hourglass starts running; '2 GHANTE?' pill gets a red X on 'mat'" },
+    { "id": "edit",   "t": [3.14, 10.12], "set": "room", "image": "Creator on a stool records a selfie, then the wall screen becomes the editor: cut (scissors), ZOOM 400%, red GALAT JAGAH cut with X, UNDO, PHIR SE" },
+    { "id": "hour",   "t": [10.12, 13.69],"set": "room", "image": "Hourglass half empty with a 1 GHANTA pill; screen shows tiny cuts and a 50% bar on 'aadhi'" },
+    { "id": "caps",   "t": [13.69, 16.41],"set": "room", "image": "CAPTIONS? bubble, red 0% on 'shuru'; screen shows an empty caption track" },
+    { "id": "sleep",  "t": [16.41, 19.08],"set": "room", "image": "2 GHANTE! pill by the empty hourglass, dull REEL READY export; creator falls asleep on the desk, zzz" },
+    { "id": "flat",   "t": [19.08, 24.21],"set": "room", "image": "FEEL? bubble, heartbeat monitor goes FLAT; an ENERGY battery drains, green motes fly into the cluttered timeline" },
+    { "id": "import", "t": [24.21, 29.6], "set": "app",  "image": "Giant ShifuCut phone: RAW VIDEO card flies into UPLOAD, caption style TRENDING picked on 'chuno', HO GAYA on 'ho gaya'" },
+    { "id": "auto",   "t": [29.6, 32.87], "set": "app",  "image": "Timeline: KHAALI gaps snipped on 'Cuts', caption pills pop on 'captions', UMM blocks poof on 'gayab'" },
+    { "id": "bache",  "t": [32.87, 37.75],"set": "room", "image": "Hourglass full again with 2 GHANTE BACHE; creator records, REEL 1/2/3 cards pop on 'teen reels'" },
+    { "id": "kaam",   "t": [37.75, 41.64],"set": "room", "image": "TIMELINE pill stamped X on 'nahi', BOLNA tick on 'Bolna'; creator talks to the phone" },
+    { "id": "cta",    "t": [41.64, 46.45],"set": "room", "image": "SAVE bookmark on 'save'; camera rises to the neon 2GHANTE that flicks on at 45.20" }
+  ]
+}

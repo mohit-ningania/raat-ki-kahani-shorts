@@ -32,6 +32,7 @@ Each video is a folder under `videos/<slug>/`:
 | 12 | 10 retakes ka jaal | `videos/das-retake` | RETAKE |
 | 13 | Bina captions ke post | `videos/bina-captions` | CAPTION |
 | 14 | Pehle 3 second barbaad | `videos/pehle-teen-second` | HOOK |
+| 15 | Phone ka default editor | `videos/gallery-editor` | 2GHANTE |
 
 ## Music credit (required in every video description)
 
