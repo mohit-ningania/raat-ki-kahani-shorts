@@ -1,0 +1,20 @@
+{
+  "title": "31 December ki raat",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 52.7 s",
+  "shots": [
+    { "id": "open",      "t": [0.0, 5.45],   "set": "roof",  "image": "Countdown billboard 11:58, pull back to creator on NYE rooftop; red X on 'galti'" },
+    { "id": "diary",     "t": [5.45, 11.6],  "set": "desk",  "image": "Creator writing 2026 resolutions in a diary; NOTES card (8.57), STORY ring (10.6)" },
+    { "id": "never",     "t": [11.6, 13.62], "set": "desk",  "image": "'POSTED: 0' sign drops on the desk, creator slumps" },
+    { "id": "alag",      "t": [13.62, 15.8], "set": "roof",  "image": "Creator points up / cheers: is baar kuch alag" },
+    { "id": "tripod",    "t": [15.8, 19.32], "set": "roof",  "image": "Billboard flips to 11:59, creator mounts phone on tripod" },
+    { "id": "tees",      "t": [19.32, 21.4], "set": "roof",  "image": "0:30 stopwatch pops beside the creator" },
+    { "id": "talk",      "t": [21.4, 28.35], "set": "roof",  "image": "Creator talks to phone: '2026 KAISA?', SEEKHA, CHHOOTA bubbles, SCRIPT crossed, glowing heart" },
+    { "id": "import",    "t": [28.35, 32.5], "set": "app",   "image": "RAW CLIP card flies into giant ShifuCut phone; UMM/AAH/PAUSE cut at 'kat'" },
+    { "id": "caps",      "t": [32.5, 33.82], "set": "app",   "image": "Caption pills pop on the phone screen" },
+    { "id": "fireworks", "t": [33.82, 39.8], "set": "roof",  "image": "12:00, HAPPY 2027, fireworks; REEL 1 card goes LIVE at 38.55" },
+    { "id": "better",    "t": [39.8, 43.62], "set": "roof",  "image": "Diary crossed out (40.47) vs phone card POSTED (42.86)" },
+    { "id": "bas",       "t": [43.62, 47.1], "set": "roof",  "image": "Recap: stopwatch 0:30, push to billboard 11:59" },
+    { "id": "cta",       "t": [47.1, 52.48], "set": "roof",  "image": "Bookmark at 'save', big 2027 neon lights at 51.44 with fireworks" }
+  ]
+}

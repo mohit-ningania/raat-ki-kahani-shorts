@@ -1,0 +1,19 @@
+{
+  "title": "Mahine ki pehli taareekh",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 48.4 s",
+  "shots": [
+    { "id": "open",    "t": [0.0, 5.4],    "set": "room",   "image": "Giant tear-off calendar: NOVEMBER 30 rips away to DECEMBER 1; 'PICHHLE MAHINE JAISA' loop bubble; creator facepalms" },
+    { "id": "promise", "t": [5.4, 9.1],    "set": "room",   "image": "Creator promises, 'IS BAAR PAKKA!' bubble pops" },
+    { "id": "shift",   "t": [9.1, 13.1],   "set": "room",   "image": "The promise bubble slides off while calendar pages rip DEC->JAN->FEB->MAR; facepalm" },
+    { "id": "small",   "t": [13.1, 19.65], "set": "studio", "image": "NAYA PLAN poster lights; '30 DIN 30 REELS' shrinks; lines 1 TAAREEKH / 1 VIDEO / BAS EK." },
+    { "id": "record",  "t": [19.65, 25.8], "set": "studio", "image": "Creator talks to the tripod phone; ATAK GAYE? -> KOI BAAT NAHI; BOLTE RAHO!" },
+    { "id": "import",  "t": [25.8, 29.7],  "set": "app",    "image": "RAW VIDEO card flies into the giant ShifuCut phone; UMM/AAH blocks flash" },
+    { "id": "cut",     "t": [29.7, 32.95], "set": "app",    "image": "Fillers cut out, BOLO blocks close up; caption pills pop" },
+    { "id": "chai",    "t": [32.95, 35.15],"set": "room",   "image": "Chai cup close-up: steam stops, snowflake pops (chai thandi)" },
+    { "id": "posted",  "t": [35.15, 38.0], "set": "room",   "image": "Creator with phone; confetti burst, POSTED bubble, gold star on calendar 1, jump" },
+    { "id": "badi",    "t": [38.0, 41.6],  "set": "room",   "image": "'BADI SHURUAAT' slab crashes down and gets an X; 'PEHLI' badge pops" },
+    { "id": "ek",      "t": [41.6, 43.85], "set": "room",   "image": "Calendar tears MARCH 1 -> APRIL 1; 'VIDEO 1' card" },
+    { "id": "cta",     "t": [43.85, 48.32],"set": "room",   "image": "Creator points at viewer; SAVE bookmark; neon PEHLI flicks on" }
+  ]
+}

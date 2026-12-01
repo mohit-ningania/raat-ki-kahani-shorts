@@ -1,0 +1,18 @@
+{
+  "title": "Raat 10:10 ka 10-second rule",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 50.4 s",
+  "shots": [
+    { "id": "open",    "t": [0.0, 4.36],   "set": "night",  "image": "Night bedroom, big wall clock at 10:10 pings on 'das'; 10-second stopwatch with SIRF 10 SEC pops on 'second'" },
+    { "id": "dekhna",  "t": [4.36, 6.73],  "set": "night",  "image": "Creator thinks, yellow ? bubble" },
+    { "id": "pahaad",  "t": [6.73, 11.9],  "set": "fear",   "image": "A mountain flagged 1 MIN rises over the creator; LAMBI VIDEO and DARR signs; boom and shake on 'pahaad', creator cowers" },
+    { "id": "chhota",  "t": [11.9, 16.67], "set": "fear",   "image": "Mountain shrinks to a pebble labelled SIRF 10 SEC; BAHAANA? sign gets a red X on 'na bache'" },
+    { "id": "rule",    "t": [16.67, 22.36],"set": "studio", "image": "Stopwatch on the wall runs 0 to 10 s; pills EK LINE / EK BAAT / EK IDEA pop on their words" },
+    { "id": "atak",    "t": [22.36, 24.14],"set": "studio", "image": "ATAK...? bubble, then CHALEGA tick bubble, creator shrugs" },
+    { "id": "app",     "t": [24.14, 29.71],"set": "app",    "image": "10s clip card flies into the giant ShifuCut phone; caption pill; grey KHAALI part of the timeline cut out on 'kat'" },
+    { "id": "streak",  "t": [29.71, 36.67],"set": "studio", "image": "STREAK counter counts up to 30 on 'tees din'; stopwatch goes 0:10 -> 0:25 on 'zyada' -> 1:00 on 'ek minute'" },
+    { "id": "baad",    "t": [36.67, 42.42],"set": "fear",   "image": "Wall of 30 reels (DAY 1-30) pops in, 30 DIN = 30 REELS; DARR sign stamped with an X on 'darr nahi'" },
+    { "id": "outro",   "t": [42.42, 44.86],"set": "night",  "image": "Back to the 10:10 clock, stopwatch pops again on 'das second'" },
+    { "id": "cta",     "t": [44.86, 50.4], "set": "night",  "image": "Creator points at viewer, SAVE bookmark on 'save', neon 10SEC flicks on at the keyword" }
+  ]
+}

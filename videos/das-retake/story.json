@@ -1,0 +1,19 @@
+{
+  "title": "10 retakes ka jaal",
+  "series": "Galti mat karna",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 48.0 s",
+  "shots": [
+    { "id": "open",     "t": [0.0, 3.07],   "set": "stage",  "image": "Wobbling tower of 10 TAKE clapperboards in a teal film stage; slumped creator springs up and points" },
+    { "id": "count",    "t": [3.07, 7.55],  "set": "stage",  "image": "Back-wall RETAKE # counter flips 1 then 2; a red X stamps on each galti; facepalm" },
+    { "id": "thak",     "t": [7.55, 10.19], "set": "stage",  "image": "Counter 5, creator droops, zzz pops on 'thak'" },
+    { "id": "dasva",    "t": [10.19, 13.54],"set": "stage",  "image": "Counter 10; monitor shows a blurred '?' face, YEH KAUN? bubble on 'pehchaan'" },
+    { "id": "conf",     "t": [13.54, 17.18],"set": "stage",  "image": "CONFIDENCE meter loses a bar per beat, red down-arrow on 'girta', creator cowers" },
+    { "id": "collapse", "t": [17.18, 21.31],"set": "stage",  "image": "Creator pushes the stack on 'ek' (18.23): ten clappers scatter, one glowing TAKE 1 with a halo rises; cheer on 'ruke'" },
+    { "id": "dobara",   "t": [21.31, 26.71],"set": "corner", "image": "Recording corner: LINE 3 x bubble, then the re-said LINE 3 tick, AAGE arrow; REC ON sign and the OFF switch stamped X on 'band'" },
+    { "id": "import",   "t": [26.71, 29.49],"set": "app",    "image": "Long RAW TAKE film strip flies into the giant teal ShifuCut phone" },
+    { "id": "cut",      "t": [29.49, 36.21],"set": "app",    "image": "Timeline L1 L2 [LINE 3 x] L3 [UMM] L4 [PAUSE]: wrong line cut on 'kaat', UMM/PAUSE cut on 'gayab', gaps close" },
+    { "id": "reel",     "t": [36.21, 40.35],"set": "app",    "image": "Phone shows FINAL REEL; dull 10 RETAKES pile < glowing 1 TAKE on 'behtar'" },
+    { "id": "tum",      "t": [40.35, 43.29],"set": "stage",  "image": "Brighter stage, monitor now shows a happy face (YEH TUM HO); creator arms up on 'thake hue nahi'" },
+    { "id": "cta",      "t": [43.29, 48.0], "set": "stage",  "image": "SAVE bookmark on 'save'; pink neon RETAKE flicks on at 46.55" }
+  ]
+}

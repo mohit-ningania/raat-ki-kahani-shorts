@@ -1,0 +1,20 @@
+{
+  "title": "Pehla take delete mat karna",
+  "series": "Galti mat karna",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 49.9 s",
+  "shots": [
+    { "id": "open",    "t": [0.0, 3.3],    "set": "trash",  "image": "TAKE 1 card drifting into a giant glowing DELETE bin; creator throws a stop hand at 'mat' 2.3" },
+    { "id": "record",  "t": [3.3, 6.6],    "set": "studio", "image": "Creator recording to phone on tripod, REC light on at 'record' 5.47" },
+    { "id": "atak",    "t": [6.6, 9.9],    "set": "studio", "image": "ATAK...? bubble at 7.32, facepalm, red DELETE x bubble at 9.12 then poof" },
+    { "id": "pile",    "t": [9.9, 12.52],  "set": "trash",  "image": "TAKE 2/3/4 drop into the bin on doosra/teesra/chautha with ember bursts" },
+    { "id": "energy",  "t": [12.52, 15.49],"set": "studio", "image": "ENERGY meter: bars for take 1-4 pop and shrink, take 4 flickers on 'kam', creator cowers" },
+    { "id": "sach",    "t": [15.49, 19.8], "set": "trash",  "image": "TAKE 1 rises out of the bin with a gold halo on 'pehle take'; ASLI ENERGY battery fills on 'energy'" },
+    { "id": "problem", "t": [19.8, 24.93], "set": "app",    "image": "GALTIYAN = EDITING KI PROBLEM signs; TUMHARI PROBLEM? gets an X on 'nahi'" },
+    { "id": "rakho",   "t": [24.93, 27.27],"set": "trash",  "image": "Creator holds TAKE 1 up, cheers on 'poora'" },
+    { "id": "import",  "t": [27.27, 29.41],"set": "app",    "image": "TAKE 1 card flies into the giant ShifuCut phone (lands 29.02)" },
+    { "id": "cut",     "t": [29.41, 34.02],"set": "app",    "image": "One-take timeline: ATKA/UMM/AAH flash on their words, cut out on 'kat', take pieces close up" },
+    { "id": "asli",    "t": [34.02, 38.66],"set": "app",    "image": "Phone shows ASLI ENERGY; caption pills Saaf, / captions / ke saath pop" },
+    { "id": "yaad",    "t": [38.66, 44.91],"set": "trash",  "image": "Finger near red DELETE button, stops; TAKE 1 rises with halo, BEST TAKE ribbon on 'best' 43.66" },
+    { "id": "cta",     "t": [44.91, 50.0], "set": "trash",  "image": "Creator points at viewer, SAVE bookmark on 'save', neon TAKE1 flicks on at 48.85" }
+  ]
+}

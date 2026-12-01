@@ -1,0 +1,115 @@
+{
+  "title": "3 baje wale thoughts",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 50.8 s",
+  "shots": [
+    {
+      "id": "open",
+      "t": [
+        0.0,
+        4.2
+      ],
+      "set": "night",
+      "image": "Dark bedroom, red 3:00 alarm clock; creator asleep, a thought bubble with a glowing bulb pops above the bed, bulb starts to flicker"
+    },
+    {
+      "id": "soch",
+      "t": [
+        4.2,
+        6.75
+      ],
+      "set": "night",
+      "image": "SUBAH LIKH LUNGA note pops, creator smugly goes back to sleep, Zzz"
+    },
+    {
+      "id": "morning",
+      "t": [
+        6.75,
+        10.95
+      ],
+      "set": "morning",
+      "image": "Morning sun in the window, creator stretches; the bubble is empty (?) and poofs on 'Idea gaya'"
+    },
+    {
+      "id": "rule",
+      "t": [
+        10.95,
+        14.05
+      ],
+      "set": "night",
+      "image": "Yellow board '3 BAJE WALA RULE' slams in with a boom"
+    },
+    {
+      "id": "donts",
+      "t": [
+        14.05,
+        17.85
+      ],
+      "set": "night",
+      "image": "Bulb back on; red X stamps on the bedside lamp and on the notebook at the desk"
+    },
+    {
+      "id": "record",
+      "t": [
+        17.85,
+        26.5
+      ],
+      "set": "night",
+      "image": "Creator holds the phone up, REC badge and live waveform; NEEND MEIN / ATAK KE / UMM bubbles; KOI FARAK NAHI tick"
+    },
+    {
+      "id": "import",
+      "t": [
+        26.5,
+        29.85
+      ],
+      "set": "app",
+      "image": "3:02 AM voice clip flies into the giant ShifuCut phone"
+    },
+    {
+      "id": "cut",
+      "t": [
+        29.85,
+        34.7
+      ],
+      "set": "app",
+      "image": "UMM / PAUSE / UMM blocks flash and get cut, IDEA blocks close up"
+    },
+    {
+      "id": "caps",
+      "t": [
+        34.7,
+        36.2
+      ],
+      "set": "app",
+      "image": "Caption pills: 'Raat teen baje / wala IDEA / ab REEL hai'"
+    },
+    {
+      "id": "khayal",
+      "t": [
+        36.2,
+        42.6
+      ],
+      "set": "morning",
+      "image": "The glowing bulb bubble drifts over to the breakfast tray and turns into a SUBAH KI REEL card"
+    },
+    {
+      "id": "contrast",
+      "t": [
+        42.6,
+        45.45
+      ],
+      "set": "morning",
+      "image": "Tags '3 AM: IDEA' and 'SUBAH: REEL'"
+    },
+    {
+      "id": "cta",
+      "t": [
+        45.45,
+        51.0
+      ],
+      "set": "night",
+      "image": "SAVE bookmark, then neon 3AM sign flicks on"
+    }
+  ]
+}

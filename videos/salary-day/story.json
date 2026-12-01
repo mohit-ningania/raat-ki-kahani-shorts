@@ -1,0 +1,20 @@
+{
+  "title": "Salary day",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 50.9 s",
+  "shots": [
+    { "id": "open",     "t": [0.0, 4.45],   "set": "flat", "image": "SALARY CREDITED bank SMS pops on the wall; a 5,000 bundle drifts from the creator to the editor and freezes on 'dekh lo' as the creator throws a stop hand" },
+    { "id": "mahine",   "t": [4.45, 6.5],   "set": "flat", "image": "Wall calendar flips JAN, FEB, MAR...; creator shrugs, editor smug" },
+    { "id": "paise",    "t": [6.5, 9.6],    "set": "flat", "image": "Ten 500 notes fly out of the night window on 'paise jaate'; a reel card gets a red LATE tag on 'late'" },
+    { "id": "kal",      "t": [9.6, 14.2],   "set": "flat", "image": "Editor: KAL PAKKA! bubble; calendar pages keep tearing off, always KAL; creator slumps" },
+    { "id": "socho",    "t": [14.2, 19.0],  "set": "flat", "image": "Thought bubble with ?, bulb lights up on 'khud ho jaaye'" },
+    { "id": "cut",      "t": [19.0, 24.8],  "set": "app",  "image": "RAW card flies into the giant ShifuCut phone; timeline UMM/AAH/RETAKE flash on their words and are cut out on 'kaat'" },
+    { "id": "captions", "t": [24.8, 26.6],  "set": "app",  "image": "Reel on the phone, caption pills pop" },
+    { "id": "post",     "t": [26.6, 28.8],  "set": "app",  "image": "Green check on 'check', POST button glows on 'post'" },
+    { "id": "price",    "t": [28.8, 35.95],  "set": "app",  "image": "Price tag PLANS FROM $13.49/mo pops on the amount; 'launch price, may change' note on 'badal'" },
+    { "id": "bachat",   "t": [35.95, 39.7],  "set": "app",  "image": "Balance PAISA vs WAQT tips to WAQT on 'waqt'" },
+    { "id": "aajkal",   "t": [39.7, 43.0],  "set": "flat", "image": "AAJ (POST check) card glows, KAL card stamped X on 'kal nahi'" },
+    { "id": "stop",     "t": [43.0, 46.0],  "set": "flat", "image": "Notes fly toward the window again; creator stops them mid-air on 'paanch hazaar se pehle', they fly back on 'khud try karo'" },
+    { "id": "cta",      "t": [46.0, 51.2],  "set": "flat", "image": "SAVE bookmark on 'save', neon SALARY flicks on at the keyword" }
+  ]
+}

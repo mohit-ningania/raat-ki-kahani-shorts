@@ -1,0 +1,20 @@
+{
+  "title": "Exam khatam hone wali raat",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 47.5 s",
+  "shots": [
+    { "id": "open",    "t": [0.0, 3.6],   "set": "study", "image": "Open books on the desk with a page flipping; creator stretches, then cheers" },
+    { "id": "chart",   "t": [3.6, 9.85],  "set": "study", "image": "Wall chart: FREE TIME bar shoots up, POSTING bar a red sliver" },
+    { "id": "tv",      "t": [9.85, 11.55], "set": "study", "image": "Creator slumped on a beanbag, TV shows 'Netflix 3 HRS' (plain text), clock racing" },
+    { "id": "sleep",   "t": [11.55, 13.65], "set": "study", "image": "Creator asleep in bed with Zzz; holiday calendar counts 30 -> 0, X stamp" },
+    { "id": "books",   "t": [13.65, 17.45], "set": "study", "image": "Creator points; at 'band' the three books slam shut and hop" },
+    { "id": "talk",    "t": [17.45, 24.2], "set": "study", "image": "Creator talks to tripod phone; DAS MINUTE timer counts down; KYA PADHA? / SABSE MUSHKIL? / KAUNSA TRICK? cards pop" },
+    { "id": "junior",  "t": [24.2, 27.4],  "set": "study", "image": "Creator explains to a smaller junior who goes from confused to cheering" },
+    { "id": "import",  "t": [27.4, 30.7],  "set": "app",   "image": "10 MIN RAW TALK card flies into the giant ShifuCut phone; UMM/AAH/PAUSE blocks get cut" },
+    { "id": "notes",   "t": [30.7, 33.2],  "set": "app",   "image": "Phone shows lined EXAM NOTES; highlighted note-style captions pop" },
+    { "id": "reels",   "t": [33.2, 37.6],  "set": "app",   "image": "Three reels rise out of the talk timeline" },
+    { "id": "switch",  "t": [37.6, 39.85], "set": "study", "image": "Sign flips EXAM KHATAM -> CONTENT SHURU with sparkle burst" },
+    { "id": "bas",     "t": [39.85, 42.7], "set": "study", "image": "Creator with phone, DAS MINUTE timer" },
+    { "id": "cta",     "t": [42.7, 47.52], "set": "study", "image": "SAVE bookmark, then neon EXAM sign flicks on" }
+  ]
+}

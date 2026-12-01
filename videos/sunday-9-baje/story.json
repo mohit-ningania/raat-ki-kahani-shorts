@@ -1,0 +1,19 @@
+{
+  "title": "Sunday raat ka 9 baje wala rule",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 48.6 s, approved over the 40 s cap by the owner",
+  "shots": [
+    { "id": "open",    "t": [0.0, 3.6],   "set": "night",  "image": "Clock 9:00 glowing; creator sleepy on bed grabs phone off the bedside table", "camera": "creep on clock, fast re-frame to bed at 1.45", "sfx": "tick 0.14, pop 2.36" },
+    { "id": "plan",    "t": [3.6, 11.28], "set": "night",  "image": "Wall calendar MON-SUN: Monday glows, plan note pins, 7 ticks, WED crossed, note vanishes", "camera": "wide on calendar, push to creator 6.45, swing to WED 9.3, pull back 10.45", "sfx": "click 4.43, pop 5.36, sparkle 7.65, thud 9.93, poof 10.54" },
+    { "id": "pending", "t": [11.28, 15.2], "set": "night", "image": "Creator slumped on desk chair, laptop EDITING... PENDING, mood cloud, REELS: 0 sign drops", "camera": "laptop, face + cloud 13.0, reveal 14.15", "sfx": "thud 14.31 (hero), fail 14.45" },
+    { "id": "rule",    "t": [15.2, 19.3], "set": "studio", "image": "THE RULE poster lights up; lines SUNDAY 9 PM / 3 RAW TAKES / 1 BAAR BINA RUKE; take cards pop", "camera": "wide low, push to poster 16.85", "sfx": "whoosh 15.0, boom 15.29, pop 18.17, pop 18.8" },
+    { "id": "record",  "t": [19.3, 25.0], "set": "studio", "image": "Creator talking to phone on tripod + ring light; GALTI bubble -> tick, UMM bubble -> tick", "camera": "side orbit, re-frame on each bubble", "sfx": "shutter 19.3, bubble 21.46, bubble 23.4" },
+    { "id": "import",  "t": [25.0, 28.45], "set": "app",   "image": "Giant ShifuCut phone; three take cards fly into it", "camera": "wide low, push to phone 26.6", "sfx": "whoosh 24.95, pops on landings" },
+    { "id": "cut",     "t": [28.45, 32.1], "set": "app",   "image": "Timeline strip: UMM, AAH, RETAKE blocks flash, then all cut out and the takes close up", "camera": "close on strip", "sfx": "snip 31.21, poof 31.25" },
+    { "id": "caps",    "t": [32.1, 33.97], "set": "app",   "image": "Caption pills pop on the phone screen, sparkle", "camera": "push on screen", "sfx": "sparkle 33.64" },
+    { "id": "morning", "t": [33.97, 37.45], "set": "morning", "image": "Monday sunrise bedroom, clock 7:00, creator stretches, three reels stack above the phone", "camera": "wide, push up to stack 35.9", "sfx": "bell 34.0, ding 36.8" },
+    { "id": "nowait",  "t": [37.45, 40.84], "set": "app",  "image": "Empty editor chair + spinning clock: X stamp; whip pan to messy timeline: X stamp; creator facepalm then smug", "camera": "left set, whip pan 38.85", "sfx": "whoosh 37.4, punch 38.16, swoosh 38.85, punch 40.36" },
+    { "id": "bas",     "t": [40.84, 43.92], "set": "night", "image": "Clock 9:00 again, creator with phone, three take cards", "camera": "clock, re-frame 42.4", "sfx": "click 42.04, pop 42.95" },
+    { "id": "cta",     "t": [43.92, 48.62], "set": "night", "image": "Creator points at viewer, bookmark icon at save, neon SUNDAY sign flicks on", "camera": "creep, tilt up to neon 47.1", "sfx": "pop 44.51, hit 47.35 (hero)" }
+  ]
+}

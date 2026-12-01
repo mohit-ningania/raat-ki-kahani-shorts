@@ -1,0 +1,12 @@
+# third-party audio: fetched by tools/fetch_audio.sh, not re-hosted
+videos/*/audio/*.wav
+videos/*/audio/music.mp3
+videos/*/assets/_incoming/
+
+# build and review artefacts
+videos/*/.build/
+videos/*/out/snaps/
+videos/*/out/review/
+videos/*/out/*.jpg
+tools/queue.txt
+.DS_Store

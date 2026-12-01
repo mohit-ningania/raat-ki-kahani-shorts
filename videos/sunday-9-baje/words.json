@@ -1,0 +1,587 @@
+[
+ {
+  "text": "Sunday",
+  "start": 0.14,
+  "end": 0.47
+ },
+ {
+  "text": "raat",
+  "start": 0.47,
+  "end": 0.78
+ },
+ {
+  "text": "nau",
+  "start": 0.78,
+  "end": 1.174
+ },
+ {
+  "text": "baje,",
+  "start": 1.174,
+  "end": 1.568
+ },
+ {
+  "text": "phone",
+  "start": 1.568,
+  "end": 1.962
+ },
+ {
+  "text": "uthaye",
+  "start": 1.962,
+  "end": 2.356
+ },
+ {
+  "text": "bina",
+  "start": 2.356,
+  "end": 2.75
+ },
+ {
+  "text": "mat",
+  "start": 2.75,
+  "end": 2.98
+ },
+ {
+  "text": "sona.",
+  "start": 2.98,
+  "end": 3.6
+ },
+ {
+  "text": "Kyunki",
+  "start": 3.68,
+  "end": 4.06
+ },
+ {
+  "text": "har",
+  "start": 4.14,
+  "end": 4.43
+ },
+ {
+  "text": "Monday",
+  "start": 4.43,
+  "end": 4.88
+ },
+ {
+  "text": "tum",
+  "start": 4.88,
+  "end": 4.94
+ },
+ {
+  "text": "ek",
+  "start": 5.1,
+  "end": 5.23
+ },
+ {
+  "text": "hi",
+  "start": 5.23,
+  "end": 5.36
+ },
+ {
+  "text": "plan",
+  "start": 5.36,
+  "end": 5.56
+ },
+ {
+  "text": "banate",
+  "start": 5.56,
+  "end": 6.04
+ },
+ {
+  "text": "ho.",
+  "start": 6.04,
+  "end": 6.4
+ },
+ {
+  "text": "Is",
+  "start": 6.54,
+  "end": 6.7
+ },
+ {
+  "text": "hafte",
+  "start": 6.7,
+  "end": 7.19
+ },
+ {
+  "text": "pakka,",
+  "start": 7.2,
+  "end": 7.65
+ },
+ {
+  "text": "roz",
+  "start": 7.65,
+  "end": 8.088
+ },
+ {
+  "text": "ek",
+  "start": 8.088,
+  "end": 8.526
+ },
+ {
+  "text": "reel.",
+  "start": 8.526,
+  "end": 8.964
+ },
+ {
+  "text": "Aur",
+  "start": 8.964,
+  "end": 9.402
+ },
+ {
+  "text": "Wednesday",
+  "start": 9.402,
+  "end": 9.84
+ },
+ {
+  "text": "tak",
+  "start": 9.93,
+  "end": 10.12
+ },
+ {
+  "text": "plan",
+  "start": 10.2,
+  "end": 10.49
+ },
+ {
+  "text": "gayab.",
+  "start": 10.54,
+  "end": 11.28
+ },
+ {
+  "text": "Editing",
+  "start": 11.28,
+  "end": 11.92
+ },
+ {
+  "text": "pending,",
+  "start": 11.92,
+  "end": 12.6
+ },
+ {
+  "text": "mood",
+  "start": 13.08,
+  "end": 13.11
+ },
+ {
+  "text": "off,",
+  "start": 13.11,
+  "end": 13.52
+ },
+ {
+  "text": "reels",
+  "start": 13.64,
+  "end": 14.02
+ },
+ {
+  "text": "zero.",
+  "start": 14.31,
+  "end": 15.1
+ },
+ {
+  "text": "Toh",
+  "start": 15.26,
+  "end": 15.29
+ },
+ {
+  "text": "rule",
+  "start": 15.29,
+  "end": 15.62
+ },
+ {
+  "text": "simple",
+  "start": 15.62,
+  "end": 16.11
+ },
+ {
+  "text": "hai.",
+  "start": 16.11,
+  "end": 16.41
+ },
+ {
+  "text": "Sunday",
+  "start": 16.95,
+  "end": 17.03
+ },
+ {
+  "text": "raat",
+  "start": 17.03,
+  "end": 17.36
+ },
+ {
+  "text": "nau",
+  "start": 17.36,
+  "end": 17.765
+ },
+ {
+  "text": "baje,",
+  "start": 17.765,
+  "end": 18.17
+ },
+ {
+  "text": "teen",
+  "start": 18.17,
+  "end": 18.39
+ },
+ {
+  "text": "raw",
+  "start": 18.39,
+  "end": 18.91
+ },
+ {
+  "text": "takes.",
+  "start": 18.91,
+  "end": 19.285
+ },
+ {
+  "text": "Ek",
+  "start": 19.285,
+  "end": 19.66
+ },
+ {
+  "text": "baar",
+  "start": 19.7,
+  "end": 20.02
+ },
+ {
+  "text": "mein,",
+  "start": 20.02,
+  "end": 20.24
+ },
+ {
+  "text": "bina",
+  "start": 20.24,
+  "end": 20.7
+ },
+ {
+  "text": "ruke.",
+  "start": 20.7,
+  "end": 21.26
+ },
+ {
+  "text": "Galti",
+  "start": 21.46,
+  "end": 21.86
+ },
+ {
+  "text": "hui?",
+  "start": 21.86,
+  "end": 22.24
+ },
+ {
+  "text": "Hone",
+  "start": 22.36,
+  "end": 22.74
+ },
+ {
+  "text": "do.",
+  "start": 23.03,
+  "end": 23.28
+ },
+ {
+  "text": "Umm",
+  "start": 23.4,
+  "end": 23.735
+ },
+ {
+  "text": "aaya?",
+  "start": 23.735,
+  "end": 24.07
+ },
+ {
+  "text": "Aane",
+  "start": 24.08,
+  "end": 24.5
+ },
+ {
+  "text": "do.",
+  "start": 24.5,
+  "end": 25.01
+ },
+ {
+  "text": "Phir",
+  "start": 25.11,
+  "end": 25.59
+ },
+ {
+  "text": "teeno",
+  "start": 25.59,
+  "end": 26.07
+ },
+ {
+  "text": "takes",
+  "start": 26.07,
+  "end": 26.55
+ },
+ {
+  "text": "ShifuCut",
+  "start": 26.65,
+  "end": 27.16
+ },
+ {
+  "text": "pe",
+  "start": 27.56,
+  "end": 27.79
+ },
+ {
+  "text": "daal",
+  "start": 27.79,
+  "end": 28.14
+ },
+ {
+  "text": "do.",
+  "start": 28.14,
+  "end": 28.6
+ },
+ {
+  "text": "Umm,",
+  "start": 28.6,
+  "end": 28.95
+ },
+ {
+  "text": "aah,",
+  "start": 28.95,
+  "end": 29.29
+ },
+ {
+  "text": "retakes,",
+  "start": 29.29,
+  "end": 30.56
+ },
+ {
+  "text": "sab",
+  "start": 30.56,
+  "end": 30.84
+ },
+ {
+  "text": "khud",
+  "start": 30.84,
+  "end": 31.21
+ },
+ {
+  "text": "kat",
+  "start": 31.21,
+  "end": 31.5
+ },
+ {
+  "text": "jaate",
+  "start": 31.5,
+  "end": 31.79
+ },
+ {
+  "text": "hain.",
+  "start": 31.79,
+  "end": 32.08
+ },
+ {
+  "text": "Captions",
+  "start": 32.22,
+  "end": 32.69
+ },
+ {
+  "text": "khud",
+  "start": 32.78,
+  "end": 33.1
+ },
+ {
+  "text": "lag",
+  "start": 33.1,
+  "end": 33.3
+ },
+ {
+  "text": "jaate",
+  "start": 33.32,
+  "end": 33.642
+ },
+ {
+  "text": "hain.",
+  "start": 33.642,
+  "end": 33.965
+ },
+ {
+  "text": "Aur",
+  "start": 33.965,
+  "end": 34.288
+ },
+ {
+  "text": "Monday",
+  "start": 34.288,
+  "end": 34.61
+ },
+ {
+  "text": "subah",
+  "start": 34.61,
+  "end": 35.02
+ },
+ {
+  "text": "tak...",
+  "start": 35.02,
+  "end": 35.38
+ },
+ {
+  "text": "hafte",
+  "start": 35.45,
+  "end": 35.87
+ },
+ {
+  "text": "ki",
+  "start": 35.88,
+  "end": 36.04
+ },
+ {
+  "text": "teen",
+  "start": 36.04,
+  "end": 36.38
+ },
+ {
+  "text": "reels",
+  "start": 36.38,
+  "end": 36.8
+ },
+ {
+  "text": "ready.",
+  "start": 36.8,
+  "end": 37.48
+ },
+ {
+  "text": "Na",
+  "start": 37.55,
+  "end": 37.75
+ },
+ {
+  "text": "editor",
+  "start": 37.76,
+  "end": 38.16
+ },
+ {
+  "text": "ka",
+  "start": 38.16,
+  "end": 38.48
+ },
+ {
+  "text": "wait,",
+  "start": 38.48,
+  "end": 38.8
+ },
+ {
+  "text": "na",
+  "start": 38.94,
+  "end": 38.98
+ },
+ {
+  "text": "timeline",
+  "start": 38.98,
+  "end": 39.71
+ },
+ {
+  "text": "ka",
+  "start": 39.71,
+  "end": 39.87
+ },
+ {
+  "text": "sar",
+  "start": 39.87,
+  "end": 40.357
+ },
+ {
+  "text": "dard.",
+  "start": 40.357,
+  "end": 40.843
+ },
+ {
+  "text": "Bas",
+  "start": 40.843,
+  "end": 41.33
+ },
+ {
+  "text": "Sunday,",
+  "start": 41.33,
+  "end": 42.04
+ },
+ {
+  "text": "nau",
+  "start": 42.04,
+  "end": 42.495
+ },
+ {
+  "text": "baje,",
+  "start": 42.495,
+  "end": 42.95
+ },
+ {
+  "text": "teen",
+  "start": 42.95,
+  "end": 43.31
+ },
+ {
+  "text": "takes.",
+  "start": 43.31,
+  "end": 43.92
+ },
+ {
+  "text": "Yeh",
+  "start": 43.92,
+  "end": 44.05
+ },
+ {
+  "text": "video",
+  "start": 44.09,
+  "end": 44.51
+ },
+ {
+  "text": "save",
+  "start": 44.51,
+  "end": 44.84
+ },
+ {
+  "text": "kar",
+  "start": 44.84,
+  "end": 44.96
+ },
+ {
+  "text": "lo",
+  "start": 44.96,
+  "end": 45.36
+ },
+ {
+  "text": "taaki",
+  "start": 45.36,
+  "end": 45.58
+ },
+ {
+  "text": "bhool",
+  "start": 45.64,
+  "end": 45.73
+ },
+ {
+  "text": "na",
+  "start": 45.84,
+  "end": 46.127
+ },
+ {
+  "text": "jao,",
+  "start": 46.127,
+  "end": 46.413
+ },
+ {
+  "text": "aur",
+  "start": 46.413,
+  "end": 46.7
+ },
+ {
+  "text": "comment",
+  "start": 46.7,
+  "end": 47.17
+ },
+ {
+  "text": "mein",
+  "start": 47.26,
+  "end": 47.34
+ },
+ {
+  "text": "SUNDAY",
+  "start": 47.35,
+  "end": 47.77
+ },
+ {
+  "text": "likho.",
+  "start": 47.77,
+  "end": 48.32
+ }
+]

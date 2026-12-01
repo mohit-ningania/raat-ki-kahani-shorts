@@ -1,0 +1,19 @@
+{
+  "title": "Monday subah 7 baje",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 50.5 s",
+  "shots": [
+    { "id": "alarm",      "t": [0.0, 4.2],    "set": "bedroom", "image": "Sunrise bedroom, 7:00 alarm clock bouncing with TRRRING!; sleepy creator slaps it off on 'band' 2.37, points on 'kaam'" },
+    { "id": "motivation", "t": [4.2, 8.3],    "set": "bedroom", "image": "MOTIVATION chart on the wall: MON bar shoots up on 'Monday' 6.27, creator cheers" },
+    { "id": "tuesday",    "t": [8.3, 10.4],   "set": "bedroom", "image": "TUE bar rises on 'Tuesday' then poofs on 'gayab' 9.54 with a GAYAB! tag" },
+    { "id": "sunrise",    "t": [10.4, 12.55], "set": "bedroom", "image": "Sun climbs behind the window on 'faayda', creator points up" },
+    { "id": "routine",    "t": [12.55, 16.2], "set": "bedroom", "image": "Wall clock at 7 glows on 'Saat baje'; toothbrush on 'brush'; tripod phone pops in on 'phone saamne rakho'" },
+    { "id": "record",     "t": [16.2, 24.45], "set": "bedroom", "image": "1 MINUTE / 1 TOPIC / 1 TAKE cards; DOST, SUNO bubble; GALTI! bubble, stop hand on 'rukna mat'; BOLTE RAHO pill" },
+    { "id": "commute",    "t": [24.45, 28.75],"set": "metro",   "image": "Morning metro, city sliding past; METRO and AUTO tags pop; clip flies out of the phone on 'woh clip'" },
+    { "id": "app",        "t": [28.75, 33.1], "set": "app",     "image": "Clip card lands in the giant ShifuCut phone on 'daal do'; UMM/AAH chips cut on 'kat'; captions pills on 'captions'" },
+    { "id": "office",     "t": [33.1, 36.85], "set": "office",  "image": "Creator arrives at the office, POSTED card + hearts on 'post' 35.17" },
+    { "id": "halka",      "t": [36.85, 42.6], "set": "office",  "image": "Stretch on 'halka'; MUSHKIL KAAM to-do pops on 'mushkil', ticked with 7:00 AM tag on 'ho gaya'" },
+    { "id": "recap",      "t": [42.6, 45.7],  "set": "studio",  "image": "Neon studio: MONDAY / 7 BAJE / 1 TAKE pills pop on each word" },
+    { "id": "cta",        "t": [45.7, 50.8],  "set": "studio",  "image": "SAVE bookmark on 'save'; neon MONDAY flicks on at the keyword 49.51" }
+  ]
+}

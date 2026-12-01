@@ -1,0 +1,21 @@
+{
+  "title": "Bina captions ke post",
+  "series": "Galti mat karna",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 49.1 s",
+  "shots": [
+    { "id": "hook",   "t": [0.0, 3.45],  "set": "app",     "image": "Giant phone: reel with NO CAPTIONS + POST button; X stamp on 'mat'; creator recoils" },
+    { "id": "metro",  "t": [3.45, 5.6],  "set": "metro",   "image": "Metro carriage, 5 commuters on the bench with phones; mute icon pops over the creator on 'metro'" },
+    { "id": "office", "t": [5.6, 6.7],   "set": "office",  "image": "Creator on a stool at an office desk, scrolling" },
+    { "id": "bed",    "t": [6.7, 8.3],   "set": "bedroom", "image": "Night bedroom, creator on bed with phone, mute icon" },
+    { "id": "mute",   "t": [8.3, 10.3],  "set": "metro",   "image": "Mute icons pop over every commuter on 'band'" },
+    { "id": "reel",   "t": [10.3, 17.3], "set": "app",     "image": "Reel person talks (mouth swaps), sound waves, '?' on 'kya'; finger swipes, scroll blur, next reel" },
+    { "id": "crowd",  "t": [17.3, 19.8], "set": "metro",   "image": "Wide carriage, mute icons cascade" },
+    { "id": "lost",   "t": [19.8, 23.95],"set": "app",     "image": "Creator throws B-A-A-T letters at a muted listener; mute wall stops them, they drop and poof" },
+    { "id": "typing", "t": [23.95, 27.9],"set": "office",  "image": "Creator typing captions by hand, clock races, '30 MIN' sign, sweat" },
+    { "id": "shifu",  "t": [27.9, 31.1], "set": "app",     "image": "RAW card flies into ShifuCut phone" },
+    { "id": "neon",   "t": [31.1, 36.0], "set": "app",     "image": "Caption pills pop on the reel: Hinglish captions / TRENDING STYLE / jaise tum bolte ho / waise!" },
+    { "id": "read",   "t": [36.0, 40.4], "set": "metro",   "image": "Mute icons swap for caption pills; commuters smile and lift their phones" },
+    { "id": "awaaz",  "t": [40.4, 44.3], "set": "app",     "image": "'decoration?' gets an X; TUMHARI AWAAZ pill pops with a burst" },
+    { "id": "cta",    "t": [44.3, 49.36],"set": "studio",  "image": "Neon CAPTION sign, bookmark at 'save', sign flicks on at 'CAPTION'" }
+  ]
+}

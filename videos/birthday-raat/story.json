@@ -1,0 +1,20 @@
+{
+  "title": "Birthday raat",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 51.3 s",
+  "shots": [
+    { "id": "open",   "t": [0.0, 4.3],    "set": "party", "image": "Close on the birthday cake, candles flickering; pull back to the creator in a party hat who lifts the phone on 'record'" },
+    { "id": "saal",   "t": [4.3, 8.31],   "set": "years", "image": "Calendars 2024 / 2025 / 2026 pop in a row, each with an 'AGLE SAAL BETTER!' bubble" },
+    { "id": "kabhi",  "t": [8.31, 11.38], "set": "years", "image": "Blank diary gets a red X on 'likha nahi', REC button gets an X on 'record nahi'" },
+    { "id": "pata",   "t": [11.38, 14.2], "set": "years", "image": "KITNA BADLE? sign, wobbling '? ? ?' on 'badle', creator shrugs" },
+    { "id": "kaam",   "t": [14.2, 16.07], "set": "party", "image": "Creator points up, '1 KAAM' pill pops" },
+    { "id": "cake",   "t": [16.07, 21.0], "set": "party", "image": "Knife drops, slice slides out on 'katne'; close on wavering candles; phone on tripod pops up on 'rakho'" },
+    { "id": "minute", "t": [21.0, 27.28], "set": "party", "image": "1:00 stopwatch; three question bubbles: AAJ KAUN HO? / KYA CHAHTE HO? / KIS SE DARTE HO?" },
+    { "id": "raw",    "t": [27.28, 29.26],"set": "party", "image": "RAW ✓ pill, SCRIPT page gets an X" },
+    { "id": "import", "t": [29.26, 31.16],"set": "app",   "image": "Raw cake clip card flies into the giant ShifuCut phone" },
+    { "id": "cut",    "t": [31.16, 36.59],"set": "app",   "image": "UMM/AAH segments cut from the timeline; caption pills 'Aaj tum / kaun / ho?'; 0:40 badge and REEL READY" },
+    { "id": "agle",   "t": [36.59, 42.8], "set": "party", "image": "+1 SAAL with confetti; wall TV switches on to last year's clip on 'wapas dekhoge'; golden 1:00 stopwatch + KEEMTI on 'keemti'" },
+    { "id": "blow",   "t": [42.8, 45.8],  "set": "party", "image": "Creator leans in and blows the candles out: smoke puff + white flash" },
+    { "id": "cta",    "t": [45.8, 51.3],  "set": "party", "image": "SAVE bookmark on 'save', camera turns to the wall, neon BDAY flicks on" }
+  ]
+}

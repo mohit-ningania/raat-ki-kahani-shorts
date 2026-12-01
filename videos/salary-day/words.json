@@ -1,0 +1,657 @@
+[
+ {
+  "text": "Salary",
+  "start": 0.06,
+  "end": 0.24
+ },
+ {
+  "text": "aate",
+  "start": 0.24,
+  "end": 0.54
+ },
+ {
+  "text": "hi",
+  "start": 0.54,
+  "end": 0.7
+ },
+ {
+  "text": "editor",
+  "start": 0.7,
+  "end": 1.32
+ },
+ {
+  "text": "ko",
+  "start": 1.32,
+  "end": 1.44
+ },
+ {
+  "text": "paanch",
+  "start": 1.44,
+  "end": 1.86
+ },
+ {
+  "text": "hazaar",
+  "start": 1.86,
+  "end": 2.28
+ },
+ {
+  "text": "dene",
+  "start": 2.28,
+  "end": 2.64
+ },
+ {
+  "text": "se",
+  "start": 2.64,
+  "end": 2.76
+ },
+ {
+  "text": "pehle,",
+  "start": 2.76,
+  "end": 3.35
+ },
+ {
+  "text": "yeh",
+  "start": 3.35,
+  "end": 3.45
+ },
+ {
+  "text": "dekh",
+  "start": 3.45,
+  "end": 3.785
+ },
+ {
+  "text": "lo.",
+  "start": 3.785,
+  "end": 3.952
+ },
+ {
+  "text": "Har",
+  "start": 4.5,
+  "end": 4.7
+ },
+ {
+  "text": "mahine",
+  "start": 4.7,
+  "end": 5.0
+ },
+ {
+  "text": "wahi",
+  "start": 5.0,
+  "end": 5.41
+ },
+ {
+  "text": "kahani.",
+  "start": 5.41,
+  "end": 5.96
+ },
+ {
+  "text": "Paise",
+  "start": 6.52,
+  "end": 6.66
+ },
+ {
+  "text": "jaate",
+  "start": 6.66,
+  "end": 7.22
+ },
+ {
+  "text": "hain,",
+  "start": 7.22,
+  "end": 7.4
+ },
+ {
+  "text": "reels",
+  "start": 7.715,
+  "end": 8.065
+ },
+ {
+  "text": "phir",
+  "start": 8.065,
+  "end": 8.415
+ },
+ {
+  "text": "bhi",
+  "start": 8.415,
+  "end": 8.695
+ },
+ {
+  "text": "late",
+  "start": 8.695,
+  "end": 9.045
+ },
+ {
+  "text": "aati",
+  "start": 9.045,
+  "end": 9.12
+ },
+ {
+  "text": "hain.",
+  "start": 9.12,
+  "end": 9.23
+ },
+ {
+  "text": "Editor",
+  "start": 9.725,
+  "end": 10.265
+ },
+ {
+  "text": "bolta",
+  "start": 10.265,
+  "end": 10.625
+ },
+ {
+  "text": "hai,",
+  "start": 10.625,
+  "end": 10.935
+ },
+ {
+  "text": "kal",
+  "start": 10.935,
+  "end": 11.035
+ },
+ {
+  "text": "pakka.",
+  "start": 11.035,
+  "end": 11.707
+ },
+ {
+  "text": "Aur",
+  "start": 12.075,
+  "end": 12.215
+ },
+ {
+  "text": "kal",
+  "start": 12.215,
+  "end": 12.425
+ },
+ {
+  "text": "kabhi",
+  "start": 12.425,
+  "end": 12.715
+ },
+ {
+  "text": "aata",
+  "start": 12.715,
+  "end": 13.075
+ },
+ {
+  "text": "hi",
+  "start": 13.075,
+  "end": 13.215
+ },
+ {
+  "text": "nahi.",
+  "start": 13.215,
+  "end": 13.69
+ },
+ {
+  "text": "Ab",
+  "start": 14.28,
+  "end": 14.5
+ },
+ {
+  "text": "socho,",
+  "start": 14.5,
+  "end": 14.94
+ },
+ {
+  "text": "agar",
+  "start": 15.063,
+  "end": 15.403
+ },
+ {
+  "text": "editing",
+  "start": 15.403,
+  "end": 16.533
+ },
+ {
+  "text": "ka",
+  "start": 16.533,
+  "end": 16.663
+ },
+ {
+  "text": "sabse",
+  "start": 16.663,
+  "end": 17.013
+ },
+ {
+  "text": "bada",
+  "start": 17.013,
+  "end": 17.293
+ },
+ {
+  "text": "kaam",
+  "start": 17.293,
+  "end": 17.483
+ },
+ {
+  "text": "khud",
+  "start": 17.483,
+  "end": 17.933
+ },
+ {
+  "text": "ho",
+  "start": 18.383,
+  "end": 18.573
+ },
+ {
+  "text": "jaaye",
+  "start": 18.573,
+  "end": 18.873
+ },
+ {
+  "text": "toh?",
+  "start": 18.873,
+  "end": 19.073
+ },
+ {
+  "text": "Raw",
+  "start": 19.073,
+  "end": 19.306
+ },
+ {
+  "text": "video",
+  "start": 19.306,
+  "end": 19.693
+ },
+ {
+  "text": "daalo,",
+  "start": 19.693,
+  "end": 20.193
+ },
+ {
+  "text": "ShifuCut",
+  "start": 20.193,
+  "end": 20.971
+ },
+ {
+  "text": "umm,",
+  "start": 20.971,
+  "end": 21.263
+ },
+ {
+  "text": "aah",
+  "start": 21.263,
+  "end": 21.643
+ },
+ {
+  "text": "aur",
+  "start": 21.643,
+  "end": 21.893
+ },
+ {
+  "text": "retakes",
+  "start": 21.893,
+  "end": 22.613
+ },
+ {
+  "text": "khud",
+  "start": 22.613,
+  "end": 23.043
+ },
+ {
+  "text": "kaat",
+  "start": 23.043,
+  "end": 23.443
+ },
+ {
+  "text": "deta",
+  "start": 23.443,
+  "end": 23.713
+ },
+ {
+  "text": "hai.",
+  "start": 23.713,
+  "end": 24.592
+ },
+ {
+  "text": "Captions",
+  "start": 24.856,
+  "end": 25.262
+ },
+ {
+  "text": "khud",
+  "start": 25.262,
+  "end": 25.742
+ },
+ {
+  "text": "lagata",
+  "start": 25.742,
+  "end": 26.212
+ },
+ {
+  "text": "hai.",
+  "start": 26.212,
+  "end": 26.422
+ },
+ {
+  "text": "Tumhe",
+  "start": 26.422,
+  "end": 26.892
+ },
+ {
+  "text": "bas",
+  "start": 26.892,
+  "end": 27.102
+ },
+ {
+  "text": "check",
+  "start": 27.102,
+  "end": 27.367
+ },
+ {
+  "text": "karke",
+  "start": 27.367,
+  "end": 27.632
+ },
+ {
+  "text": "post",
+  "start": 27.632,
+  "end": 28.082
+ },
+ {
+  "text": "karna",
+  "start": 28.082,
+  "end": 28.232
+ },
+ {
+  "text": "hai.",
+  "start": 28.232,
+  "end": 28.932
+ },
+ {
+  "text": "Plans",
+  "start": 28.932,
+  "end": 29.332
+ },
+ {
+  "text": "launch",
+  "start": 29.39,
+  "end": 29.986
+ },
+ {
+  "text": "pricing",
+  "start": 29.986,
+  "end": 30.682
+ },
+ {
+  "text": "pe",
+  "start": 30.682,
+  "end": 31.022
+ },
+ {
+  "text": "teraah",
+  "start": 31.022,
+  "end": 31.341
+ },
+ {
+  "text": "dollar",
+  "start": 31.341,
+  "end": 31.66
+ },
+ {
+  "text": "unchas",
+  "start": 31.66,
+  "end": 31.979
+ },
+ {
+  "text": "cent",
+  "start": 31.979,
+  "end": 32.192
+ },
+ {
+  "text": "mahine",
+  "start": 32.192,
+  "end": 32.452
+ },
+ {
+  "text": "se",
+  "start": 32.452,
+  "end": 32.542
+ },
+ {
+  "text": "shuru",
+  "start": 32.542,
+  "end": 33.042
+ },
+ {
+  "text": "hote",
+  "start": 33.042,
+  "end": 33.292
+ },
+ {
+  "text": "hain,",
+  "start": 33.292,
+  "end": 33.629
+ },
+ {
+  "text": "aur",
+  "start": 33.896,
+  "end": 34.066
+ },
+ {
+  "text": "yeh",
+  "start": 34.066,
+  "end": 34.146
+ },
+ {
+  "text": "pricing",
+  "start": 34.146,
+  "end": 34.817
+ },
+ {
+  "text": "badal",
+  "start": 34.817,
+  "end": 35.296
+ },
+ {
+  "text": "bhi",
+  "start": 35.296,
+  "end": 35.506
+ },
+ {
+  "text": "sakti",
+  "start": 35.506,
+  "end": 35.626
+ },
+ {
+  "text": "hai.",
+  "start": 35.626,
+  "end": 36.006
+ },
+ {
+  "text": "Par",
+  "start": 36.006,
+  "end": 36.266
+ },
+ {
+  "text": "asli",
+  "start": 36.266,
+  "end": 36.656
+ },
+ {
+  "text": "bachat",
+  "start": 36.656,
+  "end": 37.111
+ },
+ {
+  "text": "paison",
+  "start": 37.111,
+  "end": 37.566
+ },
+ {
+  "text": "ki",
+  "start": 37.566,
+  "end": 37.736
+ },
+ {
+  "text": "nahi,",
+  "start": 37.736,
+  "end": 38.148
+ },
+ {
+  "text": "waqt",
+  "start": 38.406,
+  "end": 38.926
+ },
+ {
+  "text": "ki",
+  "start": 38.926,
+  "end": 39.256
+ },
+ {
+  "text": "hai.",
+  "start": 39.256,
+  "end": 39.466
+ },
+ {
+  "text": "Kyunki",
+  "start": 39.786,
+  "end": 40.026
+ },
+ {
+  "text": "reel...",
+  "start": 40.026,
+  "end": 40.436
+ },
+ {
+  "text": "aaj",
+  "start": 40.436,
+  "end": 40.936
+ },
+ {
+  "text": "post",
+  "start": 40.936,
+  "end": 41.586
+ },
+ {
+  "text": "hogi,",
+  "start": 41.586,
+  "end": 42.06
+ },
+ {
+  "text": "kal",
+  "start": 42.18,
+  "end": 42.3
+ },
+ {
+  "text": "nahi.",
+  "start": 42.3,
+  "end": 42.68
+ },
+ {
+  "text": "Paanch",
+  "start": 43.23,
+  "end": 43.55
+ },
+ {
+  "text": "hazaar",
+  "start": 43.55,
+  "end": 43.88
+ },
+ {
+  "text": "se",
+  "start": 43.88,
+  "end": 44.0
+ },
+ {
+  "text": "pehle,",
+  "start": 44.0,
+  "end": 44.43
+ },
+ {
+  "text": "ek",
+  "start": 44.67,
+  "end": 44.8
+ },
+ {
+  "text": "baar",
+  "start": 44.8,
+  "end": 45.0
+ },
+ {
+  "text": "khud",
+  "start": 45.0,
+  "end": 45.44
+ },
+ {
+  "text": "try",
+  "start": 45.44,
+  "end": 45.77
+ },
+ {
+  "text": "karo.",
+  "start": 45.77,
+  "end": 46.08
+ },
+ {
+  "text": "Yeh",
+  "start": 46.08,
+  "end": 46.33
+ },
+ {
+  "text": "video",
+  "start": 46.33,
+  "end": 46.95
+ },
+ {
+  "text": "save",
+  "start": 46.95,
+  "end": 47.26
+ },
+ {
+  "text": "kar",
+  "start": 47.26,
+  "end": 47.58
+ },
+ {
+  "text": "lo",
+  "start": 47.58,
+  "end": 47.709
+ },
+ {
+  "text": "taaki",
+  "start": 47.709,
+  "end": 48.032
+ },
+ {
+  "text": "bhool",
+  "start": 48.032,
+  "end": 48.355
+ },
+ {
+  "text": "na",
+  "start": 48.355,
+  "end": 48.484
+ },
+ {
+  "text": "jao,",
+  "start": 48.484,
+  "end": 48.986
+ },
+ {
+  "text": "aur",
+  "start": 48.986,
+  "end": 49.18
+ },
+ {
+  "text": "comment",
+  "start": 49.18,
+  "end": 49.632
+ },
+ {
+  "text": "mein",
+  "start": 49.632,
+  "end": 49.89
+ },
+ {
+  "text": "SALARY",
+  "start": 49.89,
+  "end": 50.1
+ },
+ {
+  "text": "likho.",
+  "start": 50.1,
+  "end": 50.638
+ }
+]

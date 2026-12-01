@@ -1,0 +1,764 @@
+[
+ {
+  "text": "muDade",
+  "orig": "मुडदे",
+  "start": 0.04,
+  "end": 0.51
+ },
+ {
+  "text": "subaha",
+  "orig": "सुबह",
+  "start": 0.51,
+  "end": 0.85
+ },
+ {
+  "text": "sAtha",
+  "orig": "साथ",
+  "start": 0.85,
+  "end": 1.02
+ },
+ {
+  "text": "baje",
+  "orig": "बजे",
+  "start": 1.02,
+  "end": 1.5
+ },
+ {
+  "text": "alAma",
+  "orig": "अलाम",
+  "start": 2.0,
+  "end": 2.04
+ },
+ {
+  "text": "baMda",
+  "orig": "बंद",
+  "start": 2.04,
+  "end": 2.57
+ },
+ {
+  "text": "karake",
+  "orig": "करके",
+  "start": 2.57,
+  "end": 3.0
+ },
+ {
+  "text": "ye",
+  "orig": "ये",
+  "start": 3.0,
+  "end": 3.36
+ },
+ {
+  "text": "kAma",
+  "orig": "काम",
+  "start": 3.36,
+  "end": 3.72
+ },
+ {
+  "text": "karanA",
+  "orig": "करना",
+  "start": 3.72,
+  "end": 4.0
+ },
+ {
+  "text": "kyokI",
+  "orig": "क्योकी",
+  "start": 4.5,
+  "end": 4.5
+ },
+ {
+  "text": "muTiveshina",
+  "orig": "मुटिवेशिन",
+  "start": 4.5,
+  "end": 5.43
+ },
+ {
+  "text": "saba",
+  "orig": "सब",
+  "start": 5.43,
+  "end": 5.76
+ },
+ {
+  "text": "se",
+  "orig": "से",
+  "start": 5.76,
+  "end": 5.99
+ },
+ {
+  "text": "jayAdA",
+  "orig": "जयादा",
+  "start": 5.99,
+  "end": 6.52
+ },
+ {
+  "text": "muDade",
+  "orig": "मुडदे",
+  "start": 6.52,
+  "end": 7.09
+ },
+ {
+  "text": "subaha",
+  "orig": "सुबह",
+  "start": 7.09,
+  "end": 7.52
+ },
+ {
+  "text": "hotI",
+  "orig": "होती",
+  "start": 7.52,
+  "end": 7.73
+ },
+ {
+  "text": "hai",
+  "orig": "है",
+  "start": 7.73,
+  "end": 8.0
+ },
+ {
+  "text": "aura",
+  "orig": "और",
+  "start": 8.175,
+  "end": 8.415
+ },
+ {
+  "text": "tuze",
+  "orig": "तुज़े",
+  "start": 8.415,
+  "end": 9.085
+ },
+ {
+  "text": "taka",
+  "orig": "तक",
+  "start": 9.085,
+  "end": 9.285
+ },
+ {
+  "text": "gAyaba",
+  "orig": "गायब",
+  "start": 9.285,
+  "end": 10.135
+ },
+ {
+  "text": "to",
+  "orig": "तो",
+  "start": 10.135,
+  "end": 10.415
+ },
+ {
+  "text": "usI",
+  "orig": "उसी",
+  "start": 10.415,
+  "end": 10.655
+ },
+ {
+  "text": "vakta",
+  "orig": "वक्त",
+  "start": 10.655,
+  "end": 10.915
+ },
+ {
+  "text": "kA",
+  "orig": "का",
+  "start": 10.915,
+  "end": 10.985
+ },
+ {
+  "text": "phAidA",
+  "orig": "फाइदा",
+  "start": 10.985,
+  "end": 11.535
+ },
+ {
+  "text": "uthA.N",
+  "orig": "उत्हाँ",
+  "start": 11.535,
+  "end": 12.135
+ },
+ {
+  "text": "sAtha",
+  "orig": "साथ",
+  "start": 12.135,
+  "end": 12.945
+ },
+ {
+  "text": "baje",
+  "orig": "बजे",
+  "start": 12.945,
+  "end": 14.135
+ },
+ {
+  "text": "brasha",
+  "orig": "ब्रश",
+  "start": 14.135,
+  "end": 14.535
+ },
+ {
+  "text": "ke",
+  "orig": "के",
+  "start": 14.535,
+  "end": 14.655
+ },
+ {
+  "text": "bAda",
+  "orig": "बाद",
+  "start": 14.655,
+  "end": 14.985
+ },
+ {
+  "text": "phoMja",
+  "orig": "फोंज",
+  "start": 14.985,
+  "end": 15.435
+ },
+ {
+  "text": "sAmane",
+  "orig": "सामने",
+  "start": 15.435,
+  "end": 15.635
+ },
+ {
+  "text": "rakha",
+  "orig": "रख",
+  "start": 15.635,
+  "end": 15.915
+ },
+ {
+  "text": "ho",
+  "orig": "हो",
+  "start": 15.915,
+  "end": 16.102
+ },
+ {
+  "text": "eka",
+  "orig": "एक",
+  "start": 16.242,
+  "end": 16.382
+ },
+ {
+  "text": "minaTa,",
+  "orig": "मिनट,",
+  "start": 16.382,
+  "end": 16.932
+ },
+ {
+  "text": "eka",
+  "orig": "एक",
+  "start": 16.932,
+  "end": 17.262
+ },
+ {
+  "text": "topika,",
+  "orig": "तोपिक,",
+  "start": 17.262,
+  "end": 18.132
+ },
+ {
+  "text": "eka",
+  "orig": "एक",
+  "start": 18.132,
+  "end": 18.272
+ },
+ {
+  "text": "Teka",
+  "orig": "टेक",
+  "start": 18.272,
+  "end": 18.762
+ },
+ {
+  "text": "jaise",
+  "orig": "जैसे",
+  "start": 18.762,
+  "end": 19.252
+ },
+ {
+  "text": "dosta",
+  "orig": "दोस्त",
+  "start": 19.252,
+  "end": 19.762
+ },
+ {
+  "text": "ko",
+  "orig": "को",
+  "start": 19.762,
+  "end": 19.922
+ },
+ {
+  "text": "batA",
+  "orig": "बता",
+  "start": 19.922,
+  "end": 20.192
+ },
+ {
+  "text": "rahe",
+  "orig": "रहे",
+  "start": 20.192,
+  "end": 20.532
+ },
+ {
+  "text": "ho",
+  "orig": "हो",
+  "start": 20.532,
+  "end": 20.902
+ },
+ {
+  "text": "galatI",
+  "orig": "गलती",
+  "start": 20.902,
+  "end": 21.392
+ },
+ {
+  "text": "ho,",
+  "orig": "हो,",
+  "start": 21.392,
+  "end": 21.702
+ },
+ {
+  "text": "to",
+  "orig": "तो",
+  "start": 21.702,
+  "end": 22.062
+ },
+ {
+  "text": "rukanA",
+  "orig": "रुकना",
+  "start": 22.062,
+  "end": 22.662
+ },
+ {
+  "text": "mata,",
+  "orig": "मत,",
+  "start": 22.662,
+  "end": 23.032
+ },
+ {
+  "text": "basa",
+  "orig": "बस",
+  "start": 23.032,
+  "end": 23.282
+ },
+ {
+  "text": "bholate",
+  "orig": "भोलते",
+  "start": 23.282,
+  "end": 23.842
+ },
+ {
+  "text": "raho",
+  "orig": "रहो",
+  "start": 23.842,
+  "end": 24.102
+ },
+ {
+  "text": "phira",
+  "orig": "फिर",
+  "start": 24.294,
+  "end": 24.554
+ },
+ {
+  "text": "aphisa",
+  "orig": "अफिस",
+  "start": 24.554,
+  "end": 24.984
+ },
+ {
+  "text": "ke",
+  "orig": "के",
+  "start": 24.984,
+  "end": 25.034
+ },
+ {
+  "text": "lie",
+  "orig": "लिए",
+  "start": 25.034,
+  "end": 25.404
+ },
+ {
+  "text": "nikalate",
+  "orig": "निकलते",
+  "start": 25.404,
+  "end": 25.814
+ },
+ {
+  "text": "vAkhadha",
+  "orig": "वाखध",
+  "start": 25.814,
+  "end": 26.474
+ },
+ {
+  "text": "meTro",
+  "orig": "मेट्रो",
+  "start": 26.474,
+  "end": 27.034
+ },
+ {
+  "text": "meM",
+  "orig": "में",
+  "start": 27.034,
+  "end": 27.254
+ },
+ {
+  "text": "yA",
+  "orig": "या",
+  "start": 27.254,
+  "end": 27.354
+ },
+ {
+  "text": "aTo",
+  "orig": "अटो",
+  "start": 27.354,
+  "end": 27.824
+ },
+ {
+  "text": "meM",
+  "orig": "में",
+  "start": 27.824,
+  "end": 28.094
+ },
+ {
+  "text": "vo",
+  "orig": "वो",
+  "start": 28.094,
+  "end": 28.394
+ },
+ {
+  "text": "khalipa",
+  "orig": "खलिप",
+  "start": 28.394,
+  "end": 28.694
+ },
+ {
+  "text": "shIkhu",
+  "orig": "शीखु",
+  "start": 28.694,
+  "end": 29.194
+ },
+ {
+  "text": "kaTa",
+  "orig": "कट",
+  "start": 29.194,
+  "end": 29.404
+ },
+ {
+  "text": "pe",
+  "orig": "पे",
+  "start": 29.404,
+  "end": 29.604
+ },
+ {
+  "text": "DAla",
+  "orig": "डाल",
+  "start": 29.604,
+  "end": 29.844
+ },
+ {
+  "text": "do.",
+  "orig": "दो.",
+  "start": 29.844,
+  "end": 30.254
+ },
+ {
+  "text": "kaTa",
+  "orig": "कट",
+  "start": 30.254,
+  "end": 30.694
+ },
+ {
+  "text": "jAte",
+  "orig": "जाते",
+  "start": 30.694,
+  "end": 31.354
+ },
+ {
+  "text": "haiM,",
+  "orig": "हैं,",
+  "start": 31.354,
+  "end": 31.794
+ },
+ {
+  "text": "kApShinsa",
+  "orig": "काप्षिन्स",
+  "start": 31.794,
+  "end": 32.444
+ },
+ {
+  "text": "laga",
+  "orig": "लग",
+  "start": 32.444,
+  "end": 32.744
+ },
+ {
+  "text": "jAte",
+  "orig": "जाते",
+  "start": 32.744,
+  "end": 33.044
+ },
+ {
+  "text": "haiM.",
+  "orig": "हैं.",
+  "start": 33.044,
+  "end": 33.052
+ },
+ {
+  "text": "aura",
+  "orig": "और",
+  "start": 33.162,
+  "end": 33.262
+ },
+ {
+  "text": "aphisa",
+  "orig": "अफिस",
+  "start": 33.262,
+  "end": 33.692
+ },
+ {
+  "text": "pahuchane",
+  "orig": "पहुचने",
+  "start": 33.692,
+  "end": 34.372
+ },
+ {
+  "text": "taka",
+  "orig": "तक",
+  "start": 34.372,
+  "end": 34.842
+ },
+ {
+  "text": "rI",
+  "orig": "री",
+  "start": 34.842,
+  "end": 34.962
+ },
+ {
+  "text": "posTa",
+  "orig": "पोस्ट",
+  "start": 34.962,
+  "end": 35.522
+ },
+ {
+  "text": "ho",
+  "orig": "हो",
+  "start": 35.522,
+  "end": 35.642
+ },
+ {
+  "text": "chuki",
+  "orig": "चुकि",
+  "start": 35.642,
+  "end": 36.142
+ },
+ {
+  "text": "hotI",
+  "orig": "होती",
+  "start": 36.142,
+  "end": 36.382
+ },
+ {
+  "text": "hai",
+  "orig": "है",
+  "start": 36.382,
+  "end": 36.612
+ },
+ {
+  "text": "sArA",
+  "orig": "सारा",
+  "start": 36.612,
+  "end": 37.052
+ },
+ {
+  "text": "dina",
+  "orig": "दिन",
+  "start": 37.052,
+  "end": 37.522
+ },
+ {
+  "text": "halakA",
+  "orig": "हलका",
+  "start": 37.522,
+  "end": 37.932
+ },
+ {
+  "text": "lakatA",
+  "orig": "लकता",
+  "start": 37.932,
+  "end": 38.532
+ },
+ {
+  "text": "hai",
+  "orig": "है",
+  "start": 38.532,
+  "end": 38.852
+ },
+ {
+  "text": "kyoMki",
+  "orig": "क्योंकि",
+  "start": 38.852,
+  "end": 39.342
+ },
+ {
+  "text": "saba",
+  "orig": "सब",
+  "start": 39.342,
+  "end": 39.692
+ },
+ {
+  "text": "se",
+  "orig": "से",
+  "start": 39.692,
+  "end": 39.762
+ },
+ {
+  "text": "muShkila",
+  "orig": "मुष्किल",
+  "start": 39.762,
+  "end": 40.602
+ },
+ {
+  "text": "kAma",
+  "orig": "काम",
+  "start": 40.602,
+  "end": 40.772
+ },
+ {
+  "text": "subaha",
+  "orig": "सुबह",
+  "start": 40.772,
+  "end": 41.252
+ },
+ {
+  "text": "sAtha",
+  "orig": "साथ",
+  "start": 41.252,
+  "end": 41.552
+ },
+ {
+  "text": "baje",
+  "orig": "बजे",
+  "start": 41.552,
+  "end": 42.032
+ },
+ {
+  "text": "ho",
+  "orig": "हो",
+  "start": 42.032,
+  "end": 42.092
+ },
+ {
+  "text": "gayA",
+  "orig": "गया",
+  "start": 42.092,
+  "end": 42.492
+ },
+ {
+  "text": "muMde,",
+  "orig": "मुंदे,",
+  "start": 42.633,
+  "end": 43.773
+ },
+ {
+  "text": "sAda",
+  "orig": "साद",
+  "start": 43.773,
+  "end": 44.173
+ },
+ {
+  "text": "baje",
+  "orig": "बजे",
+  "start": 44.173,
+  "end": 44.873
+ },
+ {
+  "text": "eka",
+  "orig": "एक",
+  "start": 44.873,
+  "end": 45.143
+ },
+ {
+  "text": "Teka",
+  "orig": "टेक",
+  "start": 45.143,
+  "end": 45.593
+ },
+ {
+  "text": "ye",
+  "orig": "ये",
+  "start": 45.593,
+  "end": 45.873
+ },
+ {
+  "text": "viDiyo",
+  "orig": "विडियो",
+  "start": 45.873,
+  "end": 46.493
+ },
+ {
+  "text": "seva",
+  "orig": "सेव",
+  "start": 46.493,
+  "end": 46.733
+ },
+ {
+  "text": "kara",
+  "orig": "कर",
+  "start": 46.733,
+  "end": 46.893
+ },
+ {
+  "text": "lo",
+  "orig": "लो",
+  "start": 46.893,
+  "end": 47.103
+ },
+ {
+  "text": "tAkI",
+  "orig": "ताकी",
+  "start": 47.103,
+  "end": 47.243
+ },
+ {
+  "text": "bhUlanA",
+  "orig": "भूलना",
+  "start": 47.243,
+  "end": 47.443
+ },
+ {
+  "text": "jAU.N",
+  "orig": "जाूँ",
+  "start": 47.443,
+  "end": 48.593
+ },
+ {
+  "text": "aura",
+  "orig": "और",
+  "start": 48.593,
+  "end": 48.873
+ },
+ {
+  "text": "komeMTa",
+  "orig": "कोमेंट",
+  "start": 48.873,
+  "end": 49.313
+ },
+ {
+  "text": "meM",
+  "orig": "में",
+  "start": 49.313,
+  "end": 49.553
+ },
+ {
+  "text": "muMde",
+  "orig": "मुंदे",
+  "start": 49.553,
+  "end": 50.033
+ },
+ {
+  "text": "lika",
+  "orig": "लिक",
+  "start": 50.033,
+  "end": 50.333
+ },
+ {
+  "text": "ho",
+  "orig": "हो",
+  "start": 50.333,
+  "end": 50.521
+ }
+]

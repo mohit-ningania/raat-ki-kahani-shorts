@@ -1,0 +1,19 @@
+{
+  "title": "Pehle 3 second barbaad",
+  "series": "Galti mat karna",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 45.9 s",
+  "shots": [
+    { "id": "hook",   "t": [0.0, 4.3],    "set": "app",      "image": "Giant phone plays a 'Hi guys, kaise ho sab...' reel; big stopwatch counts 3-2-1-0; X stamp on 'galti'; creator facepalms" },
+    { "id": "intro",  "t": [4.3, 8.3],    "set": "room",     "image": "Creator waves at a tripod phone: 'Hi guys!', 'kaise ho sab?', 'aaj main aapko...' bubbles stack while the wall stopwatch counts down; zzz" },
+    { "id": "gone",   "t": [8.3, 11.8],   "set": "theatre",  "image": "Four viewers in red seats; stopwatch at 0 on 'Bas'; they slump, stand and walk out on 'viewer bhi gaya'; VIEWER GAYA sign" },
+    { "id": "decide", "t": [11.8, 16.05], "set": "app",      "image": "Side stage: viewer thinks under a 3-second stopwatch, RUKNA? / SCROLL? pills, thumb flicks away" },
+    { "id": "fill",   "t": [16.05, 18.25],"set": "app",      "image": "ShifuCut timeline: the first 3 seconds fill with intro/INTRO/intro blocks; creator shrugs, facepalms" },
+    { "id": "rule",   "t": [18.25, 24.85],"set": "room",     "image": "Creator yells 'rule badlo' with shout lines; DUMDAAR LINE pill bursts in, PEHLE!, 'INTRO baad mein' gets an X on 'bilkul nahi'" },
+    { "id": "forgot", "t": [24.85, 28.5], "set": "room",     "image": "Creator thinks (question mark), then shrugs: 'koi baat nahi' pill" },
+    { "id": "shifu",  "t": [28.5, 29.95], "set": "app",      "image": "RAW card flies into the ShifuCut phone" },
+    { "id": "cut",    "t": [29.95, 33.35],"set": "app",      "image": "Scissors snip the intro blocks, they tumble off; DUMDAAR LINE slides to 0s; umm/aah bubbles poof" },
+    { "id": "caps",   "t": [33.35, 36.05],"set": "app",      "image": "Reel opens on 'Sabse dumdaar line!' with captions from 0:00; stopwatch turns into a green check" },
+    { "id": "stay",   "t": [36.05, 41.25],"set": "theatre",  "image": "Viewers walk back in and sit; on 'rokte' hearts pop, they lift phones and smile" },
+    { "id": "cta",    "t": [41.25, 45.87],"set": "studio",   "image": "Bookmark SAVE and a small stopwatch on 'save', neon HOOK sign flicks on at 'HOOK'" }
+  ]
+}

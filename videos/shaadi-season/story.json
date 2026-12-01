@@ -1,0 +1,19 @@
+{
+  "title": "Shaadi season ki raat",
+  "series": "Raat ka ritual",
+  "voice": "ElevenLabs Rudra - Intense Documentary Narrator (vIdhHAZdn1bGjKe1dFw8), 47.9 s",
+  "shots": [
+    { "id": "open",    "t": [0.0, 3.6],   "set": "wedding", "image": "Night wedding lawn under string lights and a marigold mandap; creator in a maroon-gold sherwani waves, pulls out the phone on 'record'" },
+    { "id": "dance",   "t": [3.6, 8.6],   "set": "wedding", "image": "Guests dance on a colour-cycling floor filming on phones; BARAAT / SANGEET / WAHI GAANE pills pop on their words, chacha shrugs" },
+    { "id": "kahani",  "t": [8.6, 13.6],  "set": "wedding", "image": "KAHANI? bubble gets an X on 'nahi'; on 'kahaniyan' five story bubbles (GUSSA, LINE, NAACH, DRAMA, HASI) burst out" },
+    { "id": "stories", "t": [13.6, 18.6], "set": "wedding", "image": "Camera hops: chacha fuming (GRRR!), the food line at the buffet with plates (LAMBI LINE), the dost dancing under a 2:00 AM clock" },
+    { "id": "ghar",    "t": [18.6, 22.5], "set": "home",    "image": "Creator walks in still in the sherwani, points at the wardrobe 'kapde', 5 MIN timer on 'paanch minute'" },
+    { "id": "bolo",    "t": [22.5, 27.0], "set": "home",    "image": "Talking to the phone on a tripod (REC): KYA HUA? bubble, HAHA! on 'hanste', ... on 'rukte', JAISE BHI tick" },
+    { "id": "import",  "t": [27.0, 29.0], "set": "app",     "image": "SHAADI clip card flies into the giant ShifuCut phone" },
+    { "id": "cut",     "t": [29.0, 33.8], "set": "app",     "image": "Timeline: FUNNY clips glow with HAHA tags, UMM / PAUSE flash and are snipped out on 'kat', FUNNY clips close up" },
+    { "id": "caps",    "t": [33.8, 35.6], "set": "app",     "image": "Reel on the phone, caption pills 'Captions / khud / lag gayi!' pop" },
+    { "id": "share",   "t": [35.6, 40.4], "set": "app",     "image": "Share counter climbs 12 -> 1.2 LAKH, share arrows fly out, SABSE ZYADA SHARE ribbon on 'tumhari'" },
+    { "id": "bas",     "t": [40.4, 43.2], "set": "wedding", "image": "Back at the wedding: creator holds up the 5 MIN badge, waves 'shaadi se lautke'" },
+    { "id": "cta",     "t": [43.2, 48.2], "set": "wedding", "image": "SAVE bookmark on 'save', camera pulls back to the stage, neon SHAADI flicks on with a burst on the keyword" }
+  ]
+}
