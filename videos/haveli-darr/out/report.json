@@ -1,0 +1,386 @@
+{
+ "video": "haveli-darr",
+ "duration": 50.2,
+ "frames": 1506,
+ "fps": 30,
+ "draft": false,
+ "seconds": {
+  "manifest": 0.26,
+  "transcribe": 0,
+  "lint": 0,
+  "bundle": 0.24,
+  "hf-lint": 0.85,
+  "render": 2393.89,
+  "audio": 7.41,
+  "validate": 13.52,
+  "total": 2416.18
+ },
+ "captions": {
+  "cards": 119,
+  "one": 0.9831932773109243,
+  "two": 0.01680672268907563,
+  "three": 0,
+  "meanSeconds": 0.3652542372881356,
+  "transcribed": false,
+  "wordsFile": "videos/haveli-darr/words.json"
+ },
+ "audio": {
+  "targets": {
+   "voLufs": -14.5,
+   "musicUnderDb": 23,
+   "masterLufs": -14,
+   "truePeakDb": -1.5
+  },
+  "tracks": {
+   "vo": {
+    "file": "vo.mp3",
+    "measuredLufs": -17.1,
+    "gainDb": 2.6,
+    "targetLufs": -14.5,
+    "offset": 0,
+    "seconds": 50.207347
+   },
+   "music": {
+    "file": "music.mp3",
+    "measuredLufs": -18,
+    "gainDb": -22.5,
+    "targetLufs": -40.5,
+    "underVoDb": 26,
+    "sections": [
+     {
+      "t": 0,
+      "gainDb": -8
+     },
+     {
+      "t": 19.2,
+      "gainDb": -3
+     },
+     {
+      "t": 27.3,
+      "gainDb": -16
+     },
+     {
+      "t": 35.2,
+      "gainDb": -4
+     },
+     {
+      "t": 42,
+      "gainDb": -12
+     },
+     {
+      "t": 49.04,
+      "gainDb": 0
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "t": 0.5,
+     "file": "bell.wav",
+     "sourcePeakDb": -3,
+     "gainDb": -7,
+     "peakDb": -10
+    },
+    {
+     "t": 0.02,
+     "file": "thud.wav",
+     "sourcePeakDb": -2,
+     "gainDb": -14,
+     "peakDb": -16
+    },
+    {
+     "t": 1.4,
+     "file": "whoosh.wav",
+     "sourcePeakDb": -1,
+     "gainDb": -19,
+     "peakDb": -20
+    },
+    {
+     "t": 2.9,
+     "file": "boom.wav",
+     "sourcePeakDb": -0.7,
+     "gainDb": -17.3,
+     "peakDb": -18
+    },
+    {
+     "t": 3.99,
+     "file": "click.wav",
+     "sourcePeakDb": -6,
+     "gainDb": -10,
+     "peakDb": -16
+    },
+    {
+     "t": 5.12,
+     "file": "swoosh.wav",
+     "sourcePeakDb": 0,
+     "gainDb": -22,
+     "peakDb": -22
+    },
+    {
+     "t": 6.85,
+     "file": "ding.wav",
+     "sourcePeakDb": -1.9,
+     "gainDb": -22.1,
+     "peakDb": -24
+    },
+    {
+     "t": 8.37,
+     "file": "fail.wav",
+     "sourcePeakDb": -2.1,
+     "gainDb": -21.9,
+     "peakDb": -24
+    },
+    {
+     "t": 9.1,
+     "file": "whoosh.wav",
+     "sourcePeakDb": -1,
+     "gainDb": -21,
+     "peakDb": -22
+    },
+    {
+     "t": 11.5,
+     "file": "thud.wav",
+     "sourcePeakDb": -2,
+     "gainDb": -20,
+     "peakDb": -22
+    },
+    {
+     "t": 13.8,
+     "file": "click.wav",
+     "sourcePeakDb": -6,
+     "gainDb": -12,
+     "peakDb": -18
+    },
+    {
+     "t": 17.08,
+     "file": "sparkle.wav",
+     "sourcePeakDb": -2.3,
+     "gainDb": -17.7,
+     "peakDb": -20
+    },
+    {
+     "t": 17.74,
+     "file": "poof.wav",
+     "sourcePeakDb": 0,
+     "gainDb": -20,
+     "peakDb": -20
+    },
+    {
+     "t": 20.22,
+     "file": "snip.wav",
+     "sourcePeakDb": -1.4,
+     "gainDb": -12.6,
+     "peakDb": -14
+    },
+    {
+     "t": 22.64,
+     "file": "snip.wav",
+     "sourcePeakDb": -1.4,
+     "gainDb": -14.6,
+     "peakDb": -16
+    },
+    {
+     "t": 26.52,
+     "file": "hit.wav",
+     "sourcePeakDb": -0.8,
+     "gainDb": -15.2,
+     "peakDb": -16
+    },
+    {
+     "t": 27.46,
+     "file": "thud.wav",
+     "sourcePeakDb": -2,
+     "gainDb": -18,
+     "peakDb": -20
+    },
+    {
+     "t": 28.310000000000002,
+     "file": "thud.wav",
+     "sourcePeakDb": -2,
+     "gainDb": -20,
+     "peakDb": -22
+    },
+    {
+     "t": 33.44,
+     "file": "hit.wav",
+     "sourcePeakDb": -0.8,
+     "gainDb": -9.2,
+     "peakDb": -10
+    },
+    {
+     "t": 34.55,
+     "file": "punch.wav",
+     "sourcePeakDb": -2.5,
+     "gainDb": -15.5,
+     "peakDb": -18
+    },
+    {
+     "t": 37,
+     "file": "swoosh.wav",
+     "sourcePeakDb": 0,
+     "gainDb": -18,
+     "peakDb": -18
+    },
+    {
+     "t": 39.84,
+     "file": "bubble.wav",
+     "sourcePeakDb": -5.3,
+     "gainDb": -16.7,
+     "peakDb": -22
+    },
+    {
+     "t": 42.1,
+     "file": "boom.wav",
+     "sourcePeakDb": -0.7,
+     "gainDb": -17.3,
+     "peakDb": -18
+    },
+    {
+     "t": 43.7,
+     "file": "thud.wav",
+     "sourcePeakDb": -2,
+     "gainDb": -12,
+     "peakDb": -14
+    },
+    {
+     "t": 45.9,
+     "file": "whoosh.wav",
+     "sourcePeakDb": -1,
+     "gainDb": -21,
+     "peakDb": -22
+    },
+    {
+     "t": 47.28,
+     "file": "pop.wav",
+     "sourcePeakDb": -0.3,
+     "gainDb": -19.7,
+     "peakDb": -20
+    },
+    {
+     "t": 49.14,
+     "file": "boom.wav",
+     "sourcePeakDb": -0.7,
+     "gainDb": -10.3,
+     "peakDb": -11
+    },
+    {
+     "t": 49.29,
+     "file": "hit.wav",
+     "sourcePeakDb": -0.8,
+     "gainDb": -15.2,
+     "peakDb": -16
+    }
+   ]
+  },
+  "passes": [
+   {
+    "masterGainDb": 0.5,
+    "limiterDb": -1.8,
+    "lufs": -14.1,
+    "truePeak": -1.8
+   }
+  ],
+  "premix": {
+   "lufs": -14.5,
+   "truePeak": 0.7,
+   "lra": 3.9
+  },
+  "master": {
+   "lufs": -14.1,
+   "truePeak": -1.8,
+   "lra": 3.8,
+   "seconds": 50.2
+  },
+  "ok": true
+ },
+ "file": "/home/user/faceless-youtube-shorts-3d/videos/haveli-darr/out/final.mp4",
+ "ok": true,
+ "checks": [
+  {
+   "name": "video codec h264",
+   "ok": true,
+   "got": "h264"
+  },
+  {
+   "name": "size 1080x1920",
+   "ok": true,
+   "got": "1080x1920"
+  },
+  {
+   "name": "fps 30",
+   "ok": true,
+   "got": "30/1"
+  },
+  {
+   "name": "pix_fmt yuv420p",
+   "ok": true,
+   "got": "yuv420p"
+  },
+  {
+   "name": "frames 1506",
+   "ok": true,
+   "got": 1506
+  },
+  {
+   "name": "duration 50.200 s",
+   "ok": true,
+   "got": 50.2
+  },
+  {
+   "name": "no two consecutive frames identical",
+   "ok": true,
+   "got": "0 repeat(s) in 1506"
+  },
+  {
+   "name": "audio aac 48 kHz stereo",
+   "ok": true,
+   "got": "aac 48000 2ch"
+  },
+  {
+   "name": "integrated -14 LUFS +-0.5",
+   "ok": true,
+   "got": "-14.2 LUFS"
+  },
+  {
+   "name": "true peak <= -1 dBTP",
+   "ok": true,
+   "got": "-1.7 dBTP"
+  },
+  {
+   "name": "hard end 0.1-0.4 s after the last word",
+   "ok": true,
+   "got": "0.28 s"
+  }
+ ],
+ "loudness": {
+  "lufs": -14.2,
+  "truePeak": -1.7,
+  "lra": 3.8
+ },
+ "bitrateMbps": 3.74,
+ "sizeMB": 23.45,
+ "warnings": [
+  "shot \"gate\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"setup\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"timelapse\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"morning\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"footage\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"curtain\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"delete\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"think\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"timeline\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"wind\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"collapse\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"pulse\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"listen\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"whisper\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"shadow\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"freeze\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"hookfly\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"viral\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"empty\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"emptyHall\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"corridor\": hard cut (allowed, but dissolve is the default join)",
+  "shot \"key\": hard cut (allowed, but dissolve is the default join)"
+ ]
+}

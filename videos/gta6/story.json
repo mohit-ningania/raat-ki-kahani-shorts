@@ -1,0 +1,33 @@
+{
+  "title": "GTA VI aate hi, ek jaisi clips ki baarish",
+  "keyword": "GTA6",
+  "duration": 48.2,
+  "style": "upgraded pilot: neon city at night (rain, emissive windows, neon signs, traffic), RGB gamer room, synthwave ShifuCut hologram space; new camera angle every 1.5-3 s; shared helpers in videos/_pro/pro.js",
+  "beats": [
+    { "t": 0.0,  "shot": "hook",      "set": "city", "what": "low-angle street, 'GTA VI ?' neon ignites with sparks, hero car rushes at camera (impact shake)" },
+    { "t": 1.88, "shot": "clipsHigh", "set": "city", "what": "high dutch angle: identical clip thumbnails rain from the sky" },
+    { "t": 3.3,  "shot": "clipsLow",  "set": "city", "what": "street level, clips pile up, pedestrian with umbrella reacts; punch-in on 'baarish'" },
+    { "t": 5.2,  "shot": "chase",     "set": "city", "what": "tracking shot beside the car chase, pursuer with flashing bar, light trails, handheld shake" },
+    { "t": 7.0,  "shot": "boom",      "set": "city", "what": "parked car explodes on 'explosion': fireball puffs, smoke, sparks, embers, flipping car, flash + shake" },
+    { "t": 8.0,  "shot": "wall",      "set": "city", "what": "3x3 wall of screens all showing the same 'BRO DEKH!' clip" },
+    { "t": 9.55, "shot": "alag",      "set": "room", "what": "gamer in RGB room thinks; neon '?' pops on 'dikhegi'" },
+    { "t": 12.0, "shot": "ots",       "set": "room", "what": "over-the-shoulder on gameplay; red X stamps on 'nahi'" },
+    { "t": 13.85,"shot": "facecam",   "set": "room", "what": "REC FACECAM frame around his face; punch-in on 'reaction'" },
+    { "t": 15.55,"shot": "yell",      "set": "room", "what": "low angle: he jumps up yelling, chair rolls away, shout lines, flash" },
+    { "t": 17.25,"shot": "laugh",     "set": "room", "what": "dutch angle laughing loop, HAHA / LOL / HAHAHA bubbles" },
+    { "t": 18.05,"shot": "freeze",    "set": "room", "what": "mid-sentence freeze on 'ruk': room freezes, '...' bubble, dolly-zoom, music dips" },
+    { "t": 19.9, "shot": "webcam",    "set": "room", "what": "webcam close-up, REC light + ON on 'facecam on', pull back as he plays, LEDs pulse on 'khelo'" },
+    { "t": 22.7, "shot": "import",    "set": "holo", "what": "REC 3:00:00 filmstrip streams into the ShifuCut portal" },
+    { "t": 25.15,"shot": "scan",      "set": "holo", "what": "timeline appears; scanner beam sweeps and finds the PAAGAL LINE" },
+    { "t": 27.0, "shot": "hookFly",   "set": "holo", "what": "camera follows the PAAGAL LINE block flying to the front; HOOK label + sparks" },
+    { "t": 29.55,"shot": "silence",   "set": "holo", "what": "chuppi and 'bro ruk' blocks bounce as they are named" },
+    { "t": 31.9, "shot": "katCut",    "set": "holo", "what": "laser cut on 'kat': blocks shatter and fall, rest snap together" },
+    { "t": 33.65,"shot": "caps",      "set": "holo", "what": "caption pills drop in on spring physics" },
+    { "t": 35.3, "shot": "ready",     "set": "holo", "what": "blocks fly into a phone; 3:00:00 > 0:45, READY + confetti" },
+    { "t": 36.95,"shot": "grey",      "set": "city", "what": "screen wall turns grey (everyone posts the same clip); on 'tum' one colourful MERI KAHANI reel pops out" },
+    { "t": 40.4, "shot": "same",      "set": "city", "what": "crane over the street: identical grey cars in lockstep" },
+    { "t": 42.25,"shot": "billboard", "set": "city", "what": "giant billboard of his reaction face, hearts rising" },
+    { "t": 44.3, "shot": "save",      "set": "city", "what": "neon SAVE bookmark drops on the gantry with confetti" },
+    { "t": 45.75,"shot": "key",       "set": "city", "what": "G-T-A-6 neon letters ignite one by one on 'GTA6' with sparks, confetti, boom" }
+  ]
+}

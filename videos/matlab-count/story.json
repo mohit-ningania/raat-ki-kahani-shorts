@@ -1,0 +1,33 @@
+{
+  "title": "Tum ek minute mein kitni baar matlab bolte ho?",
+  "keyword": "MATLAB",
+  "duration": 50.05,
+  "style": "pro style: pop-art game-show stage (sunburst wall, chasing marquee bulbs, LED MATLAB COUNT board, spot cones), chunky 3D filler-word blocks that fly into a FILLER PILE; a sunny cartoon 'reel' road with ten brake bumps; ShifuCut scanner/vacuum machine; new angle every 1.2-3 s; shared helpers in videos/_pro/pro.js",
+  "beats": [
+    { "t": 0.0,   "shot": "hostAsk",    "set": "stage", "what": "host in tie + top hat points straight at the viewer, flash + punch-in (hook)" },
+    { "t": 1.65,  "shot": "board1",     "set": "stage", "what": "LED MATLAB COUNT board, the first MATLAB block flies in, counter slams to 01, +1" },
+    { "t": 3.05,  "shot": "gino",       "set": "stage", "what": "host raises his clicker: GINO!" },
+    { "t": 4.0,   "shot": "barrage1",   "set": "stage", "what": "contestant at the TUM podium: MATLAB, MERA MATLAB HAI pop out of the mouth and arc into the pile" },
+    { "t": 5.95,  "shot": "barrage2",   "set": "stage", "what": "wide side angle: BASICALLY, LIKE, YOU KNOW fly into the pile, counter ticks" },
+    { "t": 7.9,   "shot": "pileTop",    "set": "stage", "what": "overhead of the FILLER PILE: TOH, HAAN TOH land with squash" },
+    { "t": 9.95,  "shot": "wideStage",  "set": "stage", "what": "whole stage: ACCHA, WO KYA HAI NA, counter hits 10" },
+    { "t": 11.85, "shot": "ummAah",     "set": "stage", "what": "small grey UMM + AAH blocks; 'SIRF UMM AUR AAH?' gets a red X on 'nahi'" },
+    { "t": 14.8,  "shot": "autopilot",  "set": "stage", "what": "close side: tiny filler pills leak from the mouth nonstop" },
+    { "t": 16.4,  "shot": "binaSoche",  "set": "stage", "what": "eyes closed, thought bubble DIMAAG: AUTOPILOT" },
+    { "t": 18.45, "shot": "ear",        "set": "stage", "what": "viewer in the bleachers: cartoon ear pops, filler blocks hit, three BRAKE signs, viewer jolts" },
+    { "t": 21.6,  "shot": "roadBrake",  "set": "road",  "what": "REEL car (viewer riding) slams the first striped bump on 'brake', brake lights + BRAKE! sign" },
+    { "t": 22.75, "shot": "aerial",     "set": "road",  "what": "aerial: ten bumps, each tagged with a filler; '10 BRAKE / MINUTE' stamp" },
+    { "t": 24.7,  "shot": "rukRuk",     "set": "road",  "what": "chase cam: stop-go jerks on 'ruk ruk', viewer bobbing" },
+    { "t": 27.1,  "shot": "ruknaMat",   "set": "stage", "what": "host leans in: RUKNA MAT! stamp slams" },
+    { "t": 28.45, "shot": "bolteRaho",  "set": "stage", "what": "contestant swaggers: BOLTE RAHO, APNE ANDAAZ MEIN pills, arms up, embers" },
+    { "t": 30.8,  "shot": "machine",    "set": "stage", "what": "low angle: ShifuCut machine drops over the pile with a flash" },
+    { "t": 32.75, "shot": "scan",       "set": "stage", "what": "lime scanner sweeps the pile, FILLER tags pop on every block" },
+    { "t": 34.4,  "shot": "checklist",  "set": "stage", "what": "FILLER SCAN panel ticks UMM, AAH, MATLAB, BASICALLY, LIKE, TOH, ACCHA, YOU KNOW" },
+    { "t": 36.65, "shot": "vacuum",     "set": "stage", "what": "nozzle vacuums every block; golden TUMHARI BAAT rises with sparkles" },
+    { "t": 38.55, "shot": "smooth",     "set": "road",  "what": "bumps gone, REEL car glides, viewer cheers, speed lines, '0 BRAKE'" },
+    { "t": 40.6,  "shot": "tezSaaf",    "set": "road",  "what": "chase cam: TEZ, SAAF, SUNNE LAYAK stamps slam on their words" },
+    { "t": 43.45, "shot": "poll",       "set": "stage", "what": "board turns into FAVOURITE FILLER? poll, vote bars rise, audience hands up" },
+    { "t": 46.65, "shot": "save",       "set": "stage", "what": "contestant + host point up at a SAVE bookmark" },
+    { "t": 48.4,  "shot": "key",        "set": "stage", "what": "crane up: neon MATLAB ignites over the board on the keyword (49.16 s) with confetti" }
+  ]
+}

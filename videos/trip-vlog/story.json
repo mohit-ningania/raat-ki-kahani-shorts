@@ -1,0 +1,143 @@
+{
+ "title": "Trip vlog (TRIP)",
+ "duration": 50.24,
+ "style": "pro (_pro/pro.js)",
+ "sets": [
+  "peaks (sunrise ridge, valley, chai stall, prayer flags, bus)",
+  "desk (gallery of 50 clips, weekend calendar burns)",
+  "app (ShifuCut teal/orange void, timeline)",
+  "camp (night campfire, memories, vlog live, TRIP neon summit)"
+ ],
+ "shots": [
+  {
+   "id": "hook",
+   "set": "peaks",
+   "start": "0"
+  },
+  {
+   "id": "phone",
+   "set": "peaks",
+   "start": "2.2"
+  },
+  {
+   "id": "sunrise",
+   "set": "peaks",
+   "start": "4.85"
+  },
+  {
+   "id": "pahaad",
+   "set": "peaks",
+   "start": "5.9"
+  },
+  {
+   "id": "bole",
+   "set": "peaks",
+   "start": "7.15"
+  },
+  {
+   "id": "plan",
+   "set": "peaks",
+   "start": "8.5"
+  },
+  {
+   "id": "kahani",
+   "set": "peaks",
+   "start": "9.65"
+  },
+  {
+   "id": "dost",
+   "set": "peaks",
+   "start": "10.85"
+  },
+  {
+   "id": "fillers",
+   "set": "peaks",
+   "start": "12.35"
+  },
+  {
+   "id": "fillers2",
+   "set": "peaks",
+   "start": "14.95"
+  },
+  {
+   "id": "chuppi",
+   "set": "peaks",
+   "start": "17.0"
+  },
+  {
+   "id": "hawa",
+   "set": "peaks",
+   "start": "18.75"
+  },
+  {
+   "id": "gallery",
+   "set": "desk",
+   "start": "20.5"
+  },
+  {
+   "id": "edit",
+   "set": "desk",
+   "start": "22.9"
+  },
+  {
+   "id": "burn",
+   "set": "desk",
+   "start": "T.weekend - 0.35"
+  },
+  {
+   "id": "import",
+   "set": "app",
+   "start": "25.95"
+  },
+  {
+   "id": "cutFillers",
+   "set": "app",
+   "start": "28.9"
+  },
+  {
+   "id": "hawaGayab",
+   "set": "app",
+   "start": "30.1"
+  },
+  {
+   "id": "hookFly",
+   "set": "app",
+   "start": "32.45"
+  },
+  {
+   "id": "caps",
+   "set": "app",
+   "start": "35.65"
+  },
+  {
+   "id": "yaadon",
+   "set": "camp",
+   "start": "37.15"
+  },
+  {
+   "id": "vlog",
+   "set": "camp",
+   "start": "39.8"
+  },
+  {
+   "id": "agli",
+   "set": "camp",
+   "start": "42.75"
+  },
+  {
+   "id": "post",
+   "set": "camp",
+   "start": "44.6"
+  },
+  {
+   "id": "save",
+   "set": "camp",
+   "start": "46.85"
+  },
+  {
+   "id": "key",
+   "set": "camp",
+   "start": "48.4"
+  }
+ ]
+}

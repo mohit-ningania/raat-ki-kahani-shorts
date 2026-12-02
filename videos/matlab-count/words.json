@@ -1,0 +1,607 @@
+[
+ {
+  "text": "Tum",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "text": "ek",
+  "start": 0.4,
+  "end": 0.56
+ },
+ {
+  "text": "minute",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "text": "mein",
+  "start": 0.92,
+  "end": 1.12
+ },
+ {
+  "text": "kitni",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "text": "baar",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "text": "matlab",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "text": "bolte",
+  "start": 2.12,
+  "end": 2.32
+ },
+ {
+  "text": "ho?",
+  "start": 2.4,
+  "end": 3.04
+ },
+ {
+  "text": "Gino.",
+  "start": 3.2,
+  "end": 4.0
+ },
+ {
+  "text": "Matlab,",
+  "start": 4.12,
+  "end": 4.8
+ },
+ {
+  "text": "mera",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "text": "matlab",
+  "start": 5.12,
+  "end": 5.36
+ },
+ {
+  "text": "hai,",
+  "start": 5.48,
+  "end": 5.92
+ },
+ {
+  "text": "basically,",
+  "start": 6.04,
+  "end": 6.88
+ },
+ {
+  "text": "like,",
+  "start": 7.08,
+  "end": 7.52
+ },
+ {
+  "text": "you",
+  "start": 7.56,
+  "end": 7.659999999999999
+ },
+ {
+  "text": "know,",
+  "start": 7.68,
+  "end": 8.24
+ },
+ {
+  "text": "toh,",
+  "start": 8.32,
+  "end": 9.04
+ },
+ {
+  "text": "haan",
+  "start": 9.12,
+  "end": 9.28
+ },
+ {
+  "text": "toh,",
+  "start": 9.36,
+  "end": 10.0
+ },
+ {
+  "text": "accha,",
+  "start": 10.08,
+  "end": 10.56
+ },
+ {
+  "text": "wo",
+  "start": 10.64,
+  "end": 10.74
+ },
+ {
+  "text": "kya",
+  "start": 10.8,
+  "end": 10.96
+ },
+ {
+  "text": "hai",
+  "start": 11.04,
+  "end": 11.139999999999999
+ },
+ {
+  "text": "na.",
+  "start": 11.24,
+  "end": 11.84
+ },
+ {
+  "text": "Yeh",
+  "start": 11.88,
+  "end": 12.0
+ },
+ {
+  "text": "sirf",
+  "start": 12.08,
+  "end": 12.48
+ },
+ {
+  "text": "umm",
+  "start": 12.76,
+  "end": 13.04
+ },
+ {
+  "text": "aur",
+  "start": 13.2,
+  "end": 13.36
+ },
+ {
+  "text": "aah",
+  "start": 13.44,
+  "end": 13.68
+ },
+ {
+  "text": "nahi",
+  "start": 13.76,
+  "end": 14.0
+ },
+ {
+  "text": "hain.",
+  "start": 14.08,
+  "end": 14.8
+ },
+ {
+  "text": "Yeh",
+  "start": 14.853,
+  "end": 14.96
+ },
+ {
+  "text": "woh",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "text": "chhote",
+  "start": 15.28,
+  "end": 15.6
+ },
+ {
+  "text": "shabd",
+  "start": 15.64,
+  "end": 15.84
+ },
+ {
+  "text": "hain",
+  "start": 15.92,
+  "end": 16.32
+ },
+ {
+  "text": "jo",
+  "start": 16.4,
+  "end": 16.5
+ },
+ {
+  "text": "tum",
+  "start": 16.52,
+  "end": 16.72
+ },
+ {
+  "text": "bina",
+  "start": 16.8,
+  "end": 17.04
+ },
+ {
+  "text": "soche",
+  "start": 17.12,
+  "end": 17.44
+ },
+ {
+  "text": "bolte",
+  "start": 17.56,
+  "end": 17.76
+ },
+ {
+  "text": "ho.",
+  "start": 17.84,
+  "end": 18.4
+ },
+ {
+  "text": "Aur",
+  "start": 18.48,
+  "end": 18.580000000000002
+ },
+ {
+  "text": "viewer",
+  "start": 18.72,
+  "end": 18.96
+ },
+ {
+  "text": "ke",
+  "start": 19.04,
+  "end": 19.2
+ },
+ {
+  "text": "kaan",
+  "start": 19.24,
+  "end": 19.44
+ },
+ {
+  "text": "mein",
+  "start": 19.52,
+  "end": 19.76
+ },
+ {
+  "text": "har",
+  "start": 19.92,
+  "end": 20.08
+ },
+ {
+  "text": "ek,",
+  "start": 20.16,
+  "end": 20.8
+ },
+ {
+  "text": "ek",
+  "start": 20.92,
+  "end": 21.04
+ },
+ {
+  "text": "chhota",
+  "start": 21.08,
+  "end": 21.44
+ },
+ {
+  "text": "sa",
+  "start": 21.56,
+  "end": 21.68
+ },
+ {
+  "text": "brake",
+  "start": 21.72,
+  "end": 22.0
+ },
+ {
+  "text": "hai.",
+  "start": 22.08,
+  "end": 22.72
+ },
+ {
+  "text": "Ek",
+  "start": 22.8,
+  "end": 22.96
+ },
+ {
+  "text": "minute",
+  "start": 23.04,
+  "end": 23.28
+ },
+ {
+  "text": "mein",
+  "start": 23.36,
+  "end": 23.68
+ },
+ {
+  "text": "das",
+  "start": 23.72,
+  "end": 23.92
+ },
+ {
+  "text": "brake,",
+  "start": 24.0,
+  "end": 24.72
+ },
+ {
+  "text": "toh",
+  "start": 24.76,
+  "end": 24.88
+ },
+ {
+  "text": "reel",
+  "start": 24.96,
+  "end": 25.44
+ },
+ {
+  "text": "ruk",
+  "start": 25.48,
+  "end": 25.68
+ },
+ {
+  "text": "ruk",
+  "start": 25.76,
+  "end": 25.92
+ },
+ {
+  "text": "ke",
+  "start": 25.96,
+  "end": 26.08
+ },
+ {
+  "text": "chalti",
+  "start": 26.12,
+  "end": 26.4
+ },
+ {
+  "text": "hai.",
+  "start": 26.48,
+  "end": 27.12
+ },
+ {
+  "text": "Par",
+  "start": 27.16,
+  "end": 27.28
+ },
+ {
+  "text": "rukna",
+  "start": 27.32,
+  "end": 27.68
+ },
+ {
+  "text": "mat.",
+  "start": 27.72,
+  "end": 28.4
+ },
+ {
+  "text": "Bolte",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "text": "raho,",
+  "start": 28.84,
+  "end": 29.44
+ },
+ {
+  "text": "apne",
+  "start": 29.493,
+  "end": 29.72
+ },
+ {
+  "text": "andaaz",
+  "start": 29.76,
+  "end": 30.133
+ },
+ {
+  "text": "mein.",
+  "start": 30.16,
+  "end": 30.8
+ },
+ {
+  "text": "Phir",
+  "start": 30.84,
+  "end": 31.2
+ },
+ {
+  "text": "ShifuCut",
+  "start": 31.28,
+  "end": 31.84
+ },
+ {
+  "text": "mein",
+  "start": 31.867,
+  "end": 31.967000000000002
+ },
+ {
+  "text": "daalo.",
+  "start": 32.0,
+  "end": 32.76
+ },
+ {
+  "text": "Woh",
+  "start": 32.8,
+  "end": 33.04
+ },
+ {
+  "text": "sirf",
+  "start": 33.067,
+  "end": 33.36
+ },
+ {
+  "text": "umm",
+  "start": 33.44,
+  "end": 33.68
+ },
+ {
+  "text": "nahi,",
+  "start": 33.76,
+  "end": 34.4
+ },
+ {
+  "text": "har",
+  "start": 34.44,
+  "end": 34.56
+ },
+ {
+  "text": "tarah",
+  "start": 34.8,
+  "end": 35.04
+ },
+ {
+  "text": "ka",
+  "start": 35.08,
+  "end": 35.2
+ },
+ {
+  "text": "filler",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "text": "pehchaanta",
+  "start": 35.56,
+  "end": 36.08
+ },
+ {
+  "text": "hai.",
+  "start": 36.12,
+  "end": 36.667
+ },
+ {
+  "text": "Aur",
+  "start": 36.693,
+  "end": 36.8
+ },
+ {
+  "text": "jo",
+  "start": 36.88,
+  "end": 36.980000000000004
+ },
+ {
+  "text": "bachta",
+  "start": 37.04,
+  "end": 37.36
+ },
+ {
+  "text": "hai,",
+  "start": 37.44,
+  "end": 37.84
+ },
+ {
+  "text": "woh",
+  "start": 37.88,
+  "end": 38.0
+ },
+ {
+  "text": "tumhari",
+  "start": 38.08,
+  "end": 38.4
+ },
+ {
+  "text": "baat,",
+  "start": 38.56,
+  "end": 39.28
+ },
+ {
+  "text": "bina",
+  "start": 39.36,
+  "end": 39.6
+ },
+ {
+  "text": "brake",
+  "start": 39.64,
+  "end": 39.92
+ },
+ {
+  "text": "ke.",
+  "start": 40.0,
+  "end": 40.56
+ },
+ {
+  "text": "Tez,",
+  "start": 40.68,
+  "end": 41.28
+ },
+ {
+  "text": "saaf,",
+  "start": 41.36,
+  "end": 42.16
+ },
+ {
+  "text": "sunne",
+  "start": 42.24,
+  "end": 42.48
+ },
+ {
+  "text": "layak.",
+  "start": 42.56,
+  "end": 43.44
+ },
+ {
+  "text": "Ab",
+  "start": 43.52,
+  "end": 43.620000000000005
+ },
+ {
+  "text": "batao,",
+  "start": 43.68,
+  "end": 44.32
+ },
+ {
+  "text": "tumhara",
+  "start": 44.36,
+  "end": 44.8
+ },
+ {
+  "text": "favourite",
+  "start": 44.88,
+  "end": 45.28
+ },
+ {
+  "text": "filler",
+  "start": 45.36,
+  "end": 45.6
+ },
+ {
+  "text": "kaunsa",
+  "start": 45.68,
+  "end": 46.0
+ },
+ {
+  "text": "hai?",
+  "start": 46.08,
+  "end": 46.64
+ },
+ {
+  "text": "Yeh",
+  "start": 46.68,
+  "end": 46.8
+ },
+ {
+  "text": "video",
+  "start": 46.96,
+  "end": 47.12
+ },
+ {
+  "text": "save",
+  "start": 47.2,
+  "end": 47.44
+ },
+ {
+  "text": "kar",
+  "start": 47.52,
+  "end": 47.620000000000005
+ },
+ {
+  "text": "lo,",
+  "start": 47.68,
+  "end": 48.08
+ },
+ {
+  "text": "aur",
+  "start": 48.16,
+  "end": 48.32
+ },
+ {
+  "text": "comment",
+  "start": 48.48,
+  "end": 48.64
+ },
+ {
+  "text": "mein",
+  "start": 48.72,
+  "end": 49.04
+ },
+ {
+  "text": "MATLAB",
+  "start": 49.16,
+  "end": 49.44
+ },
+ {
+  "text": "likho.",
+  "start": 49.52,
+  "end": 50.08
+ }
+]

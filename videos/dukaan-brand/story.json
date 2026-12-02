@@ -1,0 +1,134 @@
+{
+ "title": "Chhoti dukaan, badi reel (BRAND)",
+ "duration": 48.8,
+ "keyword": "BRAND",
+ "keywordAt": 47.92,
+ "shots": [
+  {
+   "id": "hook",
+   "set": "bazaar",
+   "start": 0.0,
+   "beat": "Shop shutter rolls up on Didi's tiny colourful clothing shop (fabric rolls, dupattas, marigolds), confetti"
+  },
+  {
+   "id": "product",
+   "set": "bazaar",
+   "start": 1.5,
+   "beat": "Counter close-up: new pink fabric bolt with a NAYA! pop"
+  },
+  {
+   "id": "budget",
+   "set": "bazaar",
+   "start": 2.85,
+   "beat": "Low angle on a YOUR AD HERE billboard; 'AD BUDGET ₹0' tag slams on 'zero'"
+  },
+  {
+   "id": "phone",
+   "set": "bazaar",
+   "start": 5.0,
+   "beat": "Didi picks up her phone on 'uthaya'"
+  },
+  {
+   "id": "bolna",
+   "set": "bazaar",
+   "start": 7.0,
+   "beat": "Over the shoulder: Didi talks to her phone, bazaar lane with passers-by behind"
+  },
+  {
+   "id": "fill1",
+   "set": "bazaar",
+   "start": 9.7,
+   "beat": "Filler tags float out: ACCHA TOH, YEH DEKHO, MATLAB"
+  },
+  {
+   "id": "fill2",
+   "set": "bazaar",
+   "start": 12.1,
+   "beat": "The kapda unfurls over the counter, HAAN TOH, ₹499 price tag swings"
+  },
+  {
+   "id": "shor",
+   "set": "bazaar",
+   "start": 15.1,
+   "beat": "ATAK... ATAK tags glitch; scooters zip past honking (PEEP PEEP / BHAIYA, SIDE!), handheld dutch"
+  },
+  {
+   "id": "ghab",
+   "set": "bazaar",
+   "start": 18.2,
+   "beat": "Close-up: POST KAREIN? dialog, finger hovering, sweat drops, GHABRAAHAT!, dolly-zoom"
+  },
+  {
+   "id": "import",
+   "set": "app",
+   "start": 21.2,
+   "beat": "ShifuCut space (plum/gold silk ribbons): raw clip film flies into the portal"
+  },
+  {
+   "id": "cut",
+   "set": "app",
+   "start": 23.4,
+   "beat": "Timeline: filler blocks laser-cut on 'kate', PAUSE blocks vanish on 'gayab', rest snap together"
+  },
+  {
+   "id": "sachchi",
+   "set": "app",
+   "start": 26.4,
+   "beat": "SACHCHI LINE block glows gold; 'YEH KAPDA MAINE KHUD CHUNA HAI' appears word by word"
+  },
+  {
+   "id": "hook2",
+   "set": "app",
+   "start": 30.7,
+   "beat": "The gold block flies to the front: HOOK + PEHLI LINE"
+  },
+  {
+   "id": "caps",
+   "set": "app",
+   "start": 32.85,
+   "beat": "Caption pills spring in: YEH KAPDA / MAINE KHUD / CHUNA HAI"
+  },
+  {
+   "id": "adreel",
+   "set": "app",
+   "start": 33.95,
+   "beat": "Phone shows an ad-quality reel with Didi and her line; AD JAISI REEL ✓"
+  },
+  {
+   "id": "bina",
+   "set": "app",
+   "start": 36.0,
+   "beat": "AGENCY and MODEL cards get red X; SIRF PHONE ✓"
+  },
+  {
+   "id": "customers",
+   "set": "bazaar",
+   "start": 38.2,
+   "beat": "Customers walk up to the shop repeating the line in speech bubbles; Didi cheers"
+  },
+  {
+   "id": "brand",
+   "set": "bazaar",
+   "start": 41.15,
+   "beat": "A giant glossy BIG BRAND balloon inflates, then deflates and drops on 'nahi'"
+  },
+  {
+   "id": "glow",
+   "set": "bazaar",
+   "start": 43.5,
+   "beat": "Didi's small shop glows warm with sparkles; BAAT SACHCHI ✓"
+  },
+  {
+   "id": "save",
+   "set": "bazaar",
+   "start": 45.45,
+   "beat": "Didi points up at a SAVE bookmark"
+  },
+  {
+   "id": "key",
+   "set": "bazaar",
+   "start": 47.8,
+   "beat": "Neon BRAND ignites over the shop sign on the keyword, confetti"
+  }
+ ]
+}

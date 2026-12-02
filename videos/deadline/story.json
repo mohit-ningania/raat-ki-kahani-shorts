@@ -1,0 +1,133 @@
+{
+ "title": "Deadline (gyaarah baje)",
+ "keyword": "DEADLINE",
+ "genre": "thriller",
+ "duration": 50.3,
+ "beats": [
+  {
+   "t": 0.0,
+   "id": "hook",
+   "what": "Wall clock 10:48, red alarm beacon sweeps, DEADLINE 11:00 stamp slams"
+  },
+  {
+   "t": 1.6,
+   "id": "wide",
+   "what": "Creator typing in the red room, clock + contract behind"
+  },
+  {
+   "t": 3.35,
+   "id": "ots",
+   "what": "Monitor: NO EDIT, red X on 'nahi'"
+  },
+  {
+   "t": 5.9,
+   "id": "raw",
+   "what": "RAW 20:00 filmstrip unspools over the desk"
+  },
+  {
+   "t": 8.0,
+   "id": "tags",
+   "what": "Glitch filler tags MATLAB / BASICALLY / WO KYA HAI NA on the playback"
+  },
+  {
+   "t": 10.6,
+   "id": "facepalm",
+   "what": "Creator facepalms under a glitching tag"
+  },
+  {
+   "t": 11.95,
+   "id": "phone",
+   "what": "Phone: EDITOR calling... -> SWITCHED OFF"
+  },
+  {
+   "t": 14.2,
+   "id": "tick",
+   "what": "Macro second hand, dutch angle, heartbeat punches"
+  },
+  {
+   "t": 15.7,
+   "id": "pachaas",
+   "what": "Readout slams 10:50"
+  },
+  {
+   "t": 17.4,
+   "id": "sweat",
+   "what": "Sweat drop, rising shake, cower on 'gayi'"
+  },
+  {
+   "t": 19.55,
+   "id": "cancel",
+   "what": "CANCEL stamp hits the brand-deal contract"
+  },
+  {
+   "t": 21.1,
+   "id": "koshish",
+   "what": "Creator stands and pushes: aakhri koshish"
+  },
+  {
+   "t": 22.5,
+   "id": "import",
+   "what": "Raw strip dragged into the ShifuCut portal"
+  },
+  {
+   "t": 24.55,
+   "id": "cuts",
+   "what": "Laser slices fillers, stutter blocks poof"
+  },
+  {
+   "t": 27.75,
+   "id": "hookFly",
+   "what": "Scanner finds DUMDAAR LINE, it rockets to the front as HOOK"
+  },
+  {
+   "t": 30.45,
+   "id": "caps",
+   "what": "Caption pills spring in, @BRAND bold"
+  },
+  {
+   "t": 33.3,
+   "id": "chhappan",
+   "what": "Readout 10:56, frantic typing"
+  },
+  {
+   "t": 34.85,
+   "id": "export",
+   "what": "EXPORT pressed, upload bar fills"
+  },
+  {
+   "t": 36.7,
+   "id": "unsath",
+   "what": "10:59 close-up, max shake, fast heartbeat"
+  },
+  {
+   "t": 38.3,
+   "id": "sent",
+   "what": "SENT check, confetti, red -> blue"
+  },
+  {
+   "t": 39.25,
+   "id": "relief",
+   "what": "Arms up then slump, exhale, 1 MINUTE BACHA"
+  },
+  {
+   "t": 40.95,
+   "id": "seekha",
+   "what": "Calm blue room, thinking"
+  },
+  {
+   "t": 43.05,
+   "id": "darr",
+   "what": "DARR? / DEADLINE crossed / ! EDITING !"
+  },
+  {
+   "t": 46.7,
+   "id": "save",
+   "what": "SAVE bookmark"
+  },
+  {
+   "t": 48.35,
+   "id": "key",
+   "what": "Neon DEADLINE ignites on the keyword (49.28)"
+  }
+ ]
+}

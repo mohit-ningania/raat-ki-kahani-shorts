@@ -1,0 +1,607 @@
+[
+ {
+  "text": "Raat",
+  "start": 0.0,
+  "end": 0.273
+ },
+ {
+  "text": "do",
+  "start": 0.273,
+  "end": 0.546
+ },
+ {
+  "text": "baje,",
+  "start": 0.546,
+  "end": 0.99
+ },
+ {
+  "text": "ek",
+  "start": 1.48,
+  "end": 1.683
+ },
+ {
+  "text": "ghost",
+  "start": 1.683,
+  "end": 1.885
+ },
+ {
+  "text": "hunter",
+  "start": 1.885,
+  "end": 2.215
+ },
+ {
+  "text": "ne",
+  "start": 2.215,
+  "end": 2.417
+ },
+ {
+  "text": "purani",
+  "start": 2.417,
+  "end": 2.873
+ },
+ {
+  "text": "haveli",
+  "start": 2.873,
+  "end": 3.329
+ },
+ {
+  "text": "mein",
+  "start": 3.329,
+  "end": 3.532
+ },
+ {
+  "text": "camera",
+  "start": 3.532,
+  "end": 3.988
+ },
+ {
+  "text": "on",
+  "start": 3.988,
+  "end": 4.191
+ },
+ {
+  "text": "chhoda.",
+  "start": 4.191,
+  "end": 4.52
+ },
+ {
+  "text": "Chalis",
+  "start": 5.12,
+  "end": 5.403
+ },
+ {
+  "text": "minute",
+  "start": 5.403,
+  "end": 5.794
+ },
+ {
+  "text": "ki",
+  "start": 5.794,
+  "end": 5.968
+ },
+ {
+  "text": "recording.",
+  "start": 5.968,
+  "end": 6.36
+ },
+ {
+  "text": "Subah",
+  "start": 6.92,
+  "end": 7.335
+ },
+ {
+  "text": "dekhi,",
+  "start": 7.335,
+  "end": 7.75
+ },
+ {
+  "text": "toh",
+  "start": 8.03,
+  "end": 8.198
+ },
+ {
+  "text": "kuch",
+  "start": 8.198,
+  "end": 8.367
+ },
+ {
+  "text": "nahi.",
+  "start": 8.367,
+  "end": 8.64
+ },
+ {
+  "text": "Sirf",
+  "start": 9.15,
+  "end": 9.445
+ },
+ {
+  "text": "andhera,",
+  "start": 9.445,
+  "end": 10.11
+ },
+ {
+  "text": "hawa,",
+  "start": 10.32,
+  "end": 10.78
+ },
+ {
+  "text": "aur",
+  "start": 11.17,
+  "end": 11.395
+ },
+ {
+  "text": "uski",
+  "start": 11.395,
+  "end": 11.76
+ },
+ {
+  "text": "apni",
+  "start": 11.76,
+  "end": 12.125
+ },
+ {
+  "text": "saansein.",
+  "start": 12.125,
+  "end": 12.49
+ },
+ {
+  "text": "Usne",
+  "start": 13.24,
+  "end": 13.523
+ },
+ {
+  "text": "file",
+  "start": 13.523,
+  "end": 13.805
+ },
+ {
+  "text": "delete",
+  "start": 13.805,
+  "end": 14.197
+ },
+ {
+  "text": "karne",
+  "start": 14.197,
+  "end": 14.479
+ },
+ {
+  "text": "ke",
+  "start": 14.479,
+  "end": 14.653
+ },
+ {
+  "text": "liye",
+  "start": 14.653,
+  "end": 14.827
+ },
+ {
+  "text": "uthayi.",
+  "start": 14.827,
+  "end": 15.11
+ },
+ {
+  "text": "Phir",
+  "start": 15.74,
+  "end": 15.957
+ },
+ {
+  "text": "socha,",
+  "start": 15.957,
+  "end": 16.31
+ },
+ {
+  "text": "ek",
+  "start": 16.68,
+  "end": 16.882
+ },
+ {
+  "text": "baar",
+  "start": 16.882,
+  "end": 17.083
+ },
+ {
+  "text": "ShifuCut",
+  "start": 17.083,
+  "end": 17.536
+ },
+ {
+  "text": "mein",
+  "start": 17.536,
+  "end": 17.738
+ },
+ {
+  "text": "daal",
+  "start": 17.738,
+  "end": 17.939
+ },
+ {
+  "text": "ke",
+  "start": 17.939,
+  "end": 18.141
+ },
+ {
+  "text": "dekhta",
+  "start": 18.141,
+  "end": 18.468
+ },
+ {
+  "text": "hoon.",
+  "start": 18.468,
+  "end": 18.67
+ },
+ {
+  "text": "Khaali",
+  "start": 19.45,
+  "end": 19.834
+ },
+ {
+  "text": "hisse",
+  "start": 19.834,
+  "end": 20.218
+ },
+ {
+  "text": "kat",
+  "start": 20.218,
+  "end": 20.454
+ },
+ {
+  "text": "gaye.",
+  "start": 20.454,
+  "end": 20.69
+ },
+ {
+  "text": "Hawa",
+  "start": 21.21,
+  "end": 21.758
+ },
+ {
+  "text": "ki",
+  "start": 21.758,
+  "end": 22.096
+ },
+ {
+  "text": "lambi",
+  "start": 22.096,
+  "end": 22.644
+ },
+ {
+  "text": "awaaz",
+  "start": 22.644,
+  "end": 23.193
+ },
+ {
+  "text": "gayab.",
+  "start": 23.193,
+  "end": 23.53
+ },
+ {
+  "text": "Aur",
+  "start": 23.96,
+  "end": 24.149
+ },
+ {
+  "text": "chalis",
+  "start": 24.149,
+  "end": 24.456
+ },
+ {
+  "text": "minute",
+  "start": 24.456,
+  "end": 24.882
+ },
+ {
+  "text": "mein",
+  "start": 24.882,
+  "end": 25.071
+ },
+ {
+  "text": "se,",
+  "start": 25.071,
+  "end": 25.26
+ },
+ {
+  "text": "sirf",
+  "start": 25.54,
+  "end": 25.81
+ },
+ {
+  "text": "saat",
+  "start": 25.81,
+  "end": 26.081
+ },
+ {
+  "text": "second",
+  "start": 26.081,
+  "end": 26.52
+ },
+ {
+  "text": "bache.",
+  "start": 26.52,
+  "end": 26.96
+ },
+ {
+  "text": "Saat",
+  "start": 27.46,
+  "end": 27.799
+ },
+ {
+  "text": "second",
+  "start": 27.799,
+  "end": 28.35
+ },
+ {
+  "text": "jo",
+  "start": 28.62,
+  "end": 28.82
+ },
+ {
+  "text": "usne",
+  "start": 28.82,
+  "end": 29.145
+ },
+ {
+  "text": "khud",
+  "start": 29.145,
+  "end": 29.345
+ },
+ {
+  "text": "kabhi",
+  "start": 29.345,
+  "end": 29.67
+ },
+ {
+  "text": "sune",
+  "start": 29.67,
+  "end": 29.995
+ },
+ {
+  "text": "hi",
+  "start": 29.995,
+  "end": 30.195
+ },
+ {
+  "text": "nahi",
+  "start": 30.195,
+  "end": 30.52
+ },
+ {
+  "text": "the.",
+  "start": 30.52,
+  "end": 30.72
+ },
+ {
+  "text": "Ek",
+  "start": 31.25,
+  "end": 31.574
+ },
+ {
+  "text": "dheemi",
+  "start": 31.574,
+  "end": 32.1
+ },
+ {
+  "text": "si",
+  "start": 32.1,
+  "end": 32.424
+ },
+ {
+  "text": "awaaz.",
+  "start": 32.424,
+  "end": 32.95
+ },
+ {
+  "text": "Uske",
+  "start": 33.39,
+  "end": 33.829
+ },
+ {
+  "text": "naam",
+  "start": 33.829,
+  "end": 34.099
+ },
+ {
+  "text": "ke",
+  "start": 34.099,
+  "end": 34.37
+ },
+ {
+  "text": "saath.",
+  "start": 34.37,
+  "end": 34.64
+ },
+ {
+  "text": "ShifuCut",
+  "start": 35.24,
+  "end": 35.761
+ },
+ {
+  "text": "ne",
+  "start": 35.761,
+  "end": 35.993
+ },
+ {
+  "text": "wahi",
+  "start": 35.993,
+  "end": 36.369
+ },
+ {
+  "text": "pal",
+  "start": 36.369,
+  "end": 36.601
+ },
+ {
+  "text": "hook",
+  "start": 36.601,
+  "end": 36.832
+ },
+ {
+  "text": "bana",
+  "start": 36.832,
+  "end": 37.208
+ },
+ {
+  "text": "diya.",
+  "start": 37.208,
+  "end": 37.44
+ },
+ {
+  "text": "Reel",
+  "start": 37.89,
+  "end": 38.143
+ },
+ {
+  "text": "ka",
+  "start": 38.143,
+  "end": 38.397
+ },
+ {
+  "text": "pehla",
+  "start": 38.397,
+  "end": 38.978
+ },
+ {
+  "text": "second.",
+  "start": 38.978,
+  "end": 39.39
+ },
+ {
+  "text": "Woh",
+  "start": 39.84,
+  "end": 40.051
+ },
+ {
+  "text": "reel",
+  "start": 40.051,
+  "end": 40.262
+ },
+ {
+  "text": "ab",
+  "start": 40.262,
+  "end": 40.673
+ },
+ {
+  "text": "bhi",
+  "start": 40.673,
+  "end": 40.885
+ },
+ {
+  "text": "chal",
+  "start": 40.885,
+  "end": 41.096
+ },
+ {
+  "text": "rahi",
+  "start": 41.096,
+  "end": 41.439
+ },
+ {
+  "text": "hai.",
+  "start": 41.439,
+  "end": 41.65
+ },
+ {
+  "text": "Aur",
+  "start": 42.1,
+  "end": 42.3
+ },
+ {
+  "text": "woh",
+  "start": 42.3,
+  "end": 42.5
+ },
+ {
+  "text": "haveli...",
+  "start": 42.5,
+  "end": 42.95
+ },
+ {
+  "text": "ab",
+  "start": 43.45,
+  "end": 43.703
+ },
+ {
+  "text": "bhi",
+  "start": 43.703,
+  "end": 43.956
+ },
+ {
+  "text": "khaali",
+  "start": 43.956,
+  "end": 44.367
+ },
+ {
+  "text": "hai.",
+  "start": 44.367,
+  "end": 44.62
+ },
+ {
+  "text": "Kya",
+  "start": 45.17,
+  "end": 45.388
+ },
+ {
+  "text": "tum",
+  "start": 45.388,
+  "end": 45.607
+ },
+ {
+  "text": "sun",
+  "start": 45.607,
+  "end": 45.825
+ },
+ {
+  "text": "paaoge?",
+  "start": 45.825,
+  "end": 46.18
+ },
+ {
+  "text": "Yeh",
+  "start": 46.69,
+  "end": 46.876
+ },
+ {
+  "text": "video",
+  "start": 46.876,
+  "end": 47.177
+ },
+ {
+  "text": "save",
+  "start": 47.177,
+  "end": 47.479
+ },
+ {
+  "text": "kar",
+  "start": 47.479,
+  "end": 47.664
+ },
+ {
+  "text": "lo,",
+  "start": 47.664,
+  "end": 47.85
+ },
+ {
+  "text": "aur",
+  "start": 48.15,
+  "end": 48.376
+ },
+ {
+  "text": "comment",
+  "start": 48.376,
+  "end": 48.744
+ },
+ {
+  "text": "mein",
+  "start": 48.744,
+  "end": 48.97
+ },
+ {
+  "text": "DARR",
+  "start": 49.14,
+  "end": 49.437
+ },
+ {
+  "text": "likho.",
+  "start": 49.437,
+  "end": 49.92
+ }
+]

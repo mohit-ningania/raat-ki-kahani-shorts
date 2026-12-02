@@ -33,6 +33,21 @@ Each video is a folder under `videos/<slug>/`:
 | 13 | Bina captions ke post | `videos/bina-captions` | CAPTION |
 | 14 | Pehle 3 second barbaad | `videos/pehle-teen-second` | HOOK |
 | 15 | Phone ka default editor | `videos/gallery-editor` | 2GHANTE |
+| 16 | GTA VI: game sabka, reaction tumhara | `videos/gta6` | GTA6 |
+| 17 | Haveli ki raat ki recording | `videos/haveli-darr` | DARR |
+| 18 | Raat 11 baje ki deadline | `videos/deadline` | DEADLINE |
+| 19 | Woh ek line | `videos/woh-ek-line` | LINE |
+| 20 | Trip vlog jo post nahi hua | `videos/trip-vlog` | TRIP |
+| 21 | Breaking news: editing chor | `videos/breaking-news` | NEWS |
+| 22 | Kitni baar matlab? | `videos/matlab-count` | MATLAB |
+| 23 | Bina script ki reel | `videos/bina-script` | NOSCRIPT |
+| 24 | Match ke baad ka gussa | `videos/match-rant` | MATCH |
+| 25 | Idea ki race | `videos/idea-race` | FAST |
+| 26 | Chhoti dukaan, sachchi line | `videos/dukaan-brand` | BRAND |
+| 27 | Mummy ki cooking video | `videos/mummy-cooking` | MUMMY |
+| 28 | Khabar pe pehli raay | `videos/khabar-react` | REACT |
+
+Videos 16 to 28 share the helper module `videos/_pro/pro.js` (easing, neon signs, particles, camera moves); copy `videos/_pro` along with any of them when rebuilding.
 
 ## Music credit (required in every video description)
 

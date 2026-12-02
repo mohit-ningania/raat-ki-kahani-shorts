@@ -1,0 +1,607 @@
+[
+ {
+  "text": "Ek",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "text": "reel",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "text": "ne",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "text": "ek",
+  "start": 0.96,
+  "end": 1.12
+ },
+ {
+  "text": "raat",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "text": "mein",
+  "start": 1.52,
+  "end": 1.76
+ },
+ {
+  "text": "das",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "text": "lakh",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "text": "views",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "text": "kiye.",
+  "start": 2.88,
+  "end": 3.68
+ },
+ {
+  "text": "Aur",
+  "start": 3.707,
+  "end": 3.807
+ },
+ {
+  "text": "creator",
+  "start": 3.92,
+  "end": 4.32
+ },
+ {
+  "text": "ko",
+  "start": 4.44,
+  "end": 4.56
+ },
+ {
+  "text": "khud",
+  "start": 4.6,
+  "end": 4.72
+ },
+ {
+  "text": "nahi",
+  "start": 4.8,
+  "end": 4.96
+ },
+ {
+  "text": "pata",
+  "start": 5.0,
+  "end": 5.2
+ },
+ {
+  "text": "tha",
+  "start": 5.28,
+  "end": 5.38
+ },
+ {
+  "text": "kyun.",
+  "start": 5.44,
+  "end": 6.24
+ },
+ {
+  "text": "Usne",
+  "start": 6.32,
+  "end": 6.48
+ },
+ {
+  "text": "bas",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "text": "paanch",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "text": "minute",
+  "start": 7.2,
+  "end": 7.6
+ },
+ {
+  "text": "bina",
+  "start": 7.68,
+  "end": 7.84
+ },
+ {
+  "text": "script",
+  "start": 8.0,
+  "end": 8.16
+ },
+ {
+  "text": "ke",
+  "start": 8.24,
+  "end": 8.34
+ },
+ {
+  "text": "bola",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "text": "tha.",
+  "start": 8.68,
+  "end": 9.2
+ },
+ {
+  "text": "Idhar",
+  "start": 9.28,
+  "end": 9.44
+ },
+ {
+  "text": "udhar",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "text": "ki",
+  "start": 9.76,
+  "end": 9.86
+ },
+ {
+  "text": "baatein.",
+  "start": 9.88,
+  "end": 10.56
+ },
+ {
+  "text": "Like,",
+  "start": 10.64,
+  "end": 11.28
+ },
+ {
+  "text": "mujhe",
+  "start": 11.333,
+  "end": 11.52
+ },
+ {
+  "text": "lagta",
+  "start": 11.64,
+  "end": 11.84
+ },
+ {
+  "text": "hai,",
+  "start": 11.92,
+  "end": 12.48
+ },
+ {
+  "text": "toh",
+  "start": 12.6,
+  "end": 12.88
+ },
+ {
+  "text": "basically.",
+  "start": 13.12,
+  "end": 14.0
+ },
+ {
+  "text": "Kuch",
+  "start": 14.04,
+  "end": 14.16
+ },
+ {
+  "text": "khaas",
+  "start": 14.24,
+  "end": 14.48
+ },
+ {
+  "text": "nahi.",
+  "start": 14.56,
+  "end": 15.36
+ },
+ {
+  "text": "Phir",
+  "start": 15.4,
+  "end": 15.6
+ },
+ {
+  "text": "ShifuCut",
+  "start": 15.68,
+  "end": 16.08
+ },
+ {
+  "text": "mein",
+  "start": 16.16,
+  "end": 16.26
+ },
+ {
+  "text": "daala.",
+  "start": 16.32,
+  "end": 17.04
+ },
+ {
+  "text": "Aur",
+  "start": 17.08,
+  "end": 17.2
+ },
+ {
+  "text": "reel",
+  "start": 17.28,
+  "end": 17.52
+ },
+ {
+  "text": "ki",
+  "start": 17.6,
+  "end": 17.700000000000003
+ },
+ {
+  "text": "shuruaat",
+  "start": 17.72,
+  "end": 18.16
+ },
+ {
+  "text": "mein",
+  "start": 18.2,
+  "end": 18.48
+ },
+ {
+  "text": "ek",
+  "start": 18.6,
+  "end": 18.72
+ },
+ {
+  "text": "line",
+  "start": 18.8,
+  "end": 18.96
+ },
+ {
+  "text": "thi,",
+  "start": 19.04,
+  "end": 19.52
+ },
+ {
+  "text": "jo",
+  "start": 19.6,
+  "end": 19.700000000000003
+ },
+ {
+  "text": "usne",
+  "start": 19.76,
+  "end": 20.08
+ },
+ {
+  "text": "chauthe",
+  "start": 20.16,
+  "end": 20.48
+ },
+ {
+  "text": "minute",
+  "start": 20.56,
+  "end": 20.8
+ },
+ {
+  "text": "mein,",
+  "start": 20.84,
+  "end": 21.12
+ },
+ {
+  "text": "bolte",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "text": "bolte",
+  "start": 21.52,
+  "end": 21.76
+ },
+ {
+  "text": "kahi",
+  "start": 21.84,
+  "end": 22.0
+ },
+ {
+  "text": "thi.",
+  "start": 22.08,
+  "end": 22.72
+ },
+ {
+  "text": "Use",
+  "start": 22.84,
+  "end": 22.96
+ },
+ {
+  "text": "yaad",
+  "start": 23.04,
+  "end": 23.28
+ },
+ {
+  "text": "bhi",
+  "start": 23.36,
+  "end": 23.46
+ },
+ {
+  "text": "nahi",
+  "start": 23.48,
+  "end": 23.6
+ },
+ {
+  "text": "thi.",
+  "start": 23.68,
+  "end": 24.48
+ },
+ {
+  "text": "Wahi",
+  "start": 24.56,
+  "end": 24.8
+ },
+ {
+  "text": "line",
+  "start": 24.88,
+  "end": 25.2
+ },
+ {
+  "text": "logon",
+  "start": 25.28,
+  "end": 25.6
+ },
+ {
+  "text": "ke",
+  "start": 25.68,
+  "end": 25.78
+ },
+ {
+  "text": "dil",
+  "start": 25.92,
+  "end": 26.08
+ },
+ {
+  "text": "pe",
+  "start": 26.16,
+  "end": 26.26
+ },
+ {
+  "text": "lagi.",
+  "start": 26.32,
+  "end": 27.04
+ },
+ {
+  "text": "Comments",
+  "start": 27.24,
+  "end": 27.44
+ },
+ {
+  "text": "mein",
+  "start": 27.48,
+  "end": 27.6
+ },
+ {
+  "text": "log",
+  "start": 27.72,
+  "end": 27.84
+ },
+ {
+  "text": "wahi",
+  "start": 28.0,
+  "end": 28.24
+ },
+ {
+  "text": "line",
+  "start": 28.36,
+  "end": 28.48
+ },
+ {
+  "text": "likh",
+  "start": 28.56,
+  "end": 28.667
+ },
+ {
+  "text": "rahe",
+  "start": 28.693,
+  "end": 28.88
+ },
+ {
+  "text": "the.",
+  "start": 29.0,
+  "end": 29.76
+ },
+ {
+  "text": "ShifuCut",
+  "start": 29.8,
+  "end": 30.32
+ },
+ {
+  "text": "ne",
+  "start": 30.44,
+  "end": 30.56
+ },
+ {
+  "text": "paanch",
+  "start": 30.6,
+  "end": 30.8
+ },
+ {
+  "text": "minute",
+  "start": 30.96,
+  "end": 31.2
+ },
+ {
+  "text": "mein",
+  "start": 31.24,
+  "end": 31.36
+ },
+ {
+  "text": "se",
+  "start": 31.44,
+  "end": 31.6
+ },
+ {
+  "text": "woh",
+  "start": 31.68,
+  "end": 31.92
+ },
+ {
+  "text": "ek",
+  "start": 32.04,
+  "end": 32.16
+ },
+ {
+  "text": "line",
+  "start": 32.24,
+  "end": 32.48
+ },
+ {
+  "text": "dhoondh",
+  "start": 32.52,
+  "end": 32.76
+ },
+ {
+  "text": "nikaali,",
+  "start": 32.8,
+  "end": 33.52
+ },
+ {
+  "text": "aur",
+  "start": 33.64,
+  "end": 33.76
+ },
+ {
+  "text": "sabse",
+  "start": 33.84,
+  "end": 34.16
+ },
+ {
+  "text": "aage",
+  "start": 34.2,
+  "end": 34.4
+ },
+ {
+  "text": "laga",
+  "start": 34.44,
+  "end": 34.64
+ },
+ {
+  "text": "di.",
+  "start": 34.72,
+  "end": 35.44
+ },
+ {
+  "text": "Tumhari",
+  "start": 35.48,
+  "end": 35.92
+ },
+ {
+  "text": "agli",
+  "start": 36.0,
+  "end": 36.24
+ },
+ {
+  "text": "viral",
+  "start": 36.4,
+  "end": 36.64
+ },
+ {
+  "text": "line",
+  "start": 36.72,
+  "end": 36.96
+ },
+ {
+  "text": "bhi",
+  "start": 37.0,
+  "end": 37.12
+ },
+ {
+  "text": "shayad...",
+  "start": 37.2,
+  "end": 38.24
+ },
+ {
+  "text": "tumhari",
+  "start": 38.293,
+  "end": 38.64
+ },
+ {
+  "text": "kisi",
+  "start": 38.68,
+  "end": 38.96
+ },
+ {
+  "text": "lambi",
+  "start": 39.04,
+  "end": 39.36
+ },
+ {
+  "text": "recording",
+  "start": 39.44,
+  "end": 39.92
+ },
+ {
+  "text": "mein",
+  "start": 39.96,
+  "end": 40.16
+ },
+ {
+  "text": "chhupi",
+  "start": 40.2,
+  "end": 40.48
+ },
+ {
+  "text": "baithi",
+  "start": 40.52,
+  "end": 40.8
+ },
+ {
+  "text": "hai.",
+  "start": 40.88,
+  "end": 41.6
+ },
+ {
+  "text": "Yeh",
+  "start": 41.68,
+  "end": 41.78
+ },
+ {
+  "text": "video",
+  "start": 41.84,
+  "end": 42.08
+ },
+ {
+  "text": "save",
+  "start": 42.24,
+  "end": 42.48
+ },
+ {
+  "text": "kar",
+  "start": 42.56,
+  "end": 42.660000000000004
+ },
+ {
+  "text": "lo,",
+  "start": 42.72,
+  "end": 43.12
+ },
+ {
+  "text": "aur",
+  "start": 43.2,
+  "end": 43.300000000000004
+ },
+ {
+  "text": "comment",
+  "start": 43.36,
+  "end": 43.68
+ },
+ {
+  "text": "mein",
+  "start": 43.76,
+  "end": 43.92
+ },
+ {
+  "text": "LINE",
+  "start": 44.0,
+  "end": 44.24
+ },
+ {
+  "text": "likho.",
+  "start": 44.32,
+  "end": 44.88
+ }
+]

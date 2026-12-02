@@ -1,0 +1,146 @@
+{
+ "title": "Woh ek line",
+ "keyword": "LINE",
+ "duration": 44.8,
+ "style": "suspense / mystery reveal: night detective den (cork board, red strings, magnifier), dark archive with a 5-minute film strip, spotlight and scanner, ShifuCut holo space (portal, reel, crowd, comment flood, timeline + magnet). Shared helpers ../_pro/pro.js",
+ "beats": [
+  {
+   "t": 0.0,
+   "shot": "counter",
+   "set": "den",
+   "what": "phone close-up: view counter races to 10,00,000, punch-ins on das / lakh"
+  },
+  {
+   "t": 2.09,
+   "shot": "lakh",
+   "set": "den",
+   "what": "dutch low angle on the phone, gold 10,00,000, burst + flash on views"
+  },
+  {
+   "t": 2.88,
+   "shot": "wide",
+   "set": "den",
+   "what": "wide night den: hearts stream off the phone, creator jolts in shock"
+  },
+  {
+   "t": 3.7,
+   "shot": "puzzled",
+   "set": "den",
+   "what": "creator thinks / shrugs, gold and steel ? marks, slow dutch"
+  },
+  {
+   "t": 5.36,
+   "shot": "kyun",
+   "set": "den",
+   "what": "neon KYUN? slams onto the cork board with red sparks + boom"
+  },
+  {
+   "t": 6.27,
+   "shot": "board",
+   "set": "den",
+   "what": "detective with magnifier walks to the board; 5:00 RAW pinned, SCRIPT gets a red X"
+  },
+  {
+   "t": 9.18,
+   "shot": "strings",
+   "set": "den",
+   "what": "red strings shoot pin to pin (idhar -> udhar whip)"
+  },
+  {
+   "t": 10.5,
+   "shot": "ramble",
+   "set": "archive",
+   "what": "tracking along the 5-minute film strip; filler tags LIKE / MUJHE LAGTA HAI / TOH / BASICALLY pop"
+  },
+  {
+   "t": 13.94,
+   "shot": "khaas",
+   "set": "archive",
+   "what": "high angle, strip greys out, KUCH KHAAS NAHI stamp"
+  },
+  {
+   "t": 15.35,
+   "shot": "import",
+   "set": "holo",
+   "what": "strip slides into the ShifuCut portal"
+  },
+  {
+   "t": 16.95,
+   "shot": "reel",
+   "set": "holo",
+   "what": "reel phone opens on the golden line; LINE #1 tag"
+  },
+  {
+   "t": 19.5,
+   "shot": "scan",
+   "set": "archive",
+   "what": "scanner sweeps the timecode ruler to 4:00, dolly-zoom, gold flash"
+  },
+  {
+   "t": 20.85,
+   "shot": "clue",
+   "set": "archive",
+   "what": "golden frame at 4:00 under a spotlight pulses on bolte bolte"
+  },
+  {
+   "t": 22.79,
+   "shot": "yaad",
+   "set": "den",
+   "what": "creator facepalms / shrugs, empty memory bubble"
+  },
+  {
+   "t": 24.51,
+   "shot": "crowd",
+   "set": "holo",
+   "what": "gold line banner over a cheering crowd, big heart on dil"
+  },
+  {
+   "t": 27.19,
+   "shot": "flood",
+   "set": "holo",
+   "what": "comment flood, every comment quotes the same line, tilt up"
+  },
+  {
+   "t": 29.7,
+   "shot": "tline",
+   "set": "holo",
+   "what": "5-minute timeline, scanner finds the gold LINE block at 4:00"
+  },
+  {
+   "t": 32.4,
+   "shot": "magnet",
+   "set": "holo",
+   "what": "magnet descends and pulls the gold block out"
+  },
+  {
+   "t": 33.79,
+   "shot": "front",
+   "set": "holo",
+   "what": "block flies to 0:00, the rest shift; HOOK pill + hit"
+  },
+  {
+   "t": 35.4,
+   "shot": "yours",
+   "set": "archive",
+   "what": "YOUR recording (teal strip); spotlight searches; detective walks in, dolly-zoom on shayad"
+  },
+  {
+   "t": 38.24,
+   "shot": "reveal",
+   "set": "archive",
+   "what": "spotlight locks, hidden golden line rises on chhupi with sparkles + boom"
+  },
+  {
+   "t": 41.63,
+   "shot": "save",
+   "set": "den",
+   "what": "SAVE bookmark drops onto the board"
+  },
+  {
+   "t": 43.26,
+   "shot": "key",
+   "set": "den",
+   "what": "neon LINE ignites on the board at the keyword (44.0) with confetti and glowing strings"
+  }
+ ]
+}

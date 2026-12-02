@@ -1,0 +1,152 @@
+{
+ "title": "Match khatam (MATCH)",
+ "duration": 46.84,
+ "keyword": "MATCH",
+ "keywordAt": 46.0,
+ "shots": [
+  {
+   "id": "hook",
+   "set": "stadium",
+   "start": 0.0,
+   "beat": "Last ball: scoreboard LAST BALL -> SIX!, MATCH KHATAM stamp, away confetti"
+  },
+  {
+   "id": "dil",
+   "set": "stadium",
+   "start": 1.45,
+   "beat": "Fan in the front row, heart on his chest cracks and splits"
+  },
+  {
+   "id": "dimaag",
+   "set": "stadium",
+   "start": 3.0,
+   "beat": "Overhead: a dozen thought bubbles orbit his head"
+  },
+  {
+   "id": "bowling",
+   "set": "stadium",
+   "start": 5.3,
+   "beat": "GALAT BOWLING CHANGE! bubble + red X, bowler running in"
+  },
+  {
+   "id": "catch",
+   "set": "stadium",
+   "start": 6.75,
+   "beat": "Replay: fielder under a skier, ball pops out, DROPPED!"
+  },
+  {
+   "id": "over",
+   "set": "stadium",
+   "start": 8.35,
+   "beat": "Scoreboard AAKHRI OVER, six ball dots turn red"
+  },
+  {
+   "id": "phone",
+   "set": "room",
+   "start": 10.0,
+   "beat": "Room: fan paces ranting on the phone, call timer 00:00 -> 10:00, rant words spurt out"
+  },
+  {
+   "id": "yell",
+   "set": "room",
+   "start": 11.7,
+   "beat": "Close: yelling into the phone"
+  },
+  {
+   "id": "hawa",
+   "set": "room",
+   "start": 12.75,
+   "beat": "Words fly out of the open window in the wind, curtains flap"
+  },
+  {
+   "id": "agli",
+   "set": "room",
+   "start": 15.8,
+   "beat": "Next time: sits facing the tripod phone, AGLI BAAR / CAMERA PE BOLO / REC"
+  },
+  {
+   "id": "gussa",
+   "set": "room",
+   "start": 18.9,
+   "beat": "Red light, furious, steam, angry emoji"
+  },
+  {
+   "id": "hasi",
+   "set": "room",
+   "start": 19.65,
+   "beat": "Yellow light, laughing, HAHAHA"
+  },
+  {
+   "id": "dard",
+   "set": "room",
+   "start": 20.3,
+   "beat": "Blue light, tear; on sab all three emojis line up"
+  },
+  {
+   "id": "import",
+   "set": "app",
+   "start": 21.6,
+   "beat": "ShifuCut: the 10:00 rant strip flies into the portal"
+  },
+  {
+   "id": "garam",
+   "set": "app",
+   "start": 23.3,
+   "beat": "GARAM LINE block glows red-hot with embers, flies to the front as HOOK"
+  },
+  {
+   "id": "cut",
+   "set": "app",
+   "start": 26.45,
+   "beat": "YAAR MATLAB blocks shake and are laser-cut, rest snap together"
+  },
+  {
+   "id": "caps",
+   "set": "app",
+   "start": 29.6,
+   "beat": "Caption pills spring in"
+  },
+  {
+   "id": "clock",
+   "set": "app",
+   "start": 31.2,
+   "beat": "+30 MIN clock, then a crowd of grey silhouettes still talking"
+  },
+  {
+   "id": "live",
+   "set": "app",
+   "start": 35.2,
+   "beat": "Fan reel in a phone: LIVE, views 1.2K -> 1.1L, bars + TRENDING #1"
+  },
+  {
+   "id": "sahi",
+   "set": "app",
+   "start": 37.85,
+   "beat": "SAHI WAQT / SAHI GUSSA stamps"
+  },
+  {
+   "id": "stats",
+   "set": "stadium",
+   "start": 40.1,
+   "beat": "Stadium: MATCH ANALYSIS board crumbles into tiles on nahi"
+  },
+  {
+   "id": "heart",
+   "set": "stadium",
+   "start": 42.3,
+   "beat": "A big beating heart rises: APNA DARD"
+  },
+  {
+   "id": "save",
+   "set": "stadium",
+   "start": 43.65,
+   "beat": "Fan in the stands points up at a SAVE bookmark"
+  },
+  {
+   "id": "key",
+   "set": "stadium",
+   "start": 45.9,
+   "beat": "Scoreboard: neon MATCH ignites on the keyword (46.0 s), confetti, floodlights flare"
+  }
+ ]
+}

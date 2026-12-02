@@ -1,0 +1,152 @@
+{
+ "title": "Haveli ki recording",
+ "keyword": "DARR",
+ "duration": 50.2,
+ "style": "upgraded horror: moonlit haveli exterior, candle-lit hall with tripod + shadow figure, warm morning desk, teal-black ShifuCut void; new angle every ~2 s; shared helpers in videos/_pro/pro.js",
+ "beats": [
+  {
+   "t": 0.0,
+   "shot": "clock",
+   "set": "hall",
+   "what": "hook: wall clock in the dark hall strikes 2:00, lightning flash, dutch angle, punch-in"
+  },
+  {
+   "t": 1.4,
+   "shot": "gate",
+   "set": "outside",
+   "what": "moonlit haveli behind a broken gate, fog, bats; the ghost hunter walks in with a torch beam"
+  },
+  {
+   "t": 3.5,
+   "shot": "setup",
+   "set": "hall",
+   "what": "torch beam on the tripod; REC light pops on \"on\""
+  },
+  {
+   "t": 5.05,
+   "shot": "timelapse",
+   "set": "hall",
+   "what": "high angle: lone tripod, REC timer races 00:00 -> 40:00, candles burn down"
+  },
+  {
+   "t": 6.85,
+   "shot": "morning",
+   "set": "desk",
+   "what": "morning desk, chai steam, laptop footage is black; shrug on \"kuch nahi\""
+  },
+  {
+   "t": 9.1,
+   "shot": "footage",
+   "set": "hall",
+   "what": "tripod POV, desaturated: the dark doorway, the door creaks open"
+  },
+  {
+   "t": 10.2,
+   "shot": "curtain",
+   "set": "hall",
+   "what": "curtain breathes in the wind by the moonlit window; a shadow figure glimpse (11.5 s)"
+  },
+  {
+   "t": 13.15,
+   "shot": "delete",
+   "set": "desk",
+   "what": "over-shoulder: DELETE haveli_raw.mp4? cursor moves to DELETE"
+  },
+  {
+   "t": 15.65,
+   "shot": "think",
+   "set": "desk",
+   "what": "he stops, \"?\", then points up: the file card flies into ShifuCut"
+  },
+  {
+   "t": 19.25,
+   "shot": "timeline",
+   "set": "edit",
+   "what": "teal-black ShifuCut void: 40-min timeline; laser cuts the silent blocks, they tumble"
+  },
+  {
+   "t": 21.1,
+   "shot": "wind",
+   "set": "edit",
+   "what": "the blue \"hawa\" blocks are shredded on \"gayab\""
+  },
+  {
+   "t": 23.85,
+   "shot": "collapse",
+   "set": "edit",
+   "what": "counter rolls 40:00 -> 00:07; one red 7-second block remains"
+  },
+  {
+   "t": 27.35,
+   "shot": "pulse",
+   "set": "edit",
+   "what": "close on the red block pulsing like a heartbeat"
+  },
+  {
+   "t": 28.55,
+   "shot": "listen",
+   "set": "desk",
+   "what": "he leans into the laptop; the 7-second waveform glows green"
+  },
+  {
+   "t": 31.2,
+   "shot": "whisper",
+   "set": "edit",
+   "what": "candles-dim feel: waveform spikes, ghost letters \"...a r j u n...\" (his name), dolly-zoom"
+  },
+  {
+   "t": 33.3,
+   "shot": "shadow",
+   "set": "hall",
+   "what": "sting: a shadow figure with faint red eyes stands in the glowing doorway"
+  },
+  {
+   "t": 34.55,
+   "shot": "freeze",
+   "set": "desk",
+   "what": "he jolts back in shock (dolly-zoom)"
+  },
+  {
+   "t": 35.2,
+   "shot": "hookfly",
+   "set": "edit",
+   "what": "the red block flies into a phone and becomes the HOOK: 0:00 - 0:07"
+  },
+  {
+   "t": 39.79,
+   "shot": "viral",
+   "set": "edit",
+   "what": "views climb to 1.1M, comments float up (DARR LAGA!!, kaun bola??)"
+  },
+  {
+   "t": 42.05,
+   "shot": "empty",
+   "set": "outside",
+   "what": "lightning; the haveli at night, still empty"
+  },
+  {
+   "t": 43.4,
+   "shot": "emptyHall",
+   "set": "hall",
+   "what": "empty hall, lone tripod, the door slams"
+  },
+  {
+   "t": 45.1,
+   "shot": "corridor",
+   "set": "hall",
+   "what": "slow creep toward the doorway; the figure glimpses again"
+  },
+  {
+   "t": 46.6,
+   "shot": "save",
+   "set": "hall",
+   "what": "ghostly SAVE bookmark drops"
+  },
+  {
+   "t": 48.3,
+   "shot": "key",
+   "set": "hall",
+   "what": "DARR ignites in red neon over the door on the keyword; candles flare; flash"
+  }
+ ]
+}

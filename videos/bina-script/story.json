@@ -1,0 +1,127 @@
+{
+ "title": "Bina script (NOSCRIPT)",
+ "keyword": "NOSCRIPT",
+ "duration": 45.9,
+ "sets": [
+  "desk",
+  "roof",
+  "app"
+ ],
+ "beats": [
+  {
+   "t": 0.0,
+   "id": "hook",
+   "what": "Desk at night: blank SCRIPT page, pen scribbles nothing, paper balls fly onto the pile"
+  },
+  {
+   "t": 1.4,
+   "id": "nahi",
+   "what": "Wide desk: creator throws balls, LINES: 0, facepalm on \"nahi\""
+  },
+  {
+   "t": 3.3,
+   "id": "camera",
+   "what": "Tripod REC on \"on\"; on \"bhool\" his head becomes a static TV with ???"
+  },
+  {
+   "t": 5.9,
+   "id": "tear",
+   "what": "The SCRIPT page rises and tears in two on \"mat likho\", halves fly off"
+  },
+  {
+   "t": 7.45,
+   "id": "seriously",
+   "what": "Close: crossed arms, points at camera, SERIOUSLY."
+  },
+  {
+   "t": 8.5,
+   "id": "topic",
+   "what": "Golden-hour rooftop, EK TOPIC card, think, \"bas ek\" finger up"
+  },
+  {
+   "t": 10.9,
+   "id": "phoneOn",
+   "what": "Selfie phone up, REC on"
+  },
+  {
+   "t": 12.0,
+   "id": "dost",
+   "what": "Talks like to a friend: Bhai sun! / heart / aur suna bubbles"
+  },
+  {
+   "t": 14.5,
+   "id": "maze",
+   "what": "Overhead: runs IDHAR / UDHAR / WAPAS leaving a glowing wandering path, stumbles on \"atko\""
+  },
+  {
+   "t": 17.3,
+   "id": "hanso",
+   "what": "Laughs: HAHA / LOL bubbles"
+  },
+  {
+   "t": 18.3,
+   "id": "paanch",
+   "what": "5:00 timer, a pink yarn knot (RAMBLE) grows beside him"
+  },
+  {
+   "t": 19.7,
+   "id": "ramble",
+   "what": "ShifuCut space: the bead-yarn knot floats in, fed into the portal on \"mein\""
+  },
+  {
+   "t": 22.4,
+   "id": "untangle",
+   "what": "The knot unravels into one straight story line (blue / grey / gold segments), camera tracks along"
+  },
+  {
+   "t": 25.1,
+   "id": "hookPick",
+   "what": "Scanner finds the gold SABSE TEZ segment; it leaps to the front as HOOK"
+  },
+  {
+   "t": 27.7,
+   "id": "kaat",
+   "what": "Grey junk segments turn red (BEKAAR), laser-snipped and fall away"
+  },
+  {
+   "t": 29.5,
+   "id": "tight",
+   "what": "Story packs behind the hook, everything flies into a phone: reel ready, confetti"
+  },
+  {
+   "t": 31.6,
+   "id": "caps",
+   "what": "Caption pills spring onto the reel"
+  },
+  {
+   "t": 33.1,
+   "id": "flip",
+   "what": "Phone flips to a printed REEL SCRIPT page; pen crossed out on \"tumne nahi likhi\""
+  },
+  {
+   "t": 35.0,
+   "id": "printed",
+   "what": "Typed script lines appear; LIKHI THI stamp on \"likhi thi\""
+  },
+  {
+   "t": 37.3,
+   "id": "chill",
+   "what": "Rooftop at sunset: BINA SCRIPT / BINA TENSION ticks"
+  },
+  {
+   "t": 39.6,
+   "id": "spin",
+   "what": "Topic wheel spins and lands: AAJ KA TOPIC: TRAVEL, phone up on \"bolo\""
+  },
+  {
+   "t": 42.1,
+   "id": "save",
+   "what": "SAVE bookmark"
+  },
+  {
+   "t": 44.45,
+   "id": "key",
+   "what": "Camera swings to the rooftop sign: neon NOSCRIPT ignites on the keyword (44.72 s), confetti"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Breaking news: creators ke ghar se chor pakda gaya (naam: Editing)",
+  "keyword": "NEWS",
+  "duration": 42.76,
+  "style": "mock TV news bulletin (comedy crime); TV studio with video wall + spinning globe, field report outside the creator house, giant editing-timeline world; ticker + LIVE bug kept in the upper frame (camera HUD) so captions stay clear; shared helpers in videos/_pro/pro.js",
+  "beats": [
+    {
+      "t": 0.0,
+      "shot": "sting",
+      "set": "studio",
+      "what": "BREAKING / NEWS banners slam in from both sides, sparks, red-blue siren sweeps, boom"
+    },
+    {
+      "t": 1.15,
+      "shot": "lead",
+      "set": "studio",
+      "what": "wide dolly to the anchor; video wall: CHOR PAKDA GAYA with jail bars; anchor points on \"pakda\""
+    },
+    {
+      "t": 4.0,
+      "shot": "naam",
+      "set": "studio",
+      "what": "dutch close-up; wall flips to WANTED mugshot \"NAAM: EDITING\" with flash on \"Editing\""
+    },
+    {
+      "t": 5.75,
+      "shot": "steal",
+      "set": "timeline",
+      "what": "masked thief tiptoes behind a giant timeline of clip blocks and steals the 2:00 clock into his sack; -2 GHANTE"
+    },
+    {
+      "t": 8.35,
+      "shot": "reporter",
+      "set": "house",
+      "what": "field reporter with mic at the creator house: police tape DO NOT EDIT, flashing police lights; witness aunty \"MAINE DEKHA!\" / \"TIMELINE MEIN CHHUPA THA!\""
+    },
+    {
+      "t": 9.95,
+      "shot": "peek",
+      "set": "timeline",
+      "what": "thief peeks out from behind a timeline block, sly grin"
+    },
+    {
+      "t": 12.4,
+      "shot": "umm",
+      "set": "timeline",
+      "what": "thief pushes UMM filler blocks into the timeline"
+    },
+    {
+      "t": 14.35,
+      "shot": "accha",
+      "set": "timeline",
+      "what": "low dutch angle: ACCHA TOH block pops, thief jumps for joy"
+    },
+    {
+      "t": 15.4,
+      "shot": "pause",
+      "set": "timeline",
+      "what": "overhead: a long PAUSE..... block stretches out (dolly zoom), thief salutes"
+    },
+    {
+      "t": 16.95,
+      "shot": "manual",
+      "set": "house",
+      "what": "creator in his room snipping by hand with giant scissors, sweat, clock spinning, 2 GHANTE neon; facepalm on \"majboor\""
+    },
+    {
+      "t": 19.25,
+      "shot": "weapon",
+      "set": "studio",
+      "what": "lights dim to one spotlight; wall: NAYA HATHIYAAR + ? silhouette; anchor points up"
+    },
+    {
+      "t": 21.7,
+      "shot": "reveal",
+      "set": "timeline",
+      "what": "superhero reveal: ShifuCut gadget descends with a light beam, sparks, neon ShifuCut; thief cowers"
+    },
+    {
+      "t": 22.9,
+      "shot": "raw",
+      "set": "timeline",
+      "what": "RAW VIDEO 1:00:00 card flies into the gadget (poof)"
+    },
+    {
+      "t": 24.05,
+      "shot": "zap",
+      "set": "timeline",
+      "what": "laser beams zap UMM / ACCHA TOH on \"fillers\", PAUSE on \"pause\", RETAKE on \"retakes\"; blocks shatter and fall"
+    },
+    {
+      "t": 26.3,
+      "shot": "saaf",
+      "set": "timeline",
+      "what": "remaining clips snap together clean with sparkles"
+    },
+    {
+      "t": 27.6,
+      "shot": "hook",
+      "set": "timeline",
+      "what": "golden BEST LINE block arcs to the front; HOOK pill + burst"
+    },
+    {
+      "t": 29.6,
+      "shot": "caps",
+      "set": "timeline",
+      "what": "caption pills spring down: Yeh hai / meri / BEST LINE!"
+    },
+    {
+      "t": 30.85,
+      "shot": "sources",
+      "set": "studio",
+      "what": "wall: SOOTRON KE MUTABIK (anonymous silhouettes); 3D bar chart: tall red 2 GHANTE vs tiny green KUCH MINUTE"
+    },
+    {
+      "t": 34.85,
+      "shot": "run",
+      "set": "timeline",
+      "what": "handheld chase: thief runs with his sack, siren flashes, FARAAR! stamp"
+    },
+    {
+      "t": 36.4,
+      "shot": "empty",
+      "set": "timeline",
+      "what": "thief opens the sack: it deflates, a moth flies out, KHAALI!, facepalm"
+    },
+    {
+      "t": 39.4,
+      "shot": "signoff",
+      "set": "studio",
+      "what": "anchor signs off, SAVE bookmark pops on \"save\""
+    },
+    {
+      "t": 41.2,
+      "shot": "key",
+      "set": "studio",
+      "what": "pull-back: N-E-W-S neon ignites letter by letter on the keyword (41.9 s), confetti + boom"
+    }
+  ]
+}
