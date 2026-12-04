@@ -1,0 +1,141 @@
+{
+ "title": "Player 47",
+ "ending": "choice A / B",
+ "duration": 43.92,
+ "source": "original English short (original game show 'LAST POST')",
+ "style": "navy arena with gold edge light, 100 creators on round pods with ring lights, eliminated pods turn red and sink; v2 quality rules",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "hook",
+   "set": "arena",
+   "what": "crane down over 100 lit pods, LAST POST / 100 PLAYERS board"
+  },
+  {
+   "t": 1.85,
+   "shot": "room",
+   "set": "arena",
+   "what": "low wide across the pods"
+  },
+  {
+   "t": 2.95,
+   "shot": "rule1",
+   "set": "arena",
+   "what": "board: ONE RULE, WHOEVER POSTS LAST"
+  },
+  {
+   "t": 5.45,
+   "shot": "rule2",
+   "set": "arena",
+   "what": "EACH DAY, IS ELIMINATED (red) with a hit"
+  },
+  {
+   "t": 7.8,
+   "shot": "day1",
+   "set": "arena",
+   "what": "one pod turns red and sinks, ELIMINATED"
+  },
+  {
+   "t": 8.95,
+   "shot": "board99",
+   "set": "arena",
+   "what": "DAY 1 / 99 LEFT"
+  },
+  {
+   "t": 10.45,
+   "shot": "day5",
+   "set": "arena",
+   "what": "overhead: 39 pods sink, DAY 5 / 60 LEFT"
+  },
+  {
+   "t": 12.45,
+   "shot": "drown",
+   "set": "arena",
+   "what": "the rival buried in a swarm of timelines, strips over every pod"
+  },
+  {
+   "t": 15.2,
+   "shot": "except",
+   "set": "arena",
+   "what": "arena dims, spotlight on player 47, badge 47"
+  },
+  {
+   "t": 17.3,
+   "shot": "never",
+   "set": "arena",
+   "what": "a timeline floats to her, she pushes it away, NO TIMELINE icon"
+  },
+  {
+   "t": 19.65,
+   "shot": "records",
+   "set": "arena",
+   "what": "she records to her phone on the tripod"
+  },
+  {
+   "t": 20.9,
+   "shot": "import",
+   "set": "app",
+   "what": "RAW clip flies into ShifuCut"
+  },
+  {
+   "t": 23.1,
+   "shot": "pauses",
+   "set": "app",
+   "what": "PAUSE chunks snipped"
+  },
+  {
+   "t": 24.65,
+   "shot": "ums",
+   "set": "app",
+   "what": "UM chunks snipped, captions DAY 30 / STILL / POSTING drop in"
+  },
+  {
+   "t": 26.95,
+   "shot": "already",
+   "set": "arena",
+   "what": "POSTED flies up, she is already recording again (REC)"
+  },
+  {
+   "t": 29.4,
+   "shot": "day30",
+   "set": "arena",
+   "what": "the last wave of pods sinks, DAY 30"
+  },
+  {
+   "t": 30.7,
+   "shot": "twoLeft",
+   "set": "arena",
+   "what": "two spotlit pods, 2 LEFT"
+  },
+  {
+   "t": 32.2,
+   "shot": "rival",
+   "set": "arena",
+   "what": "the rival looks over: ? then !"
+  },
+  {
+   "t": 33.4,
+   "shot": "ots",
+   "set": "arena",
+   "what": "she keeps recording, ShifuCut hologram pops above her on 'how'"
+  },
+  {
+   "t": 35.15,
+   "shot": "cardA",
+   "set": "arena",
+   "what": "card A 'HE COPIES HER'"
+  },
+  {
+   "t": 37.15,
+   "shot": "cardB",
+   "set": "arena",
+   "what": "card B 'HE SABOTAGES HER'"
+  },
+  {
+   "t": 39.85,
+   "shot": "end",
+   "set": "arena",
+   "what": "board: COMMENT A OR B, MOST VOTES = PART 2, confetti"
+  }
+ ]
+}

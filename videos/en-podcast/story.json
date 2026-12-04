@@ -1,0 +1,29 @@
+{
+ "title": "The forty seconds",
+ "keyword": "PODCAST",
+ "duration": 38.64,
+ "style": "purple foam-panel podcast studio + empty audience under a spotlight / synthwave ShifuCut space with a two-hour waveform ribbon; hard cut or camera move every 1.5-3 s",
+ "beats": [
+  { "t": 0.0, "set": "studio", "what": "ON AIR neon close-up, pull back to the two hosts in headphones" },
+  { "t": 1.3, "set": "studio", "what": "orbit, 2:00:00 timer card" },
+  { "t": 3.28, "set": "studio", "what": "wall monitor: EPISODE 12, 0 LISTENS; a tumbleweed rolls" },
+  { "t": 4.64, "set": "studio", "what": "rows of empty red seats under a spotlight, 0 LISTENERS" },
+  { "t": 6.6, "set": "holo", "what": "fly along the endless two-hour waveform ribbon" },
+  { "t": 9.4, "set": "holo", "what": "the golden 40-second section, 40 SEC card, flash on 'moment'" },
+  { "t": 11.16, "set": "studio", "what": "she says something, gold !! bubble, sparkle" },
+  { "t": 12.6, "set": "studio", "what": "NEVER HEARD BEFORE, he is stunned, both laugh" },
+  { "t": 15.02, "set": "holo", "what": "magnifying glass searches the ribbon, 40 SEC IN 2 HOURS?" },
+  { "t": 16.85, "set": "studio", "what": "facepalm and shrug, ?? bubble" },
+  { "t": 18.54, "set": "holo", "what": "EP 12 2:00:00 clip flies into ShifuCut" },
+  { "t": 20.65, "set": "holo", "what": "3x3 timeline, scanner sweeps" },
+  { "t": 21.68, "set": "holo", "what": "scanner parks on THE MOMENT (gold frame), punchline card I FAILED MY DRIVING TEST. ...IN A BOAT." },
+  { "t": 22.78, "set": "holo", "what": "UM / UH chunks snip out" },
+  { "t": 23.74, "set": "holo", "what": "CROSS TALK chunks snip out, the rest packs" },
+  { "t": 24.94, "set": "holo", "what": "the moment flies to the front: PUNCHLINE, HOOK, flash" },
+  { "t": 26.86, "set": "holo", "what": "caption bars slide on" },
+  { "t": 28.26, "set": "holo", "what": "reel phone, POSTED, 1 CLIP 0:40, confetti" },
+  { "t": 30.12, "set": "holo", "what": "ALL EPISODES stack vs 1 CLIP gold bar that outgrows it, crown on 'combined'" },
+  { "t": 33.58, "set": "studio", "what": "hosts cheer, gold 40s medal" },
+  { "t": 36.82, "set": "studio", "what": "COMMENT PODCAST end card pops on 'PODCAST'" }
+ ]
+}

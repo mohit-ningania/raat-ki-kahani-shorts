@@ -1,0 +1,29 @@
+{
+  "title": "The north bridge (SURVIVE)",
+  "keyword": "SURVIVE",
+  "duration": 44.7,
+  "style": "original PG post-apocalyptic survival: dark empty city street (lights die on 'out'), red road flare, distant still silhouettes only; night/dawn suspension bridge with a green NORTH BRIDGE sign; emergency-green ShifuCut space. Cut or strong move every 1.5-3 s",
+  "beats": [
+    { "t": 0.0,   "set": "city",    "what": "spray-painted DAY 12 on a wall, camera swings down the empty street to the survivor and a red flare" },
+    { "t": 2.35,  "set": "city",    "what": "street lights and windows go dark in a cascade on 'out'" },
+    { "t": 3.75,  "set": "city",    "what": "high crane: empty road, abandoned cars" },
+    { "t": 5.3,   "set": "city",    "what": "the survivor (beanie, backpack) lifts his phone" },
+    { "t": 7.25,  "set": "city",    "what": "10% battery card" },
+    { "t": 9.15,  "set": "city",    "what": "he records himself, REC" },
+    { "t": 11.7,  "set": "city",    "what": "water tower: CLEAN WATER pin" },
+    { "t": 13.3,  "set": "bridge",  "what": "the bridge at night, NORTH BRIDGE sign, SAFE?" },
+    { "t": 15.4,  "set": "cutroom", "what": "a long raw film strip 10:42 LONG, shakes on 'shaky', three '. . .' pause pills" },
+    { "t": 19.9,  "set": "city",    "what": "he sits on a crate: 0 VIEWS, 10 MIN" },
+    { "t": 22.35, "set": "cutroom", "what": "the strip rushes into the ShifuCut window" },
+    { "t": 25.05, "set": "cutroom", "what": "grey SILENCE chunks cut" },
+    { "t": 26.9,  "set": "cutroom", "what": "orange STUMBLE chunks cut, timeline packs" },
+    { "t": 28.95, "set": "cutroom", "what": "THE LINE glows gold" },
+    { "t": 30.6,  "set": "cutroom", "what": "quote card THE NORTH BRIDGE / IS CLEAR." },
+    { "t": 32.25, "set": "cutroom", "what": "the line flies to the front, TOP" },
+    { "t": 33.4,  "set": "cutroom", "what": "chunks collapse into a reel phone with captions, 0:30, POSTED, confetti" },
+    { "t": 37.05, "set": "dawn",    "what": "dawn: a crowd walks onto the bridge, 40 PEOPLE" },
+    { "t": 39.75, "set": "dawn",    "what": "low angle up to the NORTH BRIDGE sign, survivor points" },
+    { "t": 41.05, "set": "dawn",    "what": "survivor to camera: WOULD YOU SURVIVE?" },
+    { "t": 42.5,  "set": "dawn",    "what": "end card COMMENT / SURVIVE on the keyword, confetti" }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "title": "Her cat has two million followers",
+ "keyword": "CAT",
+ "duration": 43.32,
+ "source": "new (fresh topic, not based on a Hindi video)",
+ "style": "pastel social-feed space with a giant phone + cosy apartment; ORIGINAL ginger cat 'Mr. Biscuit' (round loaf, white bib, three forehead stripes); v2 quality rules",
+ "note": "planned shots merged into 6 engine shots (one per scene) with 1-frame step camera cuts to keep software-GL warm-up short",
+ "beats": [
+  {
+   "t": 0,
+   "set": "feed",
+   "what": "giant phone, cat profile, 2,000,000 FOLLOWERS pops with confetti and hearts"
+  },
+  {
+   "t": 2.85,
+   "set": "feed",
+   "what": "her small profile card slides in: 200 (sad trombone)"
+  },
+  {
+   "t": 4.8,
+   "set": "apartment",
+   "what": "cat loafing on the sofa doing nothing"
+  },
+  {
+   "t": 6.5,
+   "set": "apartment",
+   "what": "cat leaps into a cardboard box (box squash)"
+  },
+  {
+   "t": 8.2,
+   "set": "apartment",
+   "what": "paw swipe: the cup flies off the table and lands with a splash"
+  },
+  {
+   "t": 10.45,
+   "set": "feed",
+   "what": "the internet loses its mind: SO CUTE / KING / ICONIC / LOL pills, hearts"
+  },
+  {
+   "t": 13.36,
+   "set": "apartment",
+   "what": "Maya on the sofa gets an idea, tripod phone appears"
+  },
+  {
+   "t": 15.3,
+   "set": "apartment",
+   "what": "she talks to the camera; CHAOTIC MORNINGS / VET VISITS / CRIMES tags, WANTED: CUP CRIMES poster"
+  },
+  {
+   "t": 22.6,
+   "set": "apartment",
+   "what": "rambles, laughs (HA! HAHA), forgets (?)"
+  },
+  {
+   "t": 26.55,
+   "set": "apartment",
+   "what": "real ShifuCut app phone pops up beside Maya: home screen, 'Drop a clip' pulses on 'dropped'"
+  },
+  {
+   "t": 27.9,
+   "set": "apartment",
+   "what": "MAGIC MOMENT close-up (phone ~62% of frame, face-on): ShifuCut editor, red ramble/um/pause chunks snip out on 'cut' (47 cuts), gold HOOK clip flies to the front, banner 'NOT A CAT. A LANDLORD.', captions on the preview"
+  },
+  {
+   "t": 34.4,
+   "set": "apartment",
+   "what": "pull back: export ring -> 'Posted' check"
+  },
+  {
+   "t": 35.7,
+   "set": "feed",
+   "what": "her profile: 200 becomes 184,000 followers on 'follow'"
+  },
+  {
+   "t": 39.35,
+   "set": "apartment",
+   "what": "cat crowned king of the box; WHO'S THE MAIN CHARACTER? then COMMENT CAT"
+  }
+ ],
+ "app": "videos/_pro/app.js appPhone: home -> editor -> export"
+}

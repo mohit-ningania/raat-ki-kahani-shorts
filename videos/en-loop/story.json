@@ -1,0 +1,31 @@
+{
+  "title": "Loop 312 (A or B)",
+  "keyword": "A or B",
+  "duration": 44.3,
+  "style": "original time-loop thriller: warm peach studio flat by day (tally-mark wall, digital alarm, kitchen), indigo night version, violet ShifuCut space with slow pink clock rings. Cut or strong move every 1.5-3 s",
+  "beats": [
+    { "t": 0.0,   "set": "room",    "what": "close on the ringing alarm 7:00 MON, whip back to Lena jolting up" },
+    { "t": 1.1,   "set": "room",    "what": "Lena stretches, tally wall behind: the same Monday" },
+    { "t": 3.8,   "set": "room",    "what": "same alarm, ringing again" },
+    { "t": 5.0,   "set": "room",    "what": "same coffee, COFFEE #312" },
+    { "t": 6.4,   "set": "room",    "what": "she records to the tripod phone, REC" },
+    { "t": 8.1,   "set": "room",    "what": "DRAFTS: 311, NOT POSTED" },
+    { "t": 9.15,  "set": "room",    "what": "EDITING... while the window runs morning to night, ALL DAY, facepalm" },
+    { "t": 11.85, "set": "room",    "what": "tally wall: LOOP 312, a new red mark on 'twelve'" },
+    { "t": 14.3,  "set": "room",    "what": "idea bulb on 'new'" },
+    { "t": 16.7,  "set": "room",    "what": "she records again" },
+    { "t": 17.8,  "set": "cutroom", "what": "RAW TAKE 312 flies into ShifuCut" },
+    { "t": 19.7,  "set": "cutroom", "what": "UM / RESTART chunks wobble, laser on 'disappear', they fall" },
+    { "t": 22.5,  "set": "room",    "what": "she flips a pancake, toast pops" },
+    { "t": 23.95, "set": "cutroom", "what": "caption bars slide on, CAPTIONS ON" },
+    { "t": 25.25, "set": "cutroom", "what": "BEST LINE flies to the front, UP FRONT" },
+    { "t": 27.0,  "set": "room",    "what": "POST pressed, POSTED, 8:59 AM" },
+    { "t": 29.2,  "set": "night",   "what": "alarm clock 11:59 MON flips to 12:00 TUE" },
+    { "t": 31.0,  "set": "night",   "what": "Lena in bed, arms up: first time in a year" },
+    { "t": 33.0,  "set": "night",   "what": "TUESDAY, confetti" },
+    { "t": 34.45, "set": "night",   "what": "the phone on the nightstand buzzes and lights" },
+    { "t": 36.4,  "set": "night",   "what": "vertigo push: 1 NEW MESSAGE, FROM: LENA" },
+    { "t": 37.9,  "set": "night",   "what": "A OPENS IT / B DELETES IT cards pop on 'A,' / 'B,'" },
+    { "t": 41.95, "set": "night",   "what": "end card COMMENT A or B" }
+  ]
+}

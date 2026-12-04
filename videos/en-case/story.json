@@ -1,0 +1,30 @@
+{
+  "title": "The blue box (CASE)",
+  "keyword": "CASE",
+  "duration": 44.7,
+  "style": "original detective noir: night precinct office with rainy window, evidence board and a tower of tapes; amber-lamp interrogation room with a high rainy window; teal/rain ShifuCut space. Cut or strong move every 1.5-3 s",
+  "beats": [
+    { "t": 0.0,   "set": "office",   "what": "lightning flash, tapes drop into a tower on Hale's desk, crane down, 6 HOURS" },
+    { "t": 1.7,   "set": "office",   "what": "old TV plays the interview footage, TAPE 6 05:59:12" },
+    { "t": 2.85,  "set": "office",   "what": "evidence board: necklace photo, MISSING slams on" },
+    { "t": 4.85,  "set": "office",   "what": "Detective Hale in his fedora at the desk" },
+    { "t": 6.2,   "set": "office",   "what": "dutch close on the wall clock, hands spinning: out of time" },
+    { "t": 7.7,   "set": "interro",  "what": "suspect talks and talks under the swinging lamp, BLAH bubbles" },
+    { "t": 10.4,  "set": "interro",  "what": "close: UM, / I MEAN, / LIKE I SAID, bubbles on the words" },
+    { "t": 12.85, "set": "interro",  "what": "reverse: I WAS HOME." },
+    { "t": 13.95, "set": "interro",  "what": "HOURS OF NOTHING, Hale nods off, ZZZ" },
+    { "t": 15.95, "set": "office",   "what": "the partner sighs at his laptop, SIGH" },
+    { "t": 17.6,  "set": "cutroom",  "what": "tapes rain down into the ShifuCut window" },
+    { "t": 19.8,  "set": "office",   "what": "partner walks off to the coffee machine" },
+    { "t": 21.3,  "set": "office",   "what": "back with a mug: laptop says DONE" },
+    { "t": 22.55, "set": "cutroom",  "what": "timeline: red UM / LIKE / I MEAN and grey SILENCE chunks wobble, laser cut, they fall" },
+    { "t": 25.35, "set": "cutroom",  "what": "6:00:00 struck out, 1:30 pops; four chunks remain" },
+    { "t": 28.2,  "set": "cutroom",  "what": "the gold ! chunk flies to the front, TOP" },
+    { "t": 30.2,  "set": "cutroom",  "what": "slow vertigo push on the gold chunk: should never have said" },
+    { "t": 33.1,  "set": "cutroom",  "what": "quote card: I NEVER TOUCHED / THE BLUE BOX. (BLUE in blue)" },
+    { "t": 35.8,  "set": "office",   "what": "Hale and partner at the board, case file BOX COLOUR: NOT RELEASED; dolly zoom on Hale at 'blue'" },
+    { "t": 38.45, "set": "office",   "what": "CASE CLOSED stamp slams on the board" },
+    { "t": 39.75, "set": "office",   "what": "Hale points at us, a golden tape spins on the tower: YOUR BEST LINE IS IN THERE TOO" },
+    { "t": 42.6,  "set": "office",   "what": "end card COMMENT / CASE on the keyword, confetti" }
+  ]
+}

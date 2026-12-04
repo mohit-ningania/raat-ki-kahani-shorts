@@ -1,0 +1,106 @@
+{
+ "title": "Episode one. The Silent Library",
+ "keyword": "LIBRARY",
+ "duration": 51.48,
+ "source": "new (fantasy mini-series, episode 1)",
+ "style": "night city of glowing story towers, warm lamplit library hall with shelves of glowing film reels, dawn, dark vault cliffhanger; v2 quality rules",
+ "note": "25 planned shots merged into 5 engine shots (one per scene) with 1-frame step camera cuts, so the software-GL warm-up stays under the 45 s ready budget",
+ "beats": [
+  {
+   "t": 0,
+   "set": "city",
+   "what": "camera rises through floating film reels, EPISODE ONE sign switches on with sparks"
+  },
+  {
+   "t": 1.62,
+   "set": "city",
+   "what": "THE SILENT / LIBRARY gold title pops word by word over the library"
+  },
+  {
+   "t": 3.7,
+   "set": "city",
+   "what": "aerial over towers covered in glowing video screens, film ribbons in the sky"
+  },
+  {
+   "t": 5.6,
+   "set": "city",
+   "what": "street-level dolly up a story tower"
+  },
+  {
+   "t": 8.0,
+   "set": "city",
+   "what": "push-in on the library; its windows go dark on 'silent'"
+  },
+  {
+   "t": 10.6,
+   "set": "hall",
+   "what": "the old keeper (glasses, white hair) working at a flatbed editor"
+  },
+  {
+   "t": 12.9,
+   "set": "hall",
+   "what": "close on the desk, scissors, film strip, '40 YEARS' sign"
+  },
+  {
+   "t": 16.4,
+   "set": "hall",
+   "what": "towering shelves of reels, reels raining down"
+  },
+  {
+   "t": 18.45,
+   "set": "hall",
+   "what": "keeper overwhelmed, piles rising"
+  },
+  {
+   "t": 20.3,
+   "set": "hall",
+   "what": "'10,000 UNEDITED STORIES', tilt up the piles to the ceiling"
+  },
+  {
+   "t": 24.8,
+   "set": "hall",
+   "what": "door opens, a small cute robot rolls in and stops with a squash"
+  },
+  {
+   "t": 27.6,
+   "set": "hall",
+   "what": "robot listens: clips stream into its antenna; a ShifuCut phone rises out of it (home screen, 'Drop a clip')"
+  },
+  {
+   "t": 29.4,
+   "set": "hall",
+   "what": "MAGIC MOMENT close-up (phone ~62% of frame, face-on, machine below): ShifuCut editor scans the story, gold HOOK clip flies to the front on 'first', banner 'THE LINE THAT MATTERS'"
+  },
+  {
+   "t": 32.6,
+   "set": "hall",
+   "what": "second pass: red um / pause / redo chunks in the timeline, UM / PAUSE / RETAKE tags pop beside the phone on their words, all snipped on 'cut' (1260 cuts), captions on the preview; phone sinks back at sunrise"
+  },
+  {
+   "t": 37.0,
+   "set": "hall",
+   "what": "sunrise: windows warm, shelves glow, piles gone, confetti, keeper cheers"
+  },
+  {
+   "t": 40.4,
+   "set": "hall",
+   "what": "keeper crouches to ask the robot its name"
+  },
+  {
+   "t": 42.45,
+   "set": "hall",
+   "what": "close on the screen: blink, then 'ShifuCut'"
+  },
+  {
+   "t": 45.6,
+   "set": "vault",
+   "what": "dark archive aisle; a second taller machine's red eyes switch on at 'alone'"
+  },
+  {
+   "t": 47.5,
+   "set": "vault",
+   "what": "EPISODE 2 / COMING SOON, then COMMENT LIBRARY card on the keyword"
+  }
+ ],
+ "app": "videos/_pro/app.js appPhone: home -> editor (line first) -> editor (fillers cut); the robot screen still blinks ShifuCut at 44.2 s"
+}

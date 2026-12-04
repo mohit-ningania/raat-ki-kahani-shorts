@@ -1,0 +1,159 @@
+{
+ "title": "Every video you post adds one year",
+ "ending": "choice A / B",
+ "duration": 51.76,
+ "source": "original English short",
+ "style": "dark cinematic void with a glowing life-meter tube, Maya's night room, teal ShifuCut cut space, eerie green finale; v2 quality rules",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "hook",
+   "set": "meter",
+   "what": "NEW VIDEO card flies into the glowing CHANNEL LIFE tube, liquid jumps on 'adds'"
+  },
+  {
+   "t": 1.75,
+   "shot": "counter",
+   "set": "meter",
+   "what": "+1 YEAR pops, counter 12 -> 13 YEARS on 'year'"
+  },
+  {
+   "t": 3.9,
+   "shot": "orbit",
+   "set": "meter",
+   "what": "40 posted videos orbit the tube ('sounds great')"
+  },
+  {
+   "t": 5.55,
+   "shot": "catch",
+   "set": "meter",
+   "what": "room goes red, cards flip to grey DRAFT in a wave on 'catch'"
+  },
+  {
+   "t": 7.0,
+   "shot": "fall",
+   "set": "meter",
+   "what": "drafts tumble to the floor"
+  },
+  {
+   "t": 8.9,
+   "shot": "minus",
+   "set": "meter",
+   "what": "-2 YEARS, counter 13 -> 11 on 'two', liquid drains"
+  },
+  {
+   "t": 10.4,
+   "shot": "roomWide",
+   "set": "room",
+   "what": "Maya at her desk at 2 AM"
+  },
+  {
+   "t": 12.2,
+   "shot": "drafts",
+   "set": "room",
+   "what": "over the shoulder: DRAFTS (40) grid, progress bars stuck"
+  },
+  {
+   "t": 14.15,
+   "shot": "wallMeter",
+   "set": "room",
+   "what": "wall life meter drains red, 11 -> 4 -> 1 YEARS, DYING"
+  },
+  {
+   "t": 15.95,
+   "shot": "slump",
+   "set": "room",
+   "what": "Maya slumps on 'fast'"
+  },
+  {
+   "t": 17.3,
+   "shot": "phoneTop",
+   "set": "room",
+   "what": "phone buzzes green: UNKNOWN sent you an app"
+  },
+  {
+   "t": 19.2,
+   "shot": "mayaLook",
+   "set": "room",
+   "what": "Maya leans in, suspicious"
+  },
+  {
+   "t": 20.05,
+   "shot": "icon",
+   "set": "room",
+   "what": "ShifuCut icon on the phone"
+  },
+  {
+   "t": 21.4,
+   "shot": "import",
+   "set": "app",
+   "what": "raw footage strip flows into the ShifuCut portal"
+  },
+  {
+   "t": 23.3,
+   "shot": "chunks",
+   "set": "app",
+   "what": "timeline: UM and PAUSE chunks bounce on their words"
+  },
+  {
+   "t": 25.75,
+   "shot": "retakes",
+   "set": "app",
+   "what": "TAKE 1 / TAKE 2 / TAKE 3 of the same line shake"
+  },
+  {
+   "t": 28.2,
+   "shot": "clean",
+   "set": "app",
+   "what": "MINUTES LATER scan, red chunks snipped on 'cuts', timeline closes, captions drop in"
+  },
+  {
+   "t": 31.1,
+   "shot": "hookFly",
+   "set": "app",
+   "what": "BEST LINE flies to the front, HOOK lands on 'hook'"
+  },
+  {
+   "t": 34.0,
+   "shot": "rise",
+   "set": "meter",
+   "what": "the 40 drafts rise and flip to colour on 'became'"
+  },
+  {
+   "t": 36.5,
+   "shot": "refill",
+   "set": "meter",
+   "what": "videos spiral into the tube, it fills, 41 YEARS + confetti on 'life'"
+  },
+  {
+   "t": 39.1,
+   "shot": "msgRoom",
+   "set": "room",
+   "what": "Maya celebrates, phone buzzes green again"
+  },
+  {
+   "t": 40.9,
+   "shot": "bigPhone",
+   "set": "meter",
+   "what": "floating phone: 'Want to see who sent you this?' YES / DELETE"
+  },
+  {
+   "t": 43.1,
+   "shot": "cardA",
+   "set": "meter",
+   "what": "card A 'SHE TAPS YES', finger dips to YES"
+  },
+  {
+   "t": 45.35,
+   "shot": "cardB",
+   "set": "meter",
+   "what": "card B 'SHE DELETES THE APP', finger to DELETE"
+  },
+  {
+   "t": 47.65,
+   "shot": "both",
+   "set": "meter",
+   "what": "cards together, COMMENT A OR B, TOP ANSWER = PART 2"
+  }
+ ]
+}

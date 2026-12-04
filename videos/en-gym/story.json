@@ -1,0 +1,94 @@
+{
+ "title": "Day one to day ninety",
+ "keyword": "GYM",
+ "duration": 41.02,
+ "source": "new (fresh topic, not based on a Hindi video)",
+ "style": "sunrise running track (the runner stays put and the world scrolls, so motion is smooth) + Leo's garage gym (day -> night); real ShifuCut app UI (videos/_pro/app.js); v2 quality rules",
+ "beats": [
+  {
+   "t": 0,
+   "set": "track",
+   "what": "hook: Leo jogging hard, DAY 1 card + stopwatch 1:57 counting"
+  },
+  {
+   "t": 2.3,
+   "set": "track",
+   "what": "stopwatch turns red at 2:00, he folds over, X eyes, sweat burst"
+  },
+  {
+   "t": 3.36,
+   "set": "track",
+   "what": "DAY 90 card, low tracking shot, determined running"
+  },
+  {
+   "t": 5.0,
+   "set": "track",
+   "what": "FINISH / HALF MARATHON 21.1 KM gate rushes in, tape breaks on 'marathon', confetti, cheer"
+  },
+  {
+   "t": 6.4,
+   "set": "gym",
+   "what": "garage gym, phone on a tripod, REC DAY 1, day counter races DAY 1 -> DAY 90"
+  },
+  {
+   "t": 10.3,
+   "set": "gym",
+   "what": "80 HOURS OF RAW FOOTAGE counter, film strip racing along the wall"
+  },
+  {
+   "t": 11.6,
+   "set": "gym",
+   "what": "close: HUFF / PUFF / HNNGH! bubbles, breath puffs"
+  },
+  {
+   "t": 14.0,
+   "set": "gym",
+   "what": "low angle: OKAY... then ONE MORE SET, furious rep"
+  },
+  {
+   "t": 17.1,
+   "set": "gym",
+   "what": "RAW_DAY_37.mp4 player card (1:12:40), 0 VIEWS, SKIP >>"
+  },
+  {
+   "t": 19.0,
+   "set": "gym",
+   "what": "night: window turns dark, Leo on the bench; ShifuCut phone pops up (home, 'Drop a clip' on 'dropped')"
+  },
+  {
+   "t": 21.31,
+   "set": "gym",
+   "what": "MAGIC MOMENT close-ups (phone ~60% of frame, face-on, Leo beside it): editor, red huff/rest chunks snip on both 'cut's with BREATHING / REST BREAKS tags falling"
+  },
+  {
+   "t": 26.6,
+   "set": "gym",
+   "what": "HONEST LINE tag, gold HOOK clip flies first on 'became the hook', banner \"WANTED TO QUIT. I DIDN'T.\", caption words 'today I wanted to quit'"
+  },
+  {
+   "t": 30.25,
+   "set": "track",
+   "what": "the hook's day: DAY 47, stopwatch hits 3:00, he slows"
+  },
+  {
+   "t": 31.79,
+   "set": "track",
+   "what": "'I didn't': low dutch angle, sprint, speed lines"
+  },
+  {
+   "t": 32.9,
+   "set": "track",
+   "what": "giant board: 90 reel tiles pop in a wave, 90 DAYS / 90 REELS headers"
+  },
+  {
+   "t": 35.6,
+   "set": "track",
+   "what": "a crowd of runners joins behind him, 12,480 TRAINING WITH HIM"
+  },
+  {
+   "t": 37.9,
+   "set": "track",
+   "what": "end: WHAT'S YOUR DAY ONE? then COMMENT GYM on the keyword"
+  }
+ ]
+}

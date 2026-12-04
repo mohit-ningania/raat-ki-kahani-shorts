@@ -1,0 +1,31 @@
+{
+  "title": "Day 214 on Mars (MARS)",
+  "keyword": "MARS",
+  "duration": 47.4,
+  "style": "original sci-fi: butterscotch Mars day with blowing dust -> blue Mars dusk; white/orange habitat interior; starfield Mars-to-Earth signal; ShifuCut space with an orange app; navy Earth mission control. Cut or strong move every 1.5-3 s",
+  "beats": [
+    { "t": 0.0,   "set": "mars",    "what": "low rush over the red ground, rover rolls in, DAY 214 slams in, Rivera waves" },
+    { "t": 1.62,  "set": "mars",    "what": "crane wide over dome habitat, rover, panels: ON MARS" },
+    { "t": 2.98,  "set": "mars",    "what": "close on Rivera in her bubble helmet, CMDR. RIVERA tag, salute" },
+    { "t": 4.15,  "set": "hab",     "what": "she records to a tripod camera, REC, film cans pile up, 3 HOURS" },
+    { "t": 6.7,   "set": "hab",     "what": "uplink screen: red 3 HOURS bar grows, push in to a sliver: 30 SEC" },
+    { "t": 9.85,  "set": "space",   "what": "an envelope pulse crawls from Mars to Earth, 20 MIN ONE WAY" },
+    { "t": 12.6,  "set": "hab",     "what": "close on Rivera, wall clock ticks: every second has to count" },
+    { "t": 15.2,  "set": "mars",    "what": "dust storm: heavy streaks, fog, dutch shake, DUST STORM" },
+    { "t": 16.95, "set": "mars",    "what": "drill rig snaps with sparks and smoke, BROKEN DRILL, facepalm" },
+    { "t": 18.25, "set": "dusk",    "what": "she sits watching the blue sunset; then a 3/4 close of her face" },
+    { "t": 20.75, "set": "cutroom", "what": "RAW 3:00:00 clip flies into the ShifuCut window" },
+    { "t": 23.7,  "set": "cutroom", "what": "timeline: grey SILENCE chunks wobble, laser, they fall out" },
+    { "t": 25.8,  "set": "cutroom", "what": "red UM chunks cut, timeline packs together" },
+    { "t": 27.6,  "set": "cutroom", "what": "gold BEST LINE glows" },
+    { "t": 28.85, "set": "cutroom", "what": "quote card line by line: THE SUNSET HERE IS BLUE, / AND IT MADE ME / MISS YOUR FACES" },
+    { "t": 32.4,  "set": "cutroom", "what": "best line flies to the front, HOOK" },
+    { "t": 33.9,  "set": "cutroom", "what": "chunks collapse into a phone reel, 0:30, confetti; caption pills slide on" },
+    { "t": 36.3,  "set": "dusk",    "what": "rover dish fires an upload beam, SENT" },
+    { "t": 37.45, "set": "space",   "what": "pulse reaches Earth, ring, 20 MIN LATER" },
+    { "t": 38.75, "set": "control", "what": "mission control big screen, counter to 10,000,000 WATCHING, confetti, cheering" },
+    { "t": 40.0,  "set": "control", "what": "reverse angle: controllers cheering" },
+    { "t": 41.6,  "set": "dusk",    "what": "Rivera to camera at dusk: YOUR 30 SECONDS? WHAT WOULD THEY SAY?" },
+    { "t": 45.3,  "set": "dusk",    "what": "end card COMMENT / MARS on the keyword, confetti" }
+  ]
+}

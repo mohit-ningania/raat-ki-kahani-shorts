@@ -1,0 +1,135 @@
+{
+ "title": "One minute a morning",
+ "keyword": "MORNING",
+ "duration": 37.84,
+ "source": "original English short (morning-routine energy, borrows from videos/monday-saat-baje)",
+ "style": "bright sunrise kitchen (peach, coral, gold, sky blue), pastel ShifuCut space; v2 quality rules",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "hook",
+   "set": "kitchen",
+   "what": "sun bursts up over the skyline, Mia stretches and cheers"
+  },
+  {
+   "t": 1.85,
+   "shot": "smile",
+   "set": "kitchen",
+   "what": "three-quarter smile on 'day'"
+  },
+  {
+   "t": 2.85,
+   "shot": "clock",
+   "set": "kitchen",
+   "what": "wall clock spins to 5:00 AM on 'five', 10:00 AM on 'ten'"
+  },
+  {
+   "t": 5.4,
+   "shot": "routine",
+   "set": "kitchen",
+   "what": "Mia walks in, 1-MINUTE ROUTINE pops"
+  },
+  {
+   "t": 8.2,
+   "shot": "coffee",
+   "set": "kitchen",
+   "what": "coffee pours into the mug"
+  },
+  {
+   "t": 9.15,
+   "shot": "tripod",
+   "set": "kitchen",
+   "what": "phone clicks onto the tripod"
+  },
+  {
+   "t": 10.6,
+   "shot": "say",
+   "set": "kitchen",
+   "what": "she talks to the phone, SAY ONE THING"
+  },
+  {
+   "t": 12.6,
+   "shot": "noScript",
+   "set": "kitchen",
+   "what": "NO SCRIPT icon"
+  },
+  {
+   "t": 14.5,
+   "shot": "mess",
+   "set": "kitchen",
+   "what": "UH... facepalm, then KEEP GOING cheer"
+  },
+  {
+   "t": 16.3,
+   "shot": "drop",
+   "set": "kitchen",
+   "what": "phone switches to ShifuCut"
+  },
+  {
+   "t": 17.45,
+   "shot": "import",
+   "set": "app",
+   "what": "clip flies into the ShifuCut portal"
+  },
+  {
+   "t": 18.3,
+   "shot": "sip",
+   "set": "kitchen",
+   "what": "she sips her coffee"
+  },
+  {
+   "t": 19.9,
+   "shot": "chunks",
+   "set": "app",
+   "what": "UM / RESTART / PAUSE chunks flagged"
+  },
+  {
+   "t": 22.75,
+   "shot": "cut",
+   "set": "app",
+   "what": "red chunks snipped on 'cut'"
+  },
+  {
+   "t": 24.0,
+   "shot": "hookFly",
+   "set": "app",
+   "what": "BEST LINE flies to the front, HOOK"
+  },
+  {
+   "t": 25.9,
+   "shot": "captions",
+   "set": "app",
+   "what": "finished reel, captions appear on their own"
+  },
+  {
+   "t": 28.1,
+   "shot": "mug",
+   "set": "kitchen",
+   "what": "mug empties, EMPTY"
+  },
+  {
+   "t": 29.9,
+   "shot": "posted",
+   "set": "kitchen",
+   "what": "phone: POSTED with confetti on 'done'"
+  },
+  {
+   "t": 31.8,
+   "shot": "calendar",
+   "set": "kitchen",
+   "what": "1 MINUTE A MORNING, 30 cells tick on 'thirty', 30 POSTS A MONTH"
+  },
+  {
+   "t": 34.9,
+   "shot": "save",
+   "set": "kitchen",
+   "what": "SAVE bookmark"
+  },
+  {
+   "t": 36.5,
+   "shot": "key",
+   "set": "kitchen",
+   "what": "COMMENT MORNING sign over the window, confetti"
+  }
+ ]
+}

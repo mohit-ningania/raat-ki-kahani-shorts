@@ -1,0 +1,467 @@
+[
+ {
+  "text": "Two",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "text": "friends",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "text": "recorded",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "text": "a",
+  "start": 1.2,
+  "end": 1.3
+ },
+ {
+  "text": "two",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "text": "hour",
+  "start": 1.68,
+  "end": 1.92
+ },
+ {
+  "text": "podcast.",
+  "start": 2.0,
+  "end": 3.08
+ },
+ {
+  "text": "Nobody",
+  "start": 3.36,
+  "end": 3.76
+ },
+ {
+  "text": "listened.",
+  "start": 3.84,
+  "end": 4.52
+ },
+ {
+  "text": "Not",
+  "start": 4.72,
+  "end": 4.96
+ },
+ {
+  "text": "one",
+  "start": 5.2,
+  "end": 5.44
+ },
+ {
+  "text": "person.",
+  "start": 5.52,
+  "end": 6.08
+ },
+ {
+  "text": "But",
+  "start": 6.64,
+  "end": 6.739999999999999
+ },
+ {
+  "text": "hidden",
+  "start": 6.8,
+  "end": 7.12
+ },
+ {
+  "text": "somewhere",
+  "start": 7.2,
+  "end": 7.68
+ },
+ {
+  "text": "in",
+  "start": 7.76,
+  "end": 7.859999999999999
+ },
+ {
+  "text": "those",
+  "start": 7.96,
+  "end": 8.08
+ },
+ {
+  "text": "two",
+  "start": 8.16,
+  "end": 8.26
+ },
+ {
+  "text": "hours",
+  "start": 8.4,
+  "end": 8.8
+ },
+ {
+  "text": "was",
+  "start": 9.12,
+  "end": 9.28
+ },
+ {
+  "text": "a",
+  "start": 9.4,
+  "end": 9.52
+ },
+ {
+  "text": "forty",
+  "start": 9.64,
+  "end": 9.84
+ },
+ {
+  "text": "second",
+  "start": 9.92,
+  "end": 10.24
+ },
+ {
+  "text": "moment,",
+  "start": 10.32,
+  "end": 11.12
+ },
+ {
+  "text": "when",
+  "start": 11.24,
+  "end": 11.36
+ },
+ {
+  "text": "one",
+  "start": 11.44,
+  "end": 11.54
+ },
+ {
+  "text": "of",
+  "start": 11.56,
+  "end": 11.66
+ },
+ {
+  "text": "them",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "text": "said",
+  "start": 11.96,
+  "end": 12.08
+ },
+ {
+  "text": "something",
+  "start": 12.28,
+  "end": 12.48
+ },
+ {
+  "text": "nobody",
+  "start": 12.64,
+  "end": 13.12
+ },
+ {
+  "text": "had",
+  "start": 13.2,
+  "end": 13.44
+ },
+ {
+  "text": "ever",
+  "start": 13.52,
+  "end": 13.68
+ },
+ {
+  "text": "heard",
+  "start": 13.84,
+  "end": 14.0
+ },
+ {
+  "text": "before.",
+  "start": 14.08,
+  "end": 14.56
+ },
+ {
+  "text": "Who",
+  "start": 15.12,
+  "end": 15.28
+ },
+ {
+  "text": "has",
+  "start": 15.36,
+  "end": 15.52
+ },
+ {
+  "text": "time",
+  "start": 15.6,
+  "end": 15.84
+ },
+ {
+  "text": "to",
+  "start": 15.92,
+  "end": 16.0
+ },
+ {
+  "text": "find",
+  "start": 16.0,
+  "end": 16.24
+ },
+ {
+  "text": "forty",
+  "start": 16.4,
+  "end": 16.64
+ },
+ {
+  "text": "seconds",
+  "start": 16.8,
+  "end": 17.2
+ },
+ {
+  "text": "in",
+  "start": 17.28,
+  "end": 17.380000000000003
+ },
+ {
+  "text": "two",
+  "start": 17.44,
+  "end": 17.540000000000003
+ },
+ {
+  "text": "hours?",
+  "start": 17.6,
+  "end": 18.16
+ },
+ {
+  "text": "They",
+  "start": 18.64,
+  "end": 18.740000000000002
+ },
+ {
+  "text": "dropped",
+  "start": 18.8,
+  "end": 19.04
+ },
+ {
+  "text": "the",
+  "start": 19.08,
+  "end": 19.18
+ },
+ {
+  "text": "whole",
+  "start": 19.28,
+  "end": 19.44
+ },
+ {
+  "text": "episode",
+  "start": 19.52,
+  "end": 20.08
+ },
+ {
+  "text": "into",
+  "start": 20.16,
+  "end": 20.32
+ },
+ {
+  "text": "ShifuCut.",
+  "start": 20.4,
+  "end": 21.12
+ },
+ {
+  "text": "It",
+  "start": 21.52,
+  "end": 21.68
+ },
+ {
+  "text": "found",
+  "start": 21.76,
+  "end": 22.0
+ },
+ {
+  "text": "the",
+  "start": 22.04,
+  "end": 22.14
+ },
+ {
+  "text": "moment,",
+  "start": 22.16,
+  "end": 22.8
+ },
+ {
+  "text": "cut",
+  "start": 22.88,
+  "end": 22.98
+ },
+ {
+  "text": "the",
+  "start": 23.04,
+  "end": 23.14
+ },
+ {
+  "text": "ums,",
+  "start": 23.2,
+  "end": 23.76
+ },
+ {
+  "text": "cut",
+  "start": 23.84,
+  "end": 23.94
+ },
+ {
+  "text": "the",
+  "start": 23.96,
+  "end": 24.060000000000002
+ },
+ {
+  "text": "cross",
+  "start": 24.08,
+  "end": 24.4
+ },
+ {
+  "text": "talk,",
+  "start": 24.48,
+  "end": 24.96
+ },
+ {
+  "text": "put",
+  "start": 25.04,
+  "end": 25.14
+ },
+ {
+  "text": "the",
+  "start": 25.16,
+  "end": 25.26
+ },
+ {
+  "text": "punchline",
+  "start": 25.28,
+  "end": 25.76
+ },
+ {
+  "text": "first,",
+  "start": 25.92,
+  "end": 26.48
+ },
+ {
+  "text": "and",
+  "start": 26.64,
+  "end": 26.8
+ },
+ {
+  "text": "added",
+  "start": 26.96,
+  "end": 27.12
+ },
+ {
+  "text": "captions.",
+  "start": 27.28,
+  "end": 27.84
+ },
+ {
+  "text": "They",
+  "start": 28.32,
+  "end": 28.48
+ },
+ {
+  "text": "posted",
+  "start": 28.68,
+  "end": 28.88
+ },
+ {
+  "text": "that",
+  "start": 29.0,
+  "end": 29.12
+ },
+ {
+  "text": "one",
+  "start": 29.28,
+  "end": 29.44
+ },
+ {
+  "text": "clip,",
+  "start": 29.52,
+  "end": 30.16
+ },
+ {
+  "text": "and",
+  "start": 30.2,
+  "end": 30.3
+ },
+ {
+  "text": "it",
+  "start": 30.32,
+  "end": 30.42
+ },
+ {
+  "text": "got",
+  "start": 30.52,
+  "end": 30.64
+ },
+ {
+  "text": "more",
+  "start": 30.76,
+  "end": 30.88
+ },
+ {
+  "text": "views",
+  "start": 30.96,
+  "end": 31.28
+ },
+ {
+  "text": "than",
+  "start": 31.36,
+  "end": 31.46
+ },
+ {
+  "text": "every",
+  "start": 31.68,
+  "end": 31.92
+ },
+ {
+  "text": "episode",
+  "start": 32.08,
+  "end": 32.48
+ },
+ {
+  "text": "combined.",
+  "start": 32.56,
+  "end": 33.2
+ },
+ {
+  "text": "Your",
+  "start": 33.68,
+  "end": 33.84
+ },
+ {
+  "text": "best",
+  "start": 33.92,
+  "end": 34.16
+ },
+ {
+  "text": "forty",
+  "start": 34.24,
+  "end": 34.48
+ },
+ {
+  "text": "seconds",
+  "start": 34.56,
+  "end": 34.96
+ },
+ {
+  "text": "are",
+  "start": 35.04,
+  "end": 35.2
+ },
+ {
+  "text": "already",
+  "start": 35.28,
+  "end": 35.68
+ },
+ {
+  "text": "recorded.",
+  "start": 35.76,
+  "end": 36.72
+ },
+ {
+  "text": "Comment",
+  "start": 36.92,
+  "end": 37.12
+ },
+ {
+  "text": "PODCAST.",
+  "start": 37.28,
+  "end": 38.24
+ }
+]

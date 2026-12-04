@@ -34,9 +34,15 @@ export const win = (t, a, b, dIn = 0.32, dOut = 0.2) => (b == null ? pop(t, a, d
 export const elastic = (t, t0, dur = 0.6) => (t < t0 ? 0 : E.outElastic(seg(t, t0, t0 + dur)));
 export const bob = (t, a = 0.03, f = 0.6, ph = 0) => Math.sin((t * f + ph) * Math.PI * 2) * a;
 /** stepped flicker 0/1 (neon), rate = changes per second, duty = fraction on. */
-export const flicker = (t, seed = 1, rate = 14, duty = 0.85) => (hash(Math.floor(t * rate), seed) < duty ? 1 : 0);
+// Calm mode (v2 quality pass): stepped on/off strobing read as letters flickering on phones,
+// so flicker() is now always on and ignite() is a clean switch-on at t0. Old call sites keep working.
+export const flicker = (t, seed = 1, rate = 14, duty = 0.85) => 1;
+/** the old stepped 0/1 strobe, only for deliberate glitch shots (never on text). */
+export const strobe = (t, seed = 1, rate = 14, duty = 0.85) => (hash(Math.floor(t * rate), seed) < duty ? 1 : 0);
 /** neon "ignite": off, stutters, then solid from t0 + dur. */
-export const ignite = (t, t0, dur = 0.35, seed = 3) => (t < t0 ? 0 : t > t0 + dur ? 1 : flicker(t, seed, 24, 0.5));
+export const ignite = (t, t0, dur = 0.35, seed = 3) => (t < t0 ? 0 : 1);
+/** smooth 0..1 fade-up from t0 over dur (use for brightness, not visibility). */
+export const fadeUp = (t, t0, dur = 0.3) => (t < t0 ? 0 : t > t0 + dur ? 1 : E.inOutSine((t - t0) / dur));
 /** impact shake amplitude after hits: sum of A*exp(-k*age). */
 export const impact = (t, hits, A = 1, k = 9) => hits.reduce((s, h) => (t >= h ? s + A * Math.exp(-k * (t - h)) : s), 0);
 /** set uniform scale (hides at ~0). */
@@ -85,7 +91,7 @@ export function pill(w, h, label, { at = [0, 0, 0], rot, bg = '#2c1821', fg = '#
  * emissive so it blooms. Returns the quad; drive brightness with q.material.color (multiplyScalar)
  * or visibility with ignite()/flicker().
  */
-export function neonText(text, { w = 2, h = 0.6, color = '#ff2bd6', core = '#fff4fb', at = [0, 0, 0], rot, intensity = 1.15, order = 2, px = 220, italic = false } = {}) {
+export function neonText(text, { w = 2, h = 0.6, color = '#ff2bd6', core = '#fff4fb', at = [0, 0, 0], rot, intensity = 0.85, order = 2, px = 220, italic = false } = {}) {
   return sign(w, h, (g, W, H) => {
     const fs = fit(g, text, H * 0.62, W * 0.86);
     g.font = `${italic ? 'italic ' : ''}900 ${fs}px ${FONT}`; g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -97,7 +103,7 @@ export function neonText(text, { w = 2, h = 0.6, color = '#ff2bd6', core = '#fff
   }, { px, at, rot, glowI: intensity, color: '#ffffff', order });
 }
 /** neon outline frame (rounded rect tube), emissive. */
-export function neonFrame(w, h, { color = '#20e3ff', at = [0, 0, 0], rot, intensity = 1.5, order = 1, r = 0.15 } = {}) {
+export function neonFrame(w, h, { color = '#20e3ff', at = [0, 0, 0], rot, intensity = 0.95, order = 1, r = 0.15 } = {}) {
   return sign(w, h, (g, W, H) => {
     g.shadowColor = color; g.lineJoin = 'round';
     for (const [blur, lw, col] of [[22, 16, color], [8, 8, '#ffffff']]) { g.shadowBlur = blur; g.strokeStyle = col; g.lineWidth = lw; rr(g, 26, 26, W - 52, H - 52, r * 220); g.stroke(); }
@@ -106,7 +112,7 @@ export function neonFrame(w, h, { color = '#20e3ff', at = [0, 0, 0], rot, intens
 
 // ================================================================ materials + glow
 export const toon = (color, extra = {}) => world.toon({ color, ...extra });
-export const neon = (color, intensity = 2) => world.glow({ color, intensity });
+export const neon = (color, intensity = 1.3) => world.glow({ color, intensity: Math.min(intensity, 1.6) });
 /** opt-in ink outline (inverted hull) on a prop group. */
 export const ink = (obj, width = 0.02, color = '#141428') => world.outlineProp(obj, { width, color });
 let _haloTex = null;
@@ -121,12 +127,12 @@ function haloTexture() {
 }
 /** additive soft glow sprite (fake bloom around a light). Keep it small on screen. */
 export function halo(color = '#ff2bd6', size = 1, intensity = 1, at = [0, 0, 0]) {
-  const m = new THREE.SpriteMaterial({ map: haloTexture(), color: new THREE.Color(color).multiplyScalar(intensity), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false });
+  const m = new THREE.SpriteMaterial({ map: haloTexture(), color: new THREE.Color(color).multiplyScalar(Math.min(intensity, 1) * 0.65), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false });
   const s = new THREE.Sprite(m); s.scale.setScalar(size); s.position.set(...at); s.renderOrder = 5;
   return s;
 }
 /** additive flat quad (light trails, laser beams, ground glow puddles). */
-export function glowQuad(w, h, color, intensity = 1.2, { at = [0, 0, 0], rot, soft = true } = {}) {
+export function glowQuad(w, h, color, intensity = 0.8, { at = [0, 0, 0], rot, soft = true } = {}) {
   const tex = soft ? world.drawnTexture(64, 128, (g, W, H) => {
     const gr = g.createLinearGradient(0, 0, W, 0); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(0.5, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
     g.fillStyle = gr; g.fillRect(0, 0, W, H);

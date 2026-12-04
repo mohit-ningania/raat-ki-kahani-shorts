@@ -1,0 +1,84 @@
+{
+ "title": "Forty applications, forty rejections",
+ "keyword": "HIRED",
+ "duration": 45.82,
+ "source": "new (fresh topic, not based on a Hindi video)",
+ "style": "navy 'inbox' void with a wall of 40 resumes + Sam's evening room (desk, laptop with his pill-reminder app, ring light); real ShifuCut app UI (videos/_pro/app.js); v2 quality rules",
+ "beats": [
+  {
+   "t": 0,
+   "set": "inbox",
+   "what": "40 resumes fly in and tile a wall"
+  },
+  {
+   "t": 2.25,
+   "set": "inbox",
+   "what": "REJECTED stamps slam onto every card"
+  },
+  {
+   "t": 4.1,
+   "set": "inbox",
+   "what": "wall dims, NEW MESSAGES: 0, muted bell"
+  },
+  {
+   "t": 7.15,
+   "set": "room",
+   "what": "Sam at his desk gets an idea"
+  },
+  {
+   "t": 9.4,
+   "set": "room",
+   "what": "records on the ring-light phone: REC 1:00, PROUDEST PROJECT, laptop shows his pill-reminder app"
+  },
+  {
+   "t": 13.9,
+   "set": "room",
+   "what": "TAKE 1 clapper, 'a mess'"
+  },
+  {
+   "t": 16.1,
+   "set": "room",
+   "what": "filler bubbles UM, SO, BASICALLY, I, UH pop on the words"
+  },
+  {
+   "t": 20.45,
+   "set": "room",
+   "what": "he slumps, almost gives up"
+  },
+  {
+   "t": 22.25,
+   "set": "room",
+   "what": "ShifuCut phone pops up beside him: home screen, 'Drop a clip' pulses on 'dropped'"
+  },
+  {
+   "t": 24.57,
+   "set": "room",
+   "what": "MAGIC MOMENT close-up (phone ~62% of frame, face-on, Sam beside it): editor, red um/redo chunks snip on 'vanished' x2 with UMS / RESTARTS tags falling"
+  },
+  {
+   "t": 29.3,
+   "set": "room",
+   "what": "gold HOOK clip flies to the front on 'went first', banner 'I BUILT THIS FOR MY MOM', caption words run under the quote"
+  },
+  {
+   "t": 34.51,
+   "set": "room",
+   "what": "export ring -> 'Ready to post' on 'captions on'"
+  },
+  {
+   "t": 35.7,
+   "set": "room",
+   "what": "POSTED pill, confetti, Sam cheers"
+  },
+  {
+   "t": 36.9,
+   "set": "inbox",
+   "what": "3 DAYS LATER, founder's message: 'Saw your video. Loved it.' then INTERVIEW ON MONDAY with confetti"
+  },
+  {
+   "t": 41.6,
+   "set": "inbox",
+   "what": "YOUR STORY IS YOUR RESUME, COMMENT HIRED on the keyword"
+  }
+ ]
+}

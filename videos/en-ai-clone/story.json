@@ -1,0 +1,123 @@
+{
+ "title": "The AI clone",
+ "keyword": "REAL",
+ "duration": 42.88,
+ "style": "night apartment + dark two-spotlight stage + synthwave ShifuCut space; clone = cyan grid hoodie, hologram scan ring, short glitches (never on text); hard cut or camera move every 1.5-3 s",
+ "beats": [
+  {
+   "t": 0.0,
+   "set": "home",
+   "what": "phone on the nightstand lights up, NEW POST by YOU notifications stack; pull back to the creator jolting awake"
+  },
+  {
+   "t": 1.84,
+   "set": "home",
+   "what": "the cyan clone vlogs at a ring-light camera, glitches on 'AI'"
+  },
+  {
+   "t": 3.4,
+   "set": "home",
+   "what": "low dutch angle: post cards shoot out of the clone's camera"
+  },
+  {
+   "t": 4.84,
+   "set": "stage",
+   "what": "creator and clone side by side, neon '=' on 'face'"
+  },
+  {
+   "t": 5.96,
+   "set": "stage",
+   "what": "matching waveforms over both heads on 'voice'"
+  },
+  {
+   "t": 7.12,
+   "set": "stage",
+   "what": "three post cards slam in, '3 POSTS / DAY'"
+  },
+  {
+   "t": 8.76,
+   "set": "stage",
+   "what": "views bars: 1.2K vs 120K, clone cheers, creator shrugs"
+  },
+  {
+   "t": 11.3,
+   "set": "stage",
+   "what": "'SMARTER?' card gets a red X"
+  },
+  {
+   "t": 13.16,
+   "set": "stage",
+   "what": "clone runs with speed lines and a stopwatch on 'faster'"
+  },
+  {
+   "t": 14.64,
+   "set": "home",
+   "what": "creator editing, window cycles day/night, DAY 1 -> DAY 2, facepalm close-up"
+  },
+  {
+   "t": 17.28,
+   "set": "home",
+   "what": "clone's desk: six posts pop in, '6 POSTS'"
+  },
+  {
+   "t": 19.0,
+   "set": "home",
+   "what": "he stops fighting and stands up"
+  },
+  {
+   "t": 20.76,
+   "set": "home",
+   "what": "records himself raw (REC), 'um...', 'uh', 'wait, again' bubbles"
+  },
+  {
+   "t": 23.6,
+   "set": "holo",
+   "what": "RAW clip flies into the ShifuCut window"
+  },
+  {
+   "t": 25.25,
+   "set": "holo",
+   "what": "timeline: scanner finds UM/UH/PAUSE/RETAKE chunks, laser snips them on 'gone', the rest pack together"
+  },
+  {
+   "t": 26.7,
+   "set": "holo",
+   "what": "BEST LINE block jumps to the first slot, HOOK tag"
+  },
+  {
+   "t": 28.0,
+   "set": "holo",
+   "what": "caption strips slide onto every block"
+  },
+  {
+   "t": 29.3,
+   "set": "holo",
+   "what": "blocks fly into a phone: HOOK FIRST reel, '2 DAYS > 4 MIN', READY + confetti"
+  },
+  {
+   "t": 31.24,
+   "set": "stage",
+   "what": "clone scans and mirrors his wave ('copy his face')"
+  },
+  {
+   "t": 33.2,
+   "set": "stage",
+   "what": "warm story icons orbit him; clone gets grey '?' bubbles and glitches"
+  },
+  {
+   "t": 35.32,
+   "set": "stage",
+   "what": "clone shrinks away; MON..SUN cards with checks pop in"
+  },
+  {
+   "t": 38.32,
+   "set": "stage",
+   "what": "A 'REAL YOU' / B 'AI YOU' cards pop on the spoken words"
+  },
+  {
+   "t": 41.25,
+   "set": "stage",
+   "what": "end card 'COMMENT' + 'REAL' slams in with confetti"
+  }
+ ]
+}

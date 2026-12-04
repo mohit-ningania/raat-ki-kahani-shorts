@@ -1,0 +1,497 @@
+[
+ {
+  "text": "Forty",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "text": "job",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "text": "applications.",
+  "start": 0.72,
+  "end": 1.76
+ },
+ {
+  "text": "Forty",
+  "start": 2.32,
+  "end": 2.6
+ },
+ {
+  "text": "rejections.",
+  "start": 2.64,
+  "end": 3.84
+ },
+ {
+  "text": "Same",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "text": "resume,",
+  "start": 4.48,
+  "end": 5.44
+ },
+ {
+  "text": "same",
+  "start": 5.52,
+  "end": 5.76
+ },
+ {
+  "text": "silence.",
+  "start": 5.92,
+  "end": 6.56
+ },
+ {
+  "text": "So",
+  "start": 7.2,
+  "end": 7.3
+ },
+ {
+  "text": "Sam",
+  "start": 7.36,
+  "end": 7.68
+ },
+ {
+  "text": "tried",
+  "start": 7.76,
+  "end": 8.0
+ },
+ {
+  "text": "something",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "text": "different.",
+  "start": 8.48,
+  "end": 9.04
+ },
+ {
+  "text": "He",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "text": "recorded",
+  "start": 9.88,
+  "end": 10.24
+ },
+ {
+  "text": "a",
+  "start": 10.32,
+  "end": 10.42
+ },
+ {
+  "text": "one",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "text": "minute",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "text": "video",
+  "start": 11.04,
+  "end": 11.36
+ },
+ {
+  "text": "about",
+  "start": 11.44,
+  "end": 11.68
+ },
+ {
+  "text": "the",
+  "start": 11.76,
+  "end": 11.86
+ },
+ {
+  "text": "project",
+  "start": 12.08,
+  "end": 12.32
+ },
+ {
+  "text": "he",
+  "start": 12.4,
+  "end": 12.5
+ },
+ {
+  "text": "was",
+  "start": 12.6,
+  "end": 12.72
+ },
+ {
+  "text": "proudest",
+  "start": 12.76,
+  "end": 13.2
+ },
+ {
+  "text": "of.",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "text": "The",
+  "start": 14.08,
+  "end": 14.18
+ },
+ {
+  "text": "first",
+  "start": 14.28,
+  "end": 14.4
+ },
+ {
+  "text": "take",
+  "start": 14.48,
+  "end": 14.8
+ },
+ {
+  "text": "was",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "text": "a",
+  "start": 15.24,
+  "end": 15.34
+ },
+ {
+  "text": "mess.",
+  "start": 15.44,
+  "end": 15.92
+ },
+ {
+  "text": "Um,",
+  "start": 16.32,
+  "end": 16.88
+ },
+ {
+  "text": "so,",
+  "start": 17.12,
+  "end": 17.52
+ },
+ {
+  "text": "basically,",
+  "start": 17.92,
+  "end": 18.64
+ },
+ {
+  "text": "I,",
+  "start": 18.72,
+  "end": 19.04
+ },
+ {
+  "text": "uh,",
+  "start": 19.08,
+  "end": 19.2
+ },
+ {
+  "text": "built",
+  "start": 19.36,
+  "end": 19.52
+ },
+ {
+  "text": "this",
+  "start": 19.6,
+  "end": 19.76
+ },
+ {
+  "text": "app.",
+  "start": 19.84,
+  "end": 20.24
+ },
+ {
+  "text": "He",
+  "start": 20.56,
+  "end": 20.72
+ },
+ {
+  "text": "almost",
+  "start": 20.8,
+  "end": 21.2
+ },
+ {
+  "text": "gave",
+  "start": 21.28,
+  "end": 21.52
+ },
+ {
+  "text": "up.",
+  "start": 21.6,
+  "end": 22.08
+ },
+ {
+  "text": "Instead,",
+  "start": 22.32,
+  "end": 23.2
+ },
+ {
+  "text": "he",
+  "start": 23.28,
+  "end": 23.380000000000003
+ },
+ {
+  "text": "dropped",
+  "start": 23.44,
+  "end": 23.68
+ },
+ {
+  "text": "the",
+  "start": 23.72,
+  "end": 23.82
+ },
+ {
+  "text": "raw",
+  "start": 23.84,
+  "end": 24.0
+ },
+ {
+  "text": "take",
+  "start": 24.08,
+  "end": 24.32
+ },
+ {
+  "text": "into",
+  "start": 24.4,
+  "end": 24.64
+ },
+ {
+  "text": "ShifuCut.",
+  "start": 24.72,
+  "end": 25.44
+ },
+ {
+  "text": "The",
+  "start": 25.84,
+  "end": 26.0
+ },
+ {
+  "text": "ums",
+  "start": 26.08,
+  "end": 26.48
+ },
+ {
+  "text": "vanished.",
+  "start": 26.64,
+  "end": 27.2
+ },
+ {
+  "text": "The",
+  "start": 27.44,
+  "end": 27.540000000000003
+ },
+ {
+  "text": "restarts",
+  "start": 27.6,
+  "end": 28.24
+ },
+ {
+  "text": "vanished.",
+  "start": 28.4,
+  "end": 28.96
+ },
+ {
+  "text": "His",
+  "start": 29.36,
+  "end": 29.52
+ },
+ {
+  "text": "strongest",
+  "start": 29.6,
+  "end": 30.08
+ },
+ {
+  "text": "line",
+  "start": 30.16,
+  "end": 30.48
+ },
+ {
+  "text": "went",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "text": "first.",
+  "start": 30.88,
+  "end": 31.36
+ },
+ {
+  "text": "I",
+  "start": 31.68,
+  "end": 31.78
+ },
+ {
+  "text": "built",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "text": "this",
+  "start": 32.08,
+  "end": 32.18
+ },
+ {
+  "text": "in",
+  "start": 32.24,
+  "end": 32.34
+ },
+ {
+  "text": "a",
+  "start": 32.36,
+  "end": 32.46
+ },
+ {
+  "text": "weekend",
+  "start": 32.48,
+  "end": 32.88
+ },
+ {
+  "text": "because",
+  "start": 32.96,
+  "end": 33.2
+ },
+ {
+  "text": "my",
+  "start": 33.28,
+  "end": 33.38
+ },
+ {
+  "text": "mom",
+  "start": 33.44,
+  "end": 33.68
+ },
+ {
+  "text": "needed",
+  "start": 33.76,
+  "end": 34.0
+ },
+ {
+  "text": "it.",
+  "start": 34.08,
+  "end": 34.4
+ },
+ {
+  "text": "Captions",
+  "start": 34.56,
+  "end": 35.04
+ },
+ {
+  "text": "on.",
+  "start": 35.12,
+  "end": 35.6
+ },
+ {
+  "text": "He",
+  "start": 35.76,
+  "end": 35.92
+ },
+ {
+  "text": "posted",
+  "start": 36.12,
+  "end": 36.32
+ },
+ {
+  "text": "it.",
+  "start": 36.4,
+  "end": 36.56
+ },
+ {
+  "text": "Three",
+  "start": 37.04,
+  "end": 37.2
+ },
+ {
+  "text": "days",
+  "start": 37.28,
+  "end": 37.44
+ },
+ {
+  "text": "later,",
+  "start": 37.52,
+  "end": 38.0
+ },
+ {
+  "text": "a",
+  "start": 38.08,
+  "end": 38.18
+ },
+ {
+  "text": "founder",
+  "start": 38.24,
+  "end": 38.64
+ },
+ {
+  "text": "sent",
+  "start": 38.76,
+  "end": 38.88
+ },
+ {
+  "text": "him",
+  "start": 38.92,
+  "end": 39.02
+ },
+ {
+  "text": "a",
+  "start": 39.04,
+  "end": 39.12
+ },
+ {
+  "text": "message.",
+  "start": 39.12,
+  "end": 39.8
+ },
+ {
+  "text": "Interview",
+  "start": 40.0,
+  "end": 40.48
+ },
+ {
+  "text": "on",
+  "start": 40.56,
+  "end": 40.72
+ },
+ {
+  "text": "Monday.",
+  "start": 40.8,
+  "end": 41.28
+ },
+ {
+  "text": "Your",
+  "start": 41.68,
+  "end": 41.84
+ },
+ {
+  "text": "story",
+  "start": 41.92,
+  "end": 42.4
+ },
+ {
+  "text": "is",
+  "start": 42.56,
+  "end": 42.660000000000004
+ },
+ {
+  "text": "your",
+  "start": 42.72,
+  "end": 42.88
+ },
+ {
+  "text": "resume.",
+  "start": 42.96,
+  "end": 43.6
+ },
+ {
+  "text": "Comment",
+  "start": 44.0,
+  "end": 44.48
+ },
+ {
+  "text": "HIRED.",
+  "start": 44.8,
+  "end": 45.52
+ }
+]

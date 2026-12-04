@@ -47,6 +47,28 @@ Each video is a folder under `videos/<slug>/`:
 | 27 | Mummy ki cooking video | `videos/mummy-cooking` | MUMMY |
 | 28 | Khabar pe pehli raay | `videos/khabar-react` | REACT |
 
+## English series (not posted on @socialshifuu or the Hinglish YouTube channel)
+
+15 original English stories, voiced by ElevenLabs **Ben Chamsou – Narrator & Storyteller**. Each shows the real ShifuCut app UI, drawn by `videos/_pro/app.js`. Quality rules are in `videos/_pro/QUALITY.md`, and the build briefs are in `BRIEF_EN.md` and `BRIEF_APP.md`.
+
+| # | Story | Folder | Keyword |
+| --- | --- | --- | --- |
+| E1 | An AI clone of a creator | `videos/en-ai-clone` | REAL |
+| E2 | Detective noir: the blue box | `videos/en-case` | CASE |
+| E3 | Her cat has 2 million followers | `videos/en-cat` | CAT |
+| E4 | Worst first date | `videos/en-date` | A or B |
+| E5 | Day 1 to half marathon | `videos/en-gym` | GYM |
+| E6 | 40 rejections, one video | `videos/en-hired` | HIRED |
+| E7 | Episode 1: The Silent Library | `videos/en-library` | LIBRARY |
+| E8 | Time loop: the same Monday | `videos/en-loop` | A or B |
+| E9 | Market crash explained from a kitchen | `videos/en-market` | MARKET |
+| E10 | Day 214 on Mars | `videos/en-mars` | MARS |
+| E11 | One minute a morning | `videos/en-morning` | MORNING |
+| E12 | One year per video | `videos/en-one-year` | A or B |
+| E13 | Player 47: elimination game | `videos/en-player47` | A or B |
+| E14 | The best 40 seconds of a podcast | `videos/en-podcast` | PODCAST |
+| E15 | Day 12 of the outbreak | `videos/en-survive` | SURVIVE |
+
 Videos 16 to 28 share the helper module `videos/_pro/pro.js` (easing, neon signs, particles, camera moves); copy `videos/_pro` along with any of them when rebuilding.
 
 ## Music credit (required in every video description)

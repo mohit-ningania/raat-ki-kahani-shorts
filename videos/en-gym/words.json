@@ -1,0 +1,492 @@
+[
+ {
+  "text": "Day",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "text": "one,",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "text": "he",
+  "start": 0.96,
+  "end": 1.08
+ },
+ {
+  "text": "couldn't",
+  "start": 1.12,
+  "end": 1.44
+ },
+ {
+  "text": "run",
+  "start": 1.52,
+  "end": 1.76
+ },
+ {
+  "text": "for",
+  "start": 1.84,
+  "end": 2.0
+ },
+ {
+  "text": "two",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "text": "minutes.",
+  "start": 2.4,
+  "end": 3.12
+ },
+ {
+  "text": "Day",
+  "start": 3.36,
+  "end": 3.6
+ },
+ {
+  "text": "ninety,",
+  "start": 3.68,
+  "end": 4.4
+ },
+ {
+  "text": "he",
+  "start": 4.48,
+  "end": 4.58
+ },
+ {
+  "text": "ran",
+  "start": 4.64,
+  "end": 4.8
+ },
+ {
+  "text": "a",
+  "start": 4.88,
+  "end": 4.9799999999999995
+ },
+ {
+  "text": "half",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "text": "marathon.",
+  "start": 5.36,
+  "end": 6.2
+ },
+ {
+  "text": "And",
+  "start": 6.4,
+  "end": 6.5
+ },
+ {
+  "text": "for",
+  "start": 6.6,
+  "end": 6.72
+ },
+ {
+  "text": "ninety",
+  "start": 6.8,
+  "end": 7.04
+ },
+ {
+  "text": "days,",
+  "start": 7.12,
+  "end": 7.6
+ },
+ {
+  "text": "he",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "text": "filmed",
+  "start": 8.0,
+  "end": 8.4
+ },
+ {
+  "text": "every",
+  "start": 8.48,
+  "end": 8.8
+ },
+ {
+  "text": "single",
+  "start": 8.96,
+  "end": 9.28
+ },
+ {
+  "text": "workout.",
+  "start": 9.36,
+  "end": 10.12
+ },
+ {
+  "text": "That's",
+  "start": 10.32,
+  "end": 10.64
+ },
+ {
+  "text": "eighty",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "text": "hours",
+  "start": 11.04,
+  "end": 11.44
+ },
+ {
+  "text": "of",
+  "start": 11.48,
+  "end": 11.58
+ },
+ {
+  "text": "heavy",
+  "start": 11.68,
+  "end": 11.92
+ },
+ {
+  "text": "breathing,",
+  "start": 12.0,
+  "end": 12.72
+ },
+ {
+  "text": "grunting,",
+  "start": 12.8,
+  "end": 13.6
+ },
+ {
+  "text": "and",
+  "start": 13.68,
+  "end": 13.78
+ },
+ {
+  "text": "him",
+  "start": 13.84,
+  "end": 14.0
+ },
+ {
+  "text": "saying",
+  "start": 14.08,
+  "end": 14.4
+ },
+ {
+  "text": "okay,",
+  "start": 14.8,
+  "end": 15.76
+ },
+ {
+  "text": "one",
+  "start": 15.84,
+  "end": 16.0
+ },
+ {
+  "text": "more",
+  "start": 16.08,
+  "end": 16.18
+ },
+ {
+  "text": "set.",
+  "start": 16.24,
+  "end": 16.64
+ },
+ {
+  "text": "Nobody",
+  "start": 17.12,
+  "end": 17.52
+ },
+ {
+  "text": "wants",
+  "start": 17.6,
+  "end": 17.76
+ },
+ {
+  "text": "to",
+  "start": 17.84,
+  "end": 17.94
+ },
+ {
+  "text": "watch",
+  "start": 18.0,
+  "end": 18.24
+ },
+ {
+  "text": "that.",
+  "start": 18.32,
+  "end": 18.64
+ },
+ {
+  "text": "So",
+  "start": 19.04,
+  "end": 19.2
+ },
+ {
+  "text": "every",
+  "start": 19.28,
+  "end": 19.44
+ },
+ {
+  "text": "night,",
+  "start": 19.52,
+  "end": 20.08
+ },
+ {
+  "text": "he",
+  "start": 20.16,
+  "end": 20.26
+ },
+ {
+  "text": "dropped",
+  "start": 20.32,
+  "end": 20.56
+ },
+ {
+  "text": "the",
+  "start": 20.6,
+  "end": 20.700000000000003
+ },
+ {
+  "text": "day",
+  "start": 20.72,
+  "end": 20.96
+ },
+ {
+  "text": "into",
+  "start": 21.04,
+  "end": 21.28
+ },
+ {
+  "text": "ShifuCut.",
+  "start": 21.36,
+  "end": 22.08
+ },
+ {
+  "text": "The",
+  "start": 22.48,
+  "end": 22.56
+ },
+ {
+  "text": "breathing",
+  "start": 22.56,
+  "end": 23.04
+ },
+ {
+  "text": "got",
+  "start": 23.16,
+  "end": 23.28
+ },
+ {
+  "text": "cut.",
+  "start": 23.36,
+  "end": 23.68
+ },
+ {
+  "text": "The",
+  "start": 24.0,
+  "end": 24.1
+ },
+ {
+  "text": "rest",
+  "start": 24.16,
+  "end": 24.32
+ },
+ {
+  "text": "breaks",
+  "start": 24.4,
+  "end": 24.72
+ },
+ {
+  "text": "got",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "text": "cut.",
+  "start": 25.04,
+  "end": 25.48
+ },
+ {
+  "text": "His",
+  "start": 25.68,
+  "end": 25.84
+ },
+ {
+  "text": "most",
+  "start": 25.92,
+  "end": 26.16
+ },
+ {
+  "text": "honest",
+  "start": 26.32,
+  "end": 26.64
+ },
+ {
+  "text": "line",
+  "start": 26.72,
+  "end": 26.96
+ },
+ {
+  "text": "from",
+  "start": 27.08,
+  "end": 27.2
+ },
+ {
+  "text": "each",
+  "start": 27.28,
+  "end": 27.44
+ },
+ {
+  "text": "day",
+  "start": 27.52,
+  "end": 27.76
+ },
+ {
+  "text": "became",
+  "start": 27.92,
+  "end": 28.24
+ },
+ {
+  "text": "the",
+  "start": 28.32,
+  "end": 28.42
+ },
+ {
+  "text": "hook.",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "text": "Today",
+  "start": 29.2,
+  "end": 29.52
+ },
+ {
+  "text": "I",
+  "start": 29.68,
+  "end": 29.78
+ },
+ {
+  "text": "wanted",
+  "start": 29.88,
+  "end": 30.0
+ },
+ {
+  "text": "to",
+  "start": 30.08,
+  "end": 30.18
+ },
+ {
+  "text": "quit",
+  "start": 30.24,
+  "end": 30.4
+ },
+ {
+  "text": "at",
+  "start": 30.48,
+  "end": 30.580000000000002
+ },
+ {
+  "text": "minute",
+  "start": 30.64,
+  "end": 30.88
+ },
+ {
+  "text": "three.",
+  "start": 30.96,
+  "end": 31.76
+ },
+ {
+  "text": "I",
+  "start": 31.84,
+  "end": 31.94
+ },
+ {
+  "text": "didn't.",
+  "start": 32.0,
+  "end": 32.88
+ },
+ {
+  "text": "Ninety",
+  "start": 32.92,
+  "end": 33.2
+ },
+ {
+  "text": "days.",
+  "start": 33.28,
+  "end": 34.16
+ },
+ {
+  "text": "Ninety",
+  "start": 34.24,
+  "end": 34.56
+ },
+ {
+  "text": "reels.",
+  "start": 34.64,
+  "end": 35.52
+ },
+ {
+  "text": "Now",
+  "start": 35.68,
+  "end": 35.84
+ },
+ {
+  "text": "thousands",
+  "start": 35.92,
+  "end": 36.32
+ },
+ {
+  "text": "of",
+  "start": 36.4,
+  "end": 36.5
+ },
+ {
+  "text": "people",
+  "start": 36.6,
+  "end": 36.72
+ },
+ {
+  "text": "train",
+  "start": 36.8,
+  "end": 37.04
+ },
+ {
+  "text": "with",
+  "start": 37.12,
+  "end": 37.22
+ },
+ {
+  "text": "him.",
+  "start": 37.32,
+  "end": 37.92
+ },
+ {
+  "text": "What's",
+  "start": 38.0,
+  "end": 38.16
+ },
+ {
+  "text": "your",
+  "start": 38.24,
+  "end": 38.4
+ },
+ {
+  "text": "day",
+  "start": 38.48,
+  "end": 38.64
+ },
+ {
+  "text": "one?",
+  "start": 38.72,
+  "end": 39.36
+ },
+ {
+  "text": "Comment",
+  "start": 39.44,
+  "end": 39.84
+ },
+ {
+  "text": "GYM.",
+  "start": 40.08,
+  "end": 40.72
+ }
+]

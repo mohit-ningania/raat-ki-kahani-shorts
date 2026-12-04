@@ -1,0 +1,562 @@
+[
+ {
+  "text": "Day",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "text": "two",
+  "start": 0.4,
+  "end": 0.5
+ },
+ {
+  "text": "hundred",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "text": "and",
+  "start": 0.92,
+  "end": 1.02
+ },
+ {
+  "text": "fourteen",
+  "start": 1.12,
+  "end": 1.6
+ },
+ {
+  "text": "on",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "text": "Mars.",
+  "start": 1.92,
+  "end": 2.72
+ },
+ {
+  "text": "Commander",
+  "start": 3.04,
+  "end": 3.44
+ },
+ {
+  "text": "Rivera",
+  "start": 3.64,
+  "end": 4.0
+ },
+ {
+  "text": "recorded",
+  "start": 4.2,
+  "end": 4.56
+ },
+ {
+  "text": "three",
+  "start": 4.64,
+  "end": 4.88
+ },
+ {
+  "text": "hours",
+  "start": 5.04,
+  "end": 5.36
+ },
+ {
+  "text": "of",
+  "start": 5.4,
+  "end": 5.5
+ },
+ {
+  "text": "video",
+  "start": 5.52,
+  "end": 5.84
+ },
+ {
+  "text": "today,",
+  "start": 5.92,
+  "end": 6.64
+ },
+ {
+  "text": "and",
+  "start": 6.72,
+  "end": 6.819999999999999
+ },
+ {
+  "text": "Earth",
+  "start": 6.88,
+  "end": 7.2
+ },
+ {
+  "text": "only",
+  "start": 7.36,
+  "end": 7.52
+ },
+ {
+  "text": "has",
+  "start": 7.6,
+  "end": 7.76
+ },
+ {
+  "text": "room",
+  "start": 7.88,
+  "end": 8.0
+ },
+ {
+  "text": "for",
+  "start": 8.08,
+  "end": 8.24
+ },
+ {
+  "text": "thirty",
+  "start": 8.32,
+  "end": 8.56
+ },
+ {
+  "text": "seconds.",
+  "start": 8.72,
+  "end": 9.28
+ },
+ {
+  "text": "Every",
+  "start": 9.92,
+  "end": 10.16
+ },
+ {
+  "text": "message",
+  "start": 10.24,
+  "end": 10.64
+ },
+ {
+  "text": "takes",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "text": "twenty",
+  "start": 11.04,
+  "end": 11.28
+ },
+ {
+  "text": "minutes",
+  "start": 11.36,
+  "end": 11.6
+ },
+ {
+  "text": "to",
+  "start": 11.68,
+  "end": 11.78
+ },
+ {
+  "text": "arrive,",
+  "start": 11.84,
+  "end": 12.56
+ },
+ {
+  "text": "so",
+  "start": 12.68,
+  "end": 12.8
+ },
+ {
+  "text": "every",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "text": "second",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "text": "has",
+  "start": 13.76,
+  "end": 14.0
+ },
+ {
+  "text": "to",
+  "start": 14.04,
+  "end": 14.139999999999999
+ },
+ {
+  "text": "count.",
+  "start": 14.16,
+  "end": 14.64
+ },
+ {
+  "text": "She",
+  "start": 15.28,
+  "end": 15.44
+ },
+ {
+  "text": "talks",
+  "start": 15.56,
+  "end": 15.72
+ },
+ {
+  "text": "about",
+  "start": 15.76,
+  "end": 15.92
+ },
+ {
+  "text": "the",
+  "start": 15.96,
+  "end": 16.060000000000002
+ },
+ {
+  "text": "dust",
+  "start": 16.08,
+  "end": 16.32
+ },
+ {
+  "text": "storm,",
+  "start": 16.4,
+  "end": 16.96
+ },
+ {
+  "text": "the",
+  "start": 17.0,
+  "end": 17.1
+ },
+ {
+  "text": "broken",
+  "start": 17.2,
+  "end": 17.36
+ },
+ {
+  "text": "drill,",
+  "start": 17.44,
+  "end": 18.24
+ },
+ {
+  "text": "the",
+  "start": 18.28,
+  "end": 18.380000000000003
+ },
+ {
+  "text": "sunset",
+  "start": 18.4,
+  "end": 18.88
+ },
+ {
+  "text": "that",
+  "start": 18.96,
+  "end": 19.060000000000002
+ },
+ {
+  "text": "turns",
+  "start": 19.12,
+  "end": 19.36
+ },
+ {
+  "text": "blue",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "text": "up",
+  "start": 19.76,
+  "end": 19.860000000000003
+ },
+ {
+  "text": "here.",
+  "start": 19.92,
+  "end": 20.24
+ },
+ {
+  "text": "Then",
+  "start": 20.8,
+  "end": 21.04
+ },
+ {
+  "text": "the",
+  "start": 21.2,
+  "end": 21.3
+ },
+ {
+  "text": "whole",
+  "start": 21.36,
+  "end": 21.52
+ },
+ {
+  "text": "recording",
+  "start": 21.64,
+  "end": 22.0
+ },
+ {
+  "text": "goes",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "text": "into",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "text": "ShifuCut.",
+  "start": 22.56,
+  "end": 23.28
+ },
+ {
+  "text": "The",
+  "start": 23.76,
+  "end": 23.860000000000003
+ },
+ {
+  "text": "long",
+  "start": 23.96,
+  "end": 24.08
+ },
+ {
+  "text": "silences,",
+  "start": 24.16,
+  "end": 24.96
+ },
+ {
+  "text": "cut.",
+  "start": 25.12,
+  "end": 25.52
+ },
+ {
+  "text": "The",
+  "start": 25.84,
+  "end": 25.94
+ },
+ {
+  "text": "ums,",
+  "start": 26.0,
+  "end": 26.68
+ },
+ {
+  "text": "cut.",
+  "start": 26.88,
+  "end": 27.28
+ },
+ {
+  "text": "Her",
+  "start": 27.68,
+  "end": 27.84
+ },
+ {
+  "text": "best",
+  "start": 27.92,
+  "end": 28.16
+ },
+ {
+  "text": "line,",
+  "start": 28.24,
+  "end": 28.64
+ },
+ {
+  "text": "the",
+  "start": 28.96,
+  "end": 29.060000000000002
+ },
+ {
+  "text": "sunset",
+  "start": 29.12,
+  "end": 29.52
+ },
+ {
+  "text": "here",
+  "start": 29.6,
+  "end": 29.76
+ },
+ {
+  "text": "is",
+  "start": 29.84,
+  "end": 29.94
+ },
+ {
+  "text": "blue,",
+  "start": 30.0,
+  "end": 30.56
+ },
+ {
+  "text": "and",
+  "start": 30.6,
+  "end": 30.700000000000003
+ },
+ {
+  "text": "it",
+  "start": 30.72,
+  "end": 30.82
+ },
+ {
+  "text": "made",
+  "start": 30.88,
+  "end": 30.98
+ },
+ {
+  "text": "me",
+  "start": 31.04,
+  "end": 31.14
+ },
+ {
+  "text": "miss",
+  "start": 31.24,
+  "end": 31.36
+ },
+ {
+  "text": "your",
+  "start": 31.44,
+  "end": 31.540000000000003
+ },
+ {
+  "text": "faces,",
+  "start": 31.6,
+  "end": 32.16
+ },
+ {
+  "text": "becomes",
+  "start": 32.48,
+  "end": 32.88
+ },
+ {
+  "text": "the",
+  "start": 32.92,
+  "end": 33.02
+ },
+ {
+  "text": "hook.",
+  "start": 33.04,
+  "end": 33.44
+ },
+ {
+  "text": "Thirty",
+  "start": 34.0,
+  "end": 34.24
+ },
+ {
+  "text": "seconds.",
+  "start": 34.32,
+  "end": 34.88
+ },
+ {
+  "text": "Captions",
+  "start": 35.2,
+  "end": 35.6
+ },
+ {
+  "text": "on.",
+  "start": 35.68,
+  "end": 36.0
+ },
+ {
+  "text": "Sent.",
+  "start": 36.4,
+  "end": 36.88
+ },
+ {
+  "text": "Twenty",
+  "start": 37.52,
+  "end": 37.68
+ },
+ {
+  "text": "minutes",
+  "start": 37.76,
+  "end": 38.0
+ },
+ {
+  "text": "later,",
+  "start": 38.08,
+  "end": 38.72
+ },
+ {
+  "text": "ten",
+  "start": 38.84,
+  "end": 38.96
+ },
+ {
+  "text": "million",
+  "start": 39.12,
+  "end": 39.44
+ },
+ {
+  "text": "people",
+  "start": 39.52,
+  "end": 39.76
+ },
+ {
+  "text": "on",
+  "start": 39.84,
+  "end": 39.940000000000005
+ },
+ {
+  "text": "Earth",
+  "start": 40.08,
+  "end": 40.32
+ },
+ {
+  "text": "are",
+  "start": 40.4,
+  "end": 40.5
+ },
+ {
+  "text": "watching.",
+  "start": 40.56,
+  "end": 41.04
+ },
+ {
+  "text": "If",
+  "start": 41.68,
+  "end": 41.84
+ },
+ {
+  "text": "you",
+  "start": 41.88,
+  "end": 41.980000000000004
+ },
+ {
+  "text": "were",
+  "start": 42.0,
+  "end": 42.1
+ },
+ {
+  "text": "on",
+  "start": 42.16,
+  "end": 42.26
+ },
+ {
+  "text": "Mars,",
+  "start": 42.32,
+  "end": 43.04
+ },
+ {
+  "text": "what",
+  "start": 43.12,
+  "end": 43.22
+ },
+ {
+  "text": "would",
+  "start": 43.28,
+  "end": 43.44
+ },
+ {
+  "text": "your",
+  "start": 43.52,
+  "end": 43.68
+ },
+ {
+  "text": "thirty",
+  "start": 43.76,
+  "end": 44.0
+ },
+ {
+  "text": "seconds",
+  "start": 44.08,
+  "end": 44.4
+ },
+ {
+  "text": "say?",
+  "start": 44.48,
+  "end": 45.2
+ },
+ {
+  "text": "Comment",
+  "start": 45.4,
+  "end": 45.6
+ },
+ {
+  "text": "MARS.",
+  "start": 45.92,
+  "end": 46.8
+ }
+]
