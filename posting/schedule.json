@@ -72,10 +72,11 @@
   "post_at_ist": "2026-12-04T10:25:00+05:30",
   "post_at_utc": "2026-12-04T04:55:00Z",
   "youtube_id": "oJbXmK5ReBE",
-  "instagram_media_id": null,
+  "instagram_media_id": "18101944652542224",
   "time_window_ist": "morning 10:00-11:00",
-  "youtube_status": "unlisted, make public at slot",
-  "posted_at_utc": null
+  "youtube_status": "public",
+  "posted_at_utc": "2026-12-04T07:03:43Z",
+  "note": "planned 10:25 IST; actually went live 12:33 IST after session restarts"
  },
  {
   "slug": "breaking-news",
