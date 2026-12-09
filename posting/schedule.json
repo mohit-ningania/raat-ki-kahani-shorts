@@ -222,7 +222,8 @@
     "instagram_media_id": null,
     "time_window_ist": "morning 09:00-10:00",
     "youtube_status": "not uploaded",
-    "posted_at_utc": null
+    "posted_at_utc": null,
+    "instagram_note": "create_video_post timed out 2026-12-09 ~03:35Z; check recent IG media before retrying"
   },
   {
     "slug": "match-rant",
