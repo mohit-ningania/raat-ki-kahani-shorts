@@ -20,6 +20,6 @@ Fields filled in as posting happens:
    - Already public: nothing to do.
    - Set `youtube_status` to `public`. On a daily upload limit or Windsor.ai quota error, note it in `youtube_status` and retry on the next slot (Windsor's YouTube quota resets at 13:30 IST).
 4. Set `posted_at_utc`, commit and push, and tell the user in one or two lines what went live.
-5. Schedule the next slot: a one-time scheduled task (send_later) at the next entry's `post_at_utc`, with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
+5. Schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
 
 If a post fails, report the error, retry once at most, and still schedule the next slot.
