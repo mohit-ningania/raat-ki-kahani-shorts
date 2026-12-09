@@ -1,20 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Elevenlabs_MCP",
-      "mcp__ElevenLabs",
-      "mcp__Windsor_ai_for_Social_Media",
-      "mcp__claude-code-remote__send_later",
-      "mcp__claude-code-remote__get_trigger",
-      "mcp__claude-code-remote__list_triggers",
-      "mcp__claude-code-remote__update_trigger",
-      "mcp__claude-code-remote__delete_trigger",
-      "Bash",
-      "Edit",
-      "Write",
-      "Read",
-      "Agent",
-      "SendUserFile"
+      "mcp__Windsor_ai_for_Social_Media__execute_action",
+      "mcp__Windsor_ai_for_Social_Media__get_data",
+      "mcp__claude-code-remote__send_later"
     ]
   }
 }
