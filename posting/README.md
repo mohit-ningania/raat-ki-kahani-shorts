@@ -1,5 +1,24 @@
 # Posting schedule
 
+Two series, two sets of accounts. Never cross them.
+
+| File | Series | Instagram | YouTube |
+| --- | --- | --- | --- |
+| `schedule.json` | Hinglish (Raat ki Kahani) | @socialshifuu `17841469243232191` | `146370` |
+| `schedule_en.json` | English | @storybyshifu `17841480890927520` | `177625` |
+
+Each English entry also carries its own `instagram_account` and `youtube_account`; always use those.
+
+Link comment, posted on every Instagram reel right after it goes live (`create_comment`, save `ig_link_comment_id`):
+
+```
+https://www.shifucut.ai/?utm_source=instagram&utm_medium=social&utm_campaign=faceless&utm_content=mohit_insta_reel
+```
+
+Windsor.ai cannot pin comments, and cannot post a top-level YouTube comment at all, so the user pins the Instagram comment by hand. On YouTube the link goes on the first line of the description instead (`Try ShifuCut: <same link with utm_source=youtube>`), added at upload time.
+
+Record each step with `python3 posting/rec.py [en] IDX key=value ...` (it commits and pushes).
+
 `schedule.json` lists every reel in posting order: IST time, YouTube title, caption, tags and public video URL.
 
 Two reels a day: one in the morning (7 AM to noon IST) and one at night (7 PM to midnight IST), each at a random time. Every one-hour window is used two or three times. Afterwards, compare views by `time_window_ist` and weekday to find the best posting times. The 2027 reel stays fixed at 9 PM on 31 December.
@@ -11,15 +30,15 @@ Fields filled in as posting happens:
 
 ## Routine run at each slot (by a scheduled Claude task)
 
-1. `git pull`. Take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).
+1. `git pull`. In BOTH files, take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).
 2. Instagram (only if `instagram_media_id` is null). If the call times out, check the account's recent media with `get_data` before retrying, so nothing is posted twice.
-   Instagram (account 17841469243232191): Windsor.ai `instagram` `create_video_post` with `video_url`, `caption`, `share_to_feed: true`. Save `instagram_media_id`.
+   Instagram (account 17841469243232191): Windsor.ai `instagram` `create_video_post` with `video_url`, `caption`, `share_to_feed: true`. Save `instagram_media_id`. Then post the link comment and save `ig_link_comment_id`.
 3. YouTube (account 146370):
    - `youtube_id` set and status unlisted: `update_video_details` with `privacy_status: public`.
-   - `youtube_id` null: `upload_video` with title, description = caption, tags, `made_for_kids: false`, `category_id: "22"`, `privacy_status: public`.
+   - `youtube_id` null: `upload_video` with title, description = the link line + blank line + caption, tags, `made_for_kids: false`, `category_id: "22"`, `privacy_status: public`.
    - Already public: nothing to do.
    - Set `youtube_status` to `public`. On a daily upload limit or Windsor.ai quota error, note it in `youtube_status` and retry on the next slot (Windsor's YouTube quota resets at 13:30 IST).
 4. Set `posted_at_utc`, commit and push, and tell the user in one or two lines what went live.
-5. Schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
+5. Schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries of BOTH files (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
 
 If a post fails, report the error, retry once at most, and still schedule the next slot.
