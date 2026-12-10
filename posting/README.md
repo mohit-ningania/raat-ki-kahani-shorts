@@ -28,6 +28,12 @@ Fields filled in as posting happens:
 - `instagram_media_id`: the reel on Instagram (@socialshifuu).
 - `posted_at_utc`: when it actually went live.
 
+## YouTube limit (user decision, 2026-12-10)
+
+Windsor.ai free plan: 1 YouTube upload per day for the whole team (both channels), resetting at 08:00Z (13:30 IST). The user chose to keep the free plan for now: upload ONE video per day, at the first slot after 08:00Z. Take the oldest not-yet-uploaded entry, alternating between Hinglish (`schedule.json`, channel 146370) and English (`schedule_en.json`, channel 177625); `yt_queue_last` below records which series went last. Instagram is unaffected and posts on schedule. Making an already-uploaded video public (`update_video_details`) is not an upload and can be done any time.
+
+yt_queue_last: hinglish (NOSCRIPT, 2026-12-10)
+
 ## Routine run at each slot (by a scheduled Claude task)
 
 1. `git pull`. In BOTH files, take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).
@@ -35,7 +41,7 @@ Fields filled in as posting happens:
    Instagram (account 17841469243232191): Windsor.ai `instagram` `create_video_post` with `video_url`, `caption`, `share_to_feed: true`. Save `instagram_media_id`. Then post the link comment and save `ig_link_comment_id`.
 3. YouTube (account 146370):
    - `youtube_id` set and status unlisted: `update_video_details` with `privacy_status: public`.
-   - `youtube_id` null: `upload_video` with title, description = the link line + blank line + caption, tags, `made_for_kids: false`, `category_id: "22"`, `privacy_status: public`.
+   - `youtube_id` null: only if today's single upload (see YouTube limit) is still unused and this entry is next in the alternating queue: `upload_video` with title, description = the link line + blank line + caption, tags, `made_for_kids: false`, `category_id: "22"`, `privacy_status: public`.
    - Already public: nothing to do.
    - Set `youtube_status` to `public`. On a daily upload limit or Windsor.ai quota error, note it in `youtube_status` and retry on the next slot (Windsor's YouTube quota resets at 13:30 IST).
 4. Set `posted_at_utc`, commit and push, and tell the user in one or two lines what went live.
