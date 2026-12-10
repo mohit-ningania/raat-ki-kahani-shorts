@@ -416,10 +416,10 @@
     "post_at_ist": "2026-12-10T23:10:00+05:30",
     "post_at_utc": "2026-12-10T17:40:00Z",
     "youtube_id": null,
-    "instagram_media_id": null,
+    "instagram_media_id": "18125655446281503",
     "time_window_ist": "night 23:00-24:00",
-    "youtube_status": "not uploaded",
-    "posted_at_utc": null
+    "youtube_status": "queued_daily_limit",
+    "posted_at_utc": "2026-12-10T18:28:46Z"
   },
   {
     "slug": "dukaan-brand",
