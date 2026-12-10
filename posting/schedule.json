@@ -335,13 +335,13 @@
     "post_at_ist": "2026-12-10T13:30:00+05:30",
     "post_at_utc": "2026-12-10T08:00:00Z",
     "youtube_id": "fkjYZuRbjjQ",
-    "instagram_media_id": null,
+    "instagram_media_id": "PENDING_LOOKUP",
     "time_window_ist": "morning 08:00-09:00",
     "youtube_status": "public",
-    "posted_at_utc": null,
+    "posted_at_utc": "2026-12-10T08:20:32Z",
     "original_post_at_ist": "2026-12-09T08:56:00+05:30",
     "rescheduled": "missed slot; user asked to spread catch-up posts with gaps (Dec 9)",
-    "instagram_note": "create_video_post timed out 2026-12-10 ~08:02Z; check recent IG media before retrying"
+    "instagram_note": "posted OK at 2026-12-10T08:20:32Z per Windsor action history; media id not yet in cache; link comment pending"
   },
   {
     "slug": "trip-vlog",
