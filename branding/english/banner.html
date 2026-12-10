@@ -12,9 +12,10 @@ body{width:2560px;height:1440px;overflow:hidden;background:#0e0e13;position:rela
 .stars{position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20px 30px,#fff8,transparent),radial-gradient(1.5px 1.5px at 140px 90px,#fff6,transparent),radial-gradient(2px 2px at 260px 170px,#fff5,transparent);background-size:300px 220px;opacity:.6}
 .card{position:absolute;width:300px;height:344px;border-radius:26px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 3px #15121f}
 .card img{width:100%;height:100%;object-fit:cover;object-position:top}
-.title{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:1180px}
-.eyebrow{display:inline-block;background:#ff5470;color:#fff;font-size:34px;letter-spacing:4px;padding:10px 26px;border-radius:14px;border:4px solid #15121f;transform:rotate(-2deg);box-shadow:0 6px 0 #15121f}
-h1{font-family:IBK,IB,sans-serif;font-size:168px;line-height:1;color:#fff;letter-spacing:-3px;margin:22px 0 14px;
+.safe{position:absolute;left:662px;top:551px;width:1235px;height:338px;display:flex;align-items:center;justify-content:center}
+.title{text-align:center;white-space:nowrap;transform-origin:center}
+.eyebrow{display:inline-block;background:#ff5470;color:#fff;font-size:30px;letter-spacing:4px;padding:8px 22px;border-radius:14px;border:4px solid #15121f;transform:rotate(-2deg);box-shadow:0 6px 0 #15121f}
+h1{font-family:IBK,IB,sans-serif;font-size:168px;line-height:1;color:#fff;letter-spacing:-3px;margin:18px 0 10px;
  text-shadow:0 8px 0 #15121f, 0 0 40px rgba(205,184,245,.55);-webkit-text-stroke:3px #15121f;paint-order:stroke fill}
 h1 span{color:#cdb8f5}
 .tag{font-family:IM,sans-serif;font-size:44px;color:#e3d8fb}
@@ -37,11 +38,14 @@ h1 span{color:#cdb8f5}
 <div class="card" style="right:180px;top:960px;transform:rotate(4deg)"><img src="frames/gym.jpg"></div>
 <div class="card" style="right:470px;top:960px;transform:rotate(-3deg);width:260px;height:300px"><img src="frames/podcast2.jpg"></div>
 <div class="card" style="right:450px;top:140px;transform:rotate(5deg);width:260px;height:300px"><img src="frames/mars2.jpg"></div>
-<div class="title">
+<div class="safe"><div class="title" id="t">
  <div class="eyebrow">40-SECOND ANIMATED STORIES</div>
- <h1>Story by <span>Shifu</span></h1>
+ <h1>Stories with <span>Solutions</span></h1>
  <div class="tag">Creators, chaos &amp; one great line. <b>New stories every day.</b></div>
-</div>
-<div class="pill" style="left:760px;top:520px;background:#35d07f;transform:rotate(-6deg)">▶ NEW</div>
-<div class="pill" style="right:740px;top:470px;background:#ffc94a;transform:rotate(6deg)">COMMENT A or B</div>
+</div></div>
+<script>
+const t=document.getElementById('t');const box=t.parentElement;let k=1;
+const fit=()=>{t.style.transform='scale('+k+')';const r=t.getBoundingClientRect();return r.width<=box.clientWidth-40&&r.height<=box.clientHeight-30};
+while(!fit()&&k>0.4)k-=0.01;
+</script>
 </body></html>
