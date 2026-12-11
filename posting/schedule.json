@@ -469,10 +469,10 @@
     "post_at_ist": "2026-12-11T20:18:00+05:30",
     "post_at_utc": "2026-12-11T14:48:00Z",
     "youtube_id": null,
-    "instagram_media_id": null,
+    "instagram_media_id": "17920910046499173",
     "time_window_ist": "night 20:00-21:00",
-    "youtube_status": "not uploaded",
-    "posted_at_utc": null
+    "youtube_status": "queued_daily_limit",
+    "posted_at_utc": "2026-12-11T19:39:38Z"
   },
   {
     "slug": "khabar-react",
