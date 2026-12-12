@@ -32,7 +32,7 @@ Fields filled in as posting happens:
 
 Windsor.ai free plan: 1 YouTube upload per day for the whole team (both channels), resetting at 08:00Z (13:30 IST). The user chose to keep the free plan for now: upload ONE video per day, at the first slot after 08:00Z. Take the oldest not-yet-uploaded entry, alternating between Hinglish (`schedule.json`, channel 146370) and English (`schedule_en.json`, channel 177625); `yt_queue_last` below records which series went last. Instagram is unaffected and posts on schedule. Making an already-uploaded video public (`update_video_details`) is not an upload and can be done any time.
 
-yt_queue_last: english (CAT, 2026-12-11)
+yt_queue_last: hinglish (MONDAY, 2026-12-12)
 
 ## Routine run at each slot (by a scheduled Claude task)
 
