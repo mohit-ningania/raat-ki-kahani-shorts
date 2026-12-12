@@ -391,10 +391,10 @@
     "post_at_ist": "2026-12-12 03:10",
     "post_at_utc": "2026-12-11T21:40:00Z",
     "youtube_id": null,
-    "instagram_media_id": null,
+    "instagram_media_id": "17906658729674454",
     "time_window_ist": "morning 10:00-11:00",
-    "youtube_status": "not uploaded",
-    "posted_at_utc": null,
+    "youtube_status": "queued_daily_limit",
+    "posted_at_utc": "2026-12-12T08:38:20Z",
     "original_post_at_ist": "2026-12-10T10:28:00+05:30",
     "rescheduled": true
   },
