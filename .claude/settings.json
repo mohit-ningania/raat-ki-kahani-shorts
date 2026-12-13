@@ -3,7 +3,9 @@
     "allow": [
       "mcp__Windsor_ai_for_Social_Media__execute_action",
       "mcp__Windsor_ai_for_Social_Media__get_data",
-      "mcp__claude-code-remote__send_later"
+      "mcp__claude-code-remote__send_later",
+      "mcp__Windsor_ai_for_Social_Media__get_action_history",
+      "mcp__Windsor_ai_for_Social_Media__list_actions"
     ]
   }
 }
