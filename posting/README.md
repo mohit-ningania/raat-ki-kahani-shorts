@@ -9,13 +9,15 @@ Two series, two sets of accounts. Never cross them.
 
 Each English entry also carries its own `instagram_account` and `youtube_account`; always use those.
 
+ShifuCut is live on the App Store (iPhone only) since 2026-12-16; every CTA points there, not to the old website waitlist.
+
 Link comment, posted on every Instagram reel right after it goes live (`create_comment`, save `ig_link_comment_id`):
 
 ```
-https://www.shifucut.ai/?utm_source=instagram&utm_medium=social&utm_campaign=faceless&utm_content=mohit_insta_reel
+https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763
 ```
 
-Windsor.ai cannot pin comments, and cannot post a top-level YouTube comment at all, so the user pins the Instagram comment by hand. On YouTube the link goes on the first line of the description instead (`Try ShifuCut: <same link with utm_source=youtube>`), added at upload time.
+Windsor.ai cannot pin comments, and cannot post a top-level YouTube comment at all, so the user pins the Instagram comment by hand. On YouTube the link goes on the first line of the description instead (`Download ShifuCut on the App Store (iPhone): https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763`), added at upload time.
 
 Record each step with `python3 posting/rec.py [en] IDX key=value ...` (it commits and pushes).
 

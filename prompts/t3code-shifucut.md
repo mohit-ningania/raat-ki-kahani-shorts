@@ -9,7 +9,7 @@ You are building **ShifuCut Reel Studio**, a web app that produces short-form ma
 ## 1. The product we are promoting: ShifuCut
 
 - **What it is:** an AI video editor for people who talk to camera (creators, small shops, job seekers, podcasters, parents filming recipes).
-- **Website:** https://www.shifucut.ai
+- **Website:** https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763 (App Store, iPhone only)
 - **One-line pitch:** "Drop your raw clip. ShifuCut cuts the ums, the long pauses and the retakes, puts your best line first, and adds captions, in minutes."
 
 ### What ShifuCut does (the only claims the videos may make)
@@ -152,9 +152,9 @@ https://creativecommons.org/licenses/by/4.0/
 
 - **YouTube title:** 60 characters or fewer, one emoji, ends with "#Shorts". Example: "40 rejections. Then one video. 💼 #Shorts"
 - **YouTube description:**
-  - First line: `Try ShifuCut: https://www.shifucut.ai/?utm_source=youtube&utm_medium=social&utm_campaign=faceless&utm_content=<slug>`
+  - First line: `Try ShifuCut: https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763`
   - Then a blank line, then the caption.
-- **Instagram:** after posting, comment the link `https://www.shifucut.ai/?utm_source=instagram&utm_medium=social&utm_campaign=faceless&utm_content=<slug>`. The user pins it by hand.
+- **Instagram:** after posting, comment the link `https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763`. The user pins it by hand.
 - **Keyword:** one UPPERCASE word per video (HIRED, CAT, 3AM, LIBRARY...), used both in the script CTA and in the caption.
 
 ## 4. What to build
