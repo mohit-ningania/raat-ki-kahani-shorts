@@ -14,7 +14,13 @@ ShifuCut is live on the App Store (iPhone only) since 2026-12-16; every CTA poin
 Link comment, posted on every Instagram reel right after it goes live (`create_comment`, save `ig_link_comment_id`):
 
 ```
-https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763
+📲 Download ShifuCut on the App Store (iPhone): https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763
+```
+
+Hinglish account comment:
+
+```
+📲 ShifuCut App Store pe download karo (iPhone): https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763
 ```
 
 Windsor.ai cannot pin comments, and cannot post a top-level YouTube comment at all, so the user pins the Instagram comment by hand. On YouTube the link goes on the first line of the description instead (`Download ShifuCut on the App Store (iPhone): https://apps.apple.com/us/app/shifucut-ai-video-editor/id6845928763`), added at upload time.
