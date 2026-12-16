@@ -45,7 +45,7 @@ yt_queue_last: hinglish (TRIP, 2026-12-16)
 ## Routine run at each slot (by a scheduled Claude task)
 
 1. `git pull`. In BOTH files, take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).
-2. Instagram (only if `instagram_media_id` is null). If the call times out, check the account's recent media with `get_data` before retrying, so nothing is posted twice.
+2. Instagram (only if `instagram_media_id` is null). If the call times out, it often still completes much later (MARKET timed out, then published 3h40m later, and was re-posted = duplicate on 2026-12-16). So after a timeout: check `get_action_history` for that account AND `get_data` immediately before any retry, and if the earlier attempt is not there yet, wait for the next slot and check again instead of re-posting. Windsor cannot delete Instagram media; a duplicate has to be deleted by the user in the Instagram app.
    Instagram (account 17841469243232191): Windsor.ai `instagram` `create_video_post` with `video_url`, `caption`, `share_to_feed: true`. Save `instagram_media_id`. Then post the link comment and save `ig_link_comment_id`.
 3. YouTube (account 146370):
    - `youtube_id` set and status unlisted: `update_video_details` with `privacy_status: public`.
