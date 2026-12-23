@@ -376,6 +376,7 @@
     "youtube_status": "not uploaded",
     "ig_link_comment_id": null,
     "posted_at_utc": null,
-    "rescheduled": "true"
+    "rescheduled": "true",
+    "instagram_status": "post call timed out 2026-12-23T08:25Z, not in action history at 10:20Z; check history/get_data before retrying"
   }
 ]
