@@ -1,0 +1,158 @@
+{
+ "title": "Is this a human?",
+ "keyword": "HUMAN",
+ "duration": 45.78,
+ "style": "teal corridor of generated faces vs warm yellow kitchen",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "scroll",
+   "set": "corridor",
+   "what": "perfect faces scroll past like a feed"
+  },
+  {
+   "t": 1.5,
+   "shot": "count",
+   "set": "corridor",
+   "what": "four faces crossed out one by one, REAL PEOPLE 0"
+  },
+  {
+   "t": 3.2,
+   "shot": "perfect",
+   "set": "corridor",
+   "what": "close-up, face is cut open into wireframe on \"Generated\""
+  },
+  {
+   "t": 5.35,
+   "shot": "voice",
+   "set": "corridor",
+   "what": "too regular voice wave, SYNTHETIC"
+  },
+  {
+   "t": 7.85,
+   "shot": "money",
+   "set": "factory",
+   "what": "coins leave the fake videos, earnings drop"
+  },
+  {
+   "t": 9.2,
+   "shot": "mass",
+   "set": "factory",
+   "what": "three belts stamping the same face"
+  },
+  {
+   "t": 11.2,
+   "shot": "brands",
+   "set": "gate",
+   "what": "two brand people study the perfect bust"
+  },
+  {
+   "t": 13.2,
+   "shot": "isThis",
+   "set": "gate",
+   "what": "IS THIS A HUMAN? scan"
+  },
+  {
+   "t": 14.72,
+   "shot": "meet",
+   "set": "kitchen",
+   "what": "hard cut to colour, Priya waves"
+  },
+  {
+   "t": 15.88,
+   "shot": "shaky",
+   "set": "kitchen",
+   "what": "phone wobbles on a spice jar"
+  },
+  {
+   "t": 16.92,
+   "shot": "messy",
+   "set": "kitchen",
+   "what": "flour puff, pot lid flies"
+  },
+  {
+   "t": 17.95,
+   "shot": "realVoice",
+   "set": "kitchen",
+   "what": "irregular voice wave"
+  },
+  {
+   "t": 19.2,
+   "shot": "photo",
+   "set": "kitchen",
+   "what": "she points at grandma's photo"
+  },
+  {
+   "t": 19.98,
+   "shot": "grandma",
+   "set": "memory",
+   "what": "grandma throws in spice by feel"
+  },
+  {
+   "t": 21.1,
+   "shot": "stumbles",
+   "set": "kitchen",
+   "what": "UMM..., WAIT, AGAIN"
+  },
+  {
+   "t": 22.55,
+   "shot": "gateIn",
+   "set": "gate",
+   "what": "the machine tries to copy her, the copy falls apart"
+  },
+  {
+   "t": 25.18,
+   "shot": "true",
+   "set": "gate",
+   "what": "IT IS TRUE"
+  },
+  {
+   "t": 26.42,
+   "shot": "drop",
+   "set": "macro",
+   "what": "raw clip flies into ShifuCut (home)"
+  },
+  {
+   "t": 28.6,
+   "shot": "same",
+   "set": "same",
+   "what": "BEFORE / AFTER: SAME FACE, SAME VOICE"
+  },
+  {
+   "t": 30.75,
+   "shot": "ed1-3",
+   "set": "macro",
+   "what": "editor: fillers snipped word by word, hook GRANDMA NEVER MEASURED to the front"
+  },
+  {
+   "t": 35.45,
+   "shot": "caps",
+   "set": "macro",
+   "what": "captions screen"
+  },
+  {
+   "t": 36.8,
+   "shot": "face/voice/story",
+   "set": "kitchen + memory",
+   "what": "three quick portraits"
+  },
+  {
+   "t": 39.5,
+   "shot": "minus",
+   "set": "macro",
+   "what": "timeline scraps vanish, Posted"
+  },
+  {
+   "t": 40.72,
+   "shot": "greyFeed/wins",
+   "set": "corridor",
+   "what": "her warm video in a grey feed, likes climb, heads turn"
+  },
+  {
+   "t": 43.4,
+   "shot": "cta",
+   "set": "corridor",
+   "what": "Comment HUMAN"
+  }
+ ]
+}
