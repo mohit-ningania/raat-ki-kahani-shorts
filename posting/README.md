@@ -46,6 +46,17 @@ Year-end batch (added 2026-12-27): seasonal videos jump the YouTube queue, becau
 
 Before posting any entry, check that its `video_url` returns HTTP 200 (`curl -sI`). If it does not, the render is not in the repo yet: skip it and leave it for the next slot.
 
+## Who posts to Instagram: read `posting/ig_mode.json` first
+
+Per series it is either Windsor.ai (file missing, or `poster` is not `github`) or the direct poster (`"poster": "github"`). Never both: that makes duplicates.
+
+- **github**: `.github/workflows/post-instagram.yml` runs `posting/ig_direct.py` every 15 minutes (GitHub can start it late). It posts each due entry through Meta's official API, adds the link comment and records everything. A Claude slot then does NOT call Windsor for that series' Instagram posts or comments; it only does YouTube, and checks that due entries got an `instagram_media_id`. If one is more than 2 hours late, tell the user what the workflow says; do not post it through Windsor while `ig_container_id` is set.
+- **windsor**: the routine below.
+
+The direct poster switches a series to `github` by itself on its first run with a working token, and leaves everything already due at that moment to the old route. To go back to Windsor, disable the workflow in GitHub first, then set `poster` to `windsor`.
+
+Repository secrets: `IG_TOKEN_HINGLISH` (@socialshifuu) and `IG_TOKEN_ENGLISH` (@storybyshifu), made in the Meta app dashboard under Instagram > API setup with Instagram business login > Generate token. They are renewed automatically; `posting/ig_tokens.json` holds the renewed tokens encrypted with the original secret. It does not cover YouTube.
+
 ## Routine run at each slot (by a scheduled Claude task)
 
 1. `git pull`. In BOTH files, take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).

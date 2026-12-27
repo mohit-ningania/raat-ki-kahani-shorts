@@ -1,0 +1,34 @@
+name: Post to Instagram
+# Posts due reels to both Instagram accounts. See posting/README.md.
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Only test the connection, post nothing"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: post-instagram
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: posting
+          filter: blob:none
+      - name: Post due reels
+        env:
+          IG_TOKEN_HINGLISH: ${{ secrets.IG_TOKEN_HINGLISH }}
+          IG_TOKEN_ENGLISH: ${{ secrets.IG_TOKEN_ENGLISH }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 posting/ig_direct.py ${{ inputs.check_only && '--check' || '' }}
