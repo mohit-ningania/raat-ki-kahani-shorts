@@ -42,6 +42,10 @@ Windsor.ai free plan: 1 YouTube upload per day for the whole team (both channels
 
 yt_queue_last: hinglish (MUMMY, 2026-12-27)
 
+Year-end batch (added 2026-12-27): seasonal videos jump the YouTube queue, because in oldest-first order they would go up weeks late. Until 2027-01-02 the daily upload is: Dec 28 `en-elves`, Dec 29 `saal-ka-recap`, Dec 30 `en-wrapped`, Dec 31 `ikattis-december` (its own task), Jan 1 `en-day-one`. After that, back to alternating oldest-first (next English: `en-loop`, next Hinglish: the oldest entry without a `youtube_id`). A seasonal video whose day is missed goes back into the normal queue.
+
+Before posting any entry, check that its `video_url` returns HTTP 200 (`curl -sI`). If it does not, the render is not in the repo yet: skip it and leave it for the next slot.
+
 ## Routine run at each slot (by a scheduled Claude task)
 
 1. `git pull`. In BOTH files, take every entry whose `post_at_utc` is now or earlier and whose `posted_at_utc` is null, plus any already-posted entry whose `youtube_status` is not `public` (YouTube still pending).
@@ -53,6 +57,6 @@ yt_queue_last: hinglish (MUMMY, 2026-12-27)
    - Already public: nothing to do.
    - Set `youtube_status` to `public`. On a daily upload limit or Windsor.ai quota error, note it in `youtube_status` and retry on the next slot (Windsor's YouTube quota resets at 13:30 IST).
 4. Set `posted_at_utc`, commit and push, and tell the user in one or two lines what went live.
-5. Schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries of BOTH files (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
+5. Year-end batch: its Instagram slots (Dec 28 to Jan 2) already have their own scheduled tasks, so those runs schedule nothing. Only the daily 08:23Z run schedules the next daily 08:23Z run. Otherwise, schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries of BOTH files (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
 
 If a post fails, report the error, retry once at most, and still schedule the next slot.

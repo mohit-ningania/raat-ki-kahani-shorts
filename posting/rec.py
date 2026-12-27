@@ -11,6 +11,6 @@ for kv in a[1:]:
     x[k]=v
 json.dump(e,open(p,'w'),ensure_ascii=False,indent=2); open(p,'a').write('\n')
 msg=("Posting EN: " if f=='schedule_en.json' else "Posting: ")+f"{x['keyword']} {x.get('slug','')} "+' '.join(a[1:])
-subprocess.run(['git','-C',R,'commit','-qam',msg+"\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Do6BwrRz2ygpmroQfQpqB1"],check=True)
+subprocess.run(['git','-C',R,'commit','-qam',msg+"\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Do6BwrRz2ygpmroQfQpqB1"],check=True)
 subprocess.run(['git','-C',R,'push','-q'],check=True)
 print('recorded',f,x['keyword'],x.get('slug'))

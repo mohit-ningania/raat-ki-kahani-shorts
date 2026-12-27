@@ -46,10 +46,15 @@ Each video is a folder under `videos/<slug>/`:
 | 26 | Chhoti dukaan, sachchi line | `videos/dukaan-brand` | BRAND |
 | 27 | Mummy ki cooking video | `videos/mummy-cooking` | MUMMY |
 | 28 | Khabar pe pehli raay | `videos/khabar-react` | REACT |
+| 29 | Christmas ke 200 clips | `videos/christmas-clips` | XMAS |
+| 30 | Mera poora saal, ek minute mein | `videos/saal-ka-recap` | RECAP |
+| 31 | AI ki bheed mein asli insaan | `videos/asli-awaaz` | ASLI |
+| 32 | Razai se reel | `videos/razai-reel` | RAZAI |
+| 33 | Trend ki umar 36 ghante | `videos/trend-race` | TREND |
 
 ## English series (not posted on @socialshifuu or the Hinglish YouTube channel)
 
-15 original English stories, voiced by ElevenLabs **Ben Chamsou – Narrator & Storyteller**. Each shows the real ShifuCut app UI, drawn by `videos/_pro/app.js`. Quality rules are in `videos/_pro/QUALITY.md`, and the build briefs are in `BRIEF_EN.md` and `BRIEF_APP.md`.
+20 original English stories, voiced by ElevenLabs **Ben Chamsou – Narrator & Storyteller**. Each shows the real ShifuCut app UI, drawn by `videos/_pro/app.js`. Quality rules are in `videos/_pro/QUALITY.md`, and the build briefs are in `BRIEF_EN.md` and `BRIEF_APP.md`.
 
 | # | Story | Folder | Keyword |
 | --- | --- | --- | --- |
@@ -68,8 +73,13 @@ Each video is a folder under `videos/<slug>/`:
 | E13 | Player 47: elimination game | `videos/en-player47` | A or B |
 | E14 | The best 40 seconds of a podcast | `videos/en-podcast` | PODCAST |
 | E15 | Day 12 of the outbreak | `videos/en-survive` | SURVIVE |
+| E16 | Santa needed 47 takes | `videos/en-elves` | A or B |
+| E17 | Your year in 60 seconds | `videos/en-wrapped` | RECAP |
+| E18 | Is this a human? | `videos/en-human` | HUMAN |
+| E19 | Leo's same old resolution | `videos/en-day-one` | DAYONE |
+| E20 | Bro, this trend is dead | `videos/en-trend` | TREND |
 
-Videos 16 to 28 share the helper module `videos/_pro/pro.js` (easing, neon signs, particles, camera moves); copy `videos/_pro` along with any of them when rebuilding.
+Videos 16 to 33 and the English ones share the helper module `videos/_pro/pro.js` (easing, neon signs, particles, camera moves); copy `videos/_pro` along with any of them when rebuilding.
 
 ## Music credit (required in every video description)
 
