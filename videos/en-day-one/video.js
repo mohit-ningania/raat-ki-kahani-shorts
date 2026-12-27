@@ -175,7 +175,7 @@ function room() {
     if (PH.leo) PH.leo.visible = btw(t, 30.03, 33) || btw(t, 34.18, 35.53);
     // resolution notes
     const ni = t < 2.3 ? 0 : t < 2.92 ? 1 : t < T.made ? 2 : t < T.every ? 3 : 4; notes.forEach((n, i) => { n.visible = i === ni; }); NG.visible = t < 4.9 || btw(t, 39.98, 41.42); if (t > 39) notes.forEach((n, i) => { n.visible = i === 4; });
-    const slap = t < 1.6 ? 1 : 1 + 0.12 * Math.exp(-12 * (t - [1.58, 2.3, 2.92, T.made, T.every][ni])); NG.position.set(0, 2.1 + (t < 1.6 ? bob(t, 0.03, 2.2) : 0), LZ + 0.12); NG.rotation.z = t < 1.6 ? Math.sin(t * 9) * 0.04 : [0.02, -0.03, 0.03, -0.02, 0.02][ni]; NG.scale.setScalar(slap);
+    const slap = t < 1.6 ? 1 : 1 + 0.12 * Math.exp(-12 * (t - [1.58, 2.3, 2.92, T.made, T.every][ni])); NG.position.set(-0.03, 2.2 + (t < 1.6 ? bob(t, 0.03, 2.2) : 0), LZ + 0.12); NG.rotation.z = t < 1.6 ? Math.sin(t * 9) * 0.04 : [0.02, -0.03, 0.03, -0.02, 0.02][ni]; NG.scale.setScalar(slap);
     show(again, t, 2.32, 2.92, 0.18); show(again2, t, 2.94, 3.74, 0.18); show(again3, t, T.every, 4.88, 0.2);
     show(MC, t, T.start + 0.02, 7.5, 0.34);
     // February wall
@@ -297,6 +297,17 @@ const holdNote = (o = {}) => ['stand', { ...HOLD, ...o }];
 const PRESS = { armR: [-8, 70, -12, 74], armL: [26, 4, 8, 20] };
 const PH = {};
 const withPhone = (who) => (ctx) => { const g = (PH[who] ??= (() => { const g = new THREE.Group(); const b = world.box({ size: [0.17, 0.33, 0.022], at: [0, 0.09, 0.03], rot: [-0.3, 0, 0], color: '#23202f' }); g.add(b); P.ink(b, 0.007); const l = new THREE.Mesh(new THREE.CylinderGeometry(0.019, 0.019, 0.012, 16), toon('#6a667e')); l.rotation.x = Math.PI / 2 - 0.3; l.position.set(0.045, 0.2, 0.012 + 0.03); g.add(l); return g; })()); P.wear(ctx.cast[who], 'R', g); };
+// small striped party hat, worn at a tilt on the side of the head (the built-in 'cone' hat reads as a field hat)
+const PARTY = {};
+function partyHat(R) {
+  const g = new THREE.Group(), h = new THREE.Group(); g.add(h);
+  const add = (geo, c, y, rx = 0) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(0.92) })); m.position.y = y; m.rotation.x = rx; h.add(m); };
+  const H = R * 1.05, B = R * 0.46, n = 5; // stacked slices = stripes
+  for (let i = 0; i < n; i++) add(new THREE.CylinderGeometry(B * (1 - (i + 1) / n) + 0.004, B * (1 - i / n) + 0.004, H / n, 28), i % 2 ? GOLD : CORAL, (i + 0.5) * H / n);
+  add(new THREE.TorusGeometry(B, R * 0.06, 10, 32), GOLD, 0, Math.PI / 2); add(new THREE.SphereGeometry(R * 0.15, 16, 12), CREAM, H + R * 0.04);
+  h.position.set(Math.sin(0.8) * R * 0.95, Math.cos(0.8) * R * 0.95, R * 0.2); h.rotation.z = -0.8; P.ink(g, R * 0.045, INKC); return g;
+}
+const wearParty = (ctx) => { if (ctx.cast.leoHat.root.parent) P.wear(ctx.cast.leoHat, 'head', (PARTY.h ??= partyHat(0.25))); };
 const HOLDPH = { armR: [12, 52, -22, 84] };
 const TALK = [['point', { headTilt: 6 }], ['holdOut', { headTilt: -4, headNod: 4 }], ['shrug', { headTilt: 5 }]];
 const LAUGH = [['hips', { lean: -6, headNod: -10 }], ['hips', { lean: 3, headNod: 6 }]];
@@ -304,7 +315,7 @@ const LAUGH = [['hips', { lean: -6, headNod: -10 }], ['hips', { lean: 3, headNod
 export default defineVideo({
   cast: {
     leo: { size: 0.5, body: { color: TEAL, width: 0.62, pattern: (g, w, h) => { g.fillStyle = TEAL; g.fillRect(0, 0, w, h); g.fillStyle = '#17857e'; g.beginPath(); g.roundRect(w / 2 - 62, h * 0.52, 124, 70, 18); g.fill(); g.strokeStyle = '#ffffff'; g.lineWidth = 7; g.lineCap = 'round'; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(w / 2 + s * 20, h * 0.2); g.lineTo(w / 2 + s * 23, h * 0.36); g.stroke(); } } }, hair: { style: 'cap', color: '#a24b26' }, expr: 'happy' },
-    leoHat: { size: 0.5, body: { color: '#7a5cd0', pattern: 'buttons', accent: '#ffc04a', width: 0.62 }, hat: { style: 'cone', color: '#ff6a55', band: '#ffc04a' }, expr: 'happy' },
+    leoHat: { size: 0.5, body: { color: '#7a5cd0', pattern: 'buttons', accent: '#ffc04a', width: 0.62 }, hair: { style: 'bowl', color: '#a24b26' }, expr: 'happy' },
     leoRed: { size: 0.5, body: { color: '#f4f1ea', pattern: 'stripes', accent: '#e0483e', width: 0.62 }, hair: { style: 'bowl', color: '#a24b26' }, expr: 'happy' },
     leoGreen: { size: 0.5, body: { color: '#4f9a58', pattern: 'plain', width: 0.62 }, hat: { style: 'beanie', color: '#f2b233', band: '#d98a1e' }, expr: 'happy' },
     leoTie: { size: 0.5, body: { color: '#eef1f6', pattern: 'tie', accent: '#2f6fc0', accent2: '#8fc4ff', width: 0.62 }, hat: { style: 'cap', color: '#2f6fc0', band: '#1f4f90' }, expr: 'happy' },
@@ -315,12 +326,12 @@ export default defineVideo({
     // ---- A. THE SAME RESOLUTION
     cut({ id: 'newyear', set: 'room', start: 0,
       camera: [{ t: 0, pos: [-0.45, 1.4, 1.95], look: [0, 1.8, -0.8], fov: 50, push: 0.1, arc: 5 }],
-      update: P.camFx({ punch: [[T.january, 0.05, 0.18], [T.first, 0.05, 0.18]] }),
+      update: P.chain(wearParty, P.camFx({ punch: [[T.january, 0.05, 0.18], [T.first, 0.05, 0.18]] })),
       actors: { leoHat: leo(0, P.loop({ t0: 0, t1: 1.55, poses: [holdNote({ headTilt: 6, tilt: 3 }), holdNote({ headTilt: -6, tilt: -3, dy: 0.08 })], every: 5, exprs: ['excited', 'happy'] })) },
     }),
     cut({ id: 'same', set: 'room', start: 1.56,
       camera: [{ t: 1.5, pos: [0.0, 1.62, 1.95], look: [0, 1.74, -0.8], fov: 50, push: 0.012, arc: 0.4 }],
-      update: P.camFx({ hits: [2.3, 2.92, T.made, T.every], hitAmp: 0.03, punch: [[T.year, 0.05, 0.16]] }),
+      update: P.chain(wearParty, P.camFx({ hits: [2.3, 2.92, T.made, T.every], hitAmp: 0.03, punch: [[T.year, 0.05, 0.16]] })),
       actors: {
         leoHat: leo(1.5, [{ t: 1.5, pose: holdNote(), expr: 'excited' }, { t: 2.29, visible: false }]),
         leoRed: leo(1.5, [{ t: 1.5, visible: false }, { t: 2.3, visible: true, pose: holdNote({ headTilt: 7 }), expr: 'happy' }, { t: 2.92, visible: false }]),
@@ -440,7 +451,7 @@ export default defineVideo({
     }),
     cut({ id: 'oldLeo', set: 'room', start: 39.98,
       camera: [{ t: 39.94, pos: [0.0, 1.62, 1.75], look: [0, 1.72, -0.8], fov: 50, push: 0.05, arc: 1 }],
-      update: P.camFx({}),
+      update: P.chain(wearParty, P.camFx({})),
       actors: { leoHat: leo(39.9, [{ t: 39.9, tint: BLUE, pose: holdNote({ headTilt: 6 }), expr: 'bored' }, { t: 40.6, pose: holdNote({ headTilt: 10, headNod: 10 }), expr: 'sad' }]) },
     }),
     cut({ id: 'youDo', set: 'room', start: 41.42,
