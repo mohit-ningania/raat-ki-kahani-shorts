@@ -1,0 +1,172 @@
+{
+ "title": "Leo's day one",
+ "keyword": "DAYONE",
+ "duration": 44.84,
+ "source": "original English short",
+ "style": "one desk by a window, blue gloom turning to sunrise gold; v2 quality rules",
+ "note": "neighbouring shots of one set are joined by mergeShots() with step camera keys, only to shorten engine start-up",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "newyear",
+   "set": "room",
+   "what": "fireworks, party-hat Leo holds up START MY CHANNEL"
+  },
+  {
+   "t": 1.56,
+   "shot": "same",
+   "set": "room",
+   "what": "locked camera, jump cuts through the years: new hat, older note, AGAIN / AND AGAIN / EVERY. YEAR."
+  },
+  {
+   "t": 4.88,
+   "shot": "promise",
+   "set": "room",
+   "what": "he means it: MY CHANNEL sign"
+  },
+  {
+   "t": 7.46,
+   "shot": "february",
+   "set": "room",
+   "what": "JANUARY page drops, FEBRUARY underneath, the note swings off its pin"
+  },
+  {
+   "t": 9.88,
+   "shot": "ideas",
+   "set": "room",
+   "what": "he is full of ideas"
+  },
+  {
+   "t": 11.75,
+   "shot": "eater",
+   "set": "monster",
+   "what": "timeline monster: 1 VIDEO"
+  },
+  {
+   "t": 13.12,
+   "shot": "chomp",
+   "set": "monster",
+   "what": "SATURDAY and SUNDAY ride the timeline tongue and get eaten, BYE, WEEKEND"
+  },
+  {
+   "t": 15,
+   "shot": "rule",
+   "set": "room",
+   "what": "old note flips to 1 NEW RULE, sky turns to dawn"
+  },
+  {
+   "t": 17.22,
+   "shot": "button",
+   "set": "room",
+   "what": "RECORD FIRST on the big red button, THINK LATER"
+  },
+  {
+   "t": 19.36,
+   "shot": "sunrise",
+   "set": "room",
+   "what": "sun up, 60 SEC ring"
+  },
+  {
+   "t": 20.88,
+   "shot": "talk",
+   "set": "room",
+   "what": "talking to the phone"
+  },
+  {
+   "t": 21.66,
+   "shot": "oops",
+   "set": "room",
+   "what": "mug tips over, OOPS!, KEEP IT ALL"
+  },
+  {
+   "t": 22.98,
+   "shot": "import",
+   "set": "sea",
+   "what": "sunrise pier: clip flies into ShifuCut home"
+  },
+  {
+   "t": 24.45,
+   "shot": "ums",
+   "set": "sea",
+   "what": "editor: ums snip out"
+  },
+  {
+   "t": 25.32,
+   "shot": "pauses",
+   "set": "sea",
+   "what": "pauses snip out"
+  },
+  {
+   "t": 26.38,
+   "shot": "hookFly",
+   "set": "sea",
+   "what": "gold hook I QUIT EVERY FEBRUARY to the front"
+  },
+  {
+   "t": 27.42,
+   "shot": "caps",
+   "set": "sea",
+   "what": "Edit captions"
+  },
+  {
+   "t": 28.5,
+   "shot": "breakfast",
+   "set": "room",
+   "what": "toast pops, phone: Ready to post"
+  },
+  {
+   "t": 30.05,
+   "shot": "day1",
+   "set": "room",
+   "what": "DAY 1, 9 views"
+  },
+  {
+   "t": 31.95,
+   "shot": "day30",
+   "set": "room",
+   "what": "DAY 30"
+  },
+  {
+   "t": 33,
+   "shot": "stranger",
+   "set": "bus",
+   "what": "a stranger watches on the night bus"
+  },
+  {
+   "t": 34.2,
+   "shot": "message",
+   "set": "room",
+   "what": "Your video changed my week."
+  },
+  {
+   "t": 35.54,
+   "shot": "day90",
+   "set": "room",
+   "what": "DAY 90, excuses crumple and fly off"
+  },
+  {
+   "t": 38.9,
+   "shot": "january",
+   "set": "room",
+   "what": "JANUARY again, same note"
+  },
+  {
+   "t": 39.98,
+   "shot": "oldLeo",
+   "set": "room",
+   "what": "old Leo in blue"
+  },
+  {
+   "t": 41.42,
+   "shot": "youDo",
+   "set": "room",
+   "what": "gold burst, new Leo points at you"
+  },
+  {
+   "t": 42.26,
+   "shot": "end",
+   "set": "room",
+   "what": "Comment DAYONE end card"
+  }
+ ]
+}

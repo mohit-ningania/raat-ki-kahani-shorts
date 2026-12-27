@@ -1,0 +1,166 @@
+{
+ "title": "Razai se reel",
+ "keyword": "RAZAI",
+ "duration": 37.05,
+ "source": "original Hinglish short",
+ "style": "freezing foggy bedroom (icy teal) vs warm red/mustard razai; cosy comedy; v2 quality rules",
+ "note": "neighbouring shots of one set are joined by mergeShots() with step camera keys, only to shorten engine start-up",
+ "beats": [
+  {
+   "t": 0,
+   "shot": "brr",
+   "set": "bedroom",
+   "what": "Bunty rolled in a huge red block-print razai, shivering, BRRRR! in ice letters"
+  },
+  {
+   "t": 1.1,
+   "shot": "frozenPhone",
+   "set": "bedroom",
+   "what": "the phone is frozen in a block of ice on \"shoot\""
+  },
+  {
+   "t": 1.98,
+   "shot": "hands",
+   "set": "bedroom",
+   "what": "both hands freeze into ice cubes on \"jam\""
+  },
+  {
+   "t": 3.3,
+   "shot": "nose",
+   "set": "bedroom",
+   "what": "nose swells and turns red on \"laal\""
+  },
+  {
+   "t": 4.52,
+   "shot": "foot",
+   "set": "bedroom",
+   "what": "a brave foot touches the icy floor, THANDAAA!, zips back up"
+  },
+  {
+   "t": 5.55,
+   "shot": "hug",
+   "set": "bedroom",
+   "what": "hearts, head shake, NAHI!"
+  },
+  {
+   "t": 6.45,
+   "shot": "spin",
+   "set": "bedroom",
+   "what": "burrito spin, MAT CHHODO!"
+  },
+  {
+   "t": 7.62,
+   "shot": "studio",
+   "set": "bedroom",
+   "what": "RAZAI STUDIO sign lights up, room turns warm, REC frame"
+  },
+  {
+   "t": 9.68,
+   "shot": "pillow",
+   "set": "bedroom",
+   "what": "phone drops onto the takiya"
+  },
+  {
+   "t": 11.05,
+   "shot": "face",
+   "set": "bedroom",
+   "what": "closed razai lump, face pops out on \"bahar\""
+  },
+  {
+   "t": 12.6,
+   "shot": "talk",
+   "set": "bedroom",
+   "what": "he talks: AAJ KYA HUA / KYA SOCHA"
+  },
+  {
+   "t": 14.34,
+   "shot": "screen",
+   "set": "bedroom",
+   "what": "the phone records him"
+  },
+  {
+   "t": 15.48,
+   "shot": "stuck",
+   "set": "bedroom",
+   "what": "umm... with a loading ring"
+  },
+  {
+   "t": 16.58,
+   "shot": "teeth",
+   "set": "bedroom",
+   "what": "chattering teeth plus a wind-up teeth toy"
+  },
+  {
+   "t": 17.7,
+   "shot": "chalega",
+   "set": "bedroom",
+   "what": "green CHALEGA! tick"
+  },
+  {
+   "t": 18.62,
+   "shot": "import",
+   "set": "tent",
+   "what": "inside the razai tent: raw clip flies into the ShifuCut home screen"
+  },
+  {
+   "t": 20.7,
+   "shot": "edit1",
+   "set": "tent",
+   "what": "editor: pauses snip out on \"katenge\""
+  },
+  {
+   "t": 22.18,
+   "shot": "edit2",
+   "set": "tent",
+   "what": "UMM and AAH fly off"
+  },
+  {
+   "t": 24.05,
+   "shot": "hookFly",
+   "set": "tent",
+   "what": "gold HOOK clip flies to the front: RAZAI CHHODNE KA MANN NAHI"
+  },
+  {
+   "t": 26.1,
+   "shot": "caps",
+   "set": "tent",
+   "what": "Edit captions panel"
+  },
+  {
+   "t": 27.3,
+   "shot": "chai",
+   "set": "bedroom",
+   "what": "steaming chai close-up"
+  },
+  {
+   "t": 28.45,
+   "shot": "posted",
+   "set": "bedroom",
+   "what": "phone: Posted, chai still steaming"
+  },
+  {
+   "t": 29.95,
+   "shot": "sip",
+   "set": "bedroom",
+   "what": "smug sip"
+  },
+  {
+   "t": 30.5,
+   "shot": "content",
+   "set": "bedroom",
+   "what": "BAHAANA ice slab shatters, CONTENT board"
+  },
+  {
+   "t": 33.1,
+   "shot": "dost",
+   "set": "bedroom",
+   "what": "friend in a blue razai hops in, @razai_wala_dost"
+  },
+  {
+   "t": 35.33,
+   "shot": "end",
+   "set": "bedroom",
+   "what": "Comment RAZAI end card, both friends"
+  }
+ ]
+}
