@@ -1,0 +1,572 @@
+[
+ {
+  "text": "Christmas",
+  "start": 0.08,
+  "end": 0.48
+ },
+ {
+  "text": "khatam",
+  "start": 0.52,
+  "end": 0.8
+ },
+ {
+  "text": "ho",
+  "start": 0.84,
+  "end": 0.92
+ },
+ {
+  "text": "gaya,",
+  "start": 0.96,
+  "end": 1.44
+ },
+ {
+  "text": "par",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "text": "phone",
+  "start": 1.76,
+  "end": 2
+ },
+ {
+  "text": "mein",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "text": "abhi",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "text": "bhi",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "text": "do",
+  "start": 3.08,
+  "end": 3.2
+ },
+ {
+  "text": "sau",
+  "start": 3.28,
+  "end": 3.413
+ },
+ {
+  "text": "clips",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "text": "pade",
+  "start": 3.76,
+  "end": 3.96
+ },
+ {
+  "text": "hain.",
+  "start": 4,
+  "end": 4.56
+ },
+ {
+  "text": "Tree",
+  "start": 4.6,
+  "end": 4.8
+ },
+ {
+  "text": "sajaate",
+  "start": 4.88,
+  "end": 5.28
+ },
+ {
+  "text": "hue,",
+  "start": 5.36,
+  "end": 5.76
+ },
+ {
+  "text": "cake",
+  "start": 5.8,
+  "end": 6
+ },
+ {
+  "text": "kaatte",
+  "start": 6.08,
+  "end": 6.44
+ },
+ {
+  "text": "hue,",
+  "start": 6.48,
+  "end": 6.96
+ },
+ {
+  "text": "cousins",
+  "start": 7.04,
+  "end": 7.4
+ },
+ {
+  "text": "ka",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "text": "bekaar",
+  "start": 7.68,
+  "end": 8.08
+ },
+ {
+  "text": "dance.",
+  "start": 8.16,
+  "end": 8.8
+ },
+ {
+  "text": "Aur",
+  "start": 8.88,
+  "end": 8.96
+ },
+ {
+  "text": "post?",
+  "start": 9.04,
+  "end": 9.68
+ },
+ {
+  "text": "Ek",
+  "start": 9.76,
+  "end": 9.92
+ },
+ {
+  "text": "bhi",
+  "start": 9.96,
+  "end": 10.04
+ },
+ {
+  "text": "nahi.",
+  "start": 10.08,
+  "end": 10.64
+ },
+ {
+  "text": "Kyunki",
+  "start": 10.66,
+  "end": 10.96
+ },
+ {
+  "text": "edit",
+  "start": 11,
+  "end": 11.28
+ },
+ {
+  "text": "karna",
+  "start": 11.32,
+  "end": 11.56
+ },
+ {
+  "text": "hai,",
+  "start": 11.6,
+  "end": 11.92
+ },
+ {
+  "text": "aur",
+  "start": 12,
+  "end": 12.16
+ },
+ {
+  "text": "edit",
+  "start": 12.2,
+  "end": 12.4
+ },
+ {
+  "text": "ke",
+  "start": 12.48,
+  "end": 12.56
+ },
+ {
+  "text": "naam",
+  "start": 12.6,
+  "end": 12.8
+ },
+ {
+  "text": "pe",
+  "start": 12.88,
+  "end": 13.2
+ },
+ {
+  "text": "neend",
+  "start": 13.24,
+  "end": 13.44
+ },
+ {
+  "text": "aa",
+  "start": 13.52,
+  "end": 13.56
+ },
+ {
+  "text": "jaati",
+  "start": 13.6,
+  "end": 13.88
+ },
+ {
+  "text": "hai.",
+  "start": 13.92,
+  "end": 14.48
+ },
+ {
+  "text": "Toh",
+  "start": 14.533,
+  "end": 14.64
+ },
+ {
+  "text": "aaj",
+  "start": 14.72,
+  "end": 14.88
+ },
+ {
+  "text": "raat",
+  "start": 14.96,
+  "end": 15.12
+ },
+ {
+  "text": "ek",
+  "start": 15.2,
+  "end": 15.307
+ },
+ {
+  "text": "kaam",
+  "start": 15.333,
+  "end": 15.48
+ },
+ {
+  "text": "karo.",
+  "start": 15.52,
+  "end": 16.16
+ },
+ {
+  "text": "Sabse",
+  "start": 16.24,
+  "end": 16.56
+ },
+ {
+  "text": "achhe",
+  "start": 16.64,
+  "end": 16.96
+ },
+ {
+  "text": "paanch",
+  "start": 17,
+  "end": 17.2
+ },
+ {
+  "text": "clips",
+  "start": 17.28,
+  "end": 17.52
+ },
+ {
+  "text": "chuno.",
+  "start": 17.56,
+  "end": 18.16
+ },
+ {
+  "text": "Har",
+  "start": 18.2,
+  "end": 18.32
+ },
+ {
+  "text": "ek",
+  "start": 18.36,
+  "end": 18.48
+ },
+ {
+  "text": "ke",
+  "start": 18.533,
+  "end": 18.64
+ },
+ {
+  "text": "saath",
+  "start": 18.68,
+  "end": 18.96
+ },
+ {
+  "text": "das",
+  "start": 19,
+  "end": 19.12
+ },
+ {
+  "text": "second",
+  "start": 19.2,
+  "end": 19.44
+ },
+ {
+  "text": "bolo,",
+  "start": 19.52,
+  "end": 20
+ },
+ {
+  "text": "us",
+  "start": 20.04,
+  "end": 20.24
+ },
+ {
+  "text": "pal",
+  "start": 20.28,
+  "end": 20.4
+ },
+ {
+  "text": "mein",
+  "start": 20.427,
+  "end": 20.64
+ },
+ {
+  "text": "kya",
+  "start": 20.68,
+  "end": 20.84
+ },
+ {
+  "text": "hua",
+  "start": 20.88,
+  "end": 21.04
+ },
+ {
+  "text": "tha.",
+  "start": 21.12,
+  "end": 21.6
+ },
+ {
+  "text": "Atke,",
+  "start": 21.64,
+  "end": 22.32
+ },
+ {
+  "text": "hanse,",
+  "start": 22.36,
+  "end": 22.96
+ },
+ {
+  "text": "ruk",
+  "start": 23,
+  "end": 23.12
+ },
+ {
+  "text": "gaye?",
+  "start": 23.2,
+  "end": 23.68
+ },
+ {
+  "text": "Chalega.",
+  "start": 23.76,
+  "end": 24.48
+ },
+ {
+  "text": "Ab",
+  "start": 24.52,
+  "end": 24.72
+ },
+ {
+  "text": "sab",
+  "start": 24.76,
+  "end": 24.96
+ },
+ {
+  "text": "ShifuCut",
+  "start": 25.04,
+  "end": 25.44
+ },
+ {
+  "text": "pe",
+  "start": 25.52,
+  "end": 25.6
+ },
+ {
+  "text": "daalo.",
+  "start": 25.64,
+  "end": 26.32
+ },
+ {
+  "text": "Lambe",
+  "start": 26.4,
+  "end": 26.72
+ },
+ {
+  "text": "pause",
+  "start": 26.8,
+  "end": 27.227
+ },
+ {
+  "text": "aur",
+  "start": 27.28,
+  "end": 27.56
+ },
+ {
+  "text": "umm",
+  "start": 27.68,
+  "end": 28.08
+ },
+ {
+  "text": "gayab,",
+  "start": 28.48,
+  "end": 29.2
+ },
+ {
+  "text": "sabse",
+  "start": 29.28,
+  "end": 29.68
+ },
+ {
+  "text": "mazedaar",
+  "start": 29.76,
+  "end": 30.16
+ },
+ {
+  "text": "line",
+  "start": 30.24,
+  "end": 30.48
+ },
+ {
+  "text": "sabse",
+  "start": 30.64,
+  "end": 30.96
+ },
+ {
+  "text": "aage,",
+  "start": 31.04,
+  "end": 31.52
+ },
+ {
+  "text": "captions",
+  "start": 31.56,
+  "end": 32.08
+ },
+ {
+  "text": "khud.",
+  "start": 32.24,
+  "end": 32.88
+ },
+ {
+  "text": "Naye",
+  "start": 32.92,
+  "end": 33.12
+ },
+ {
+  "text": "saal",
+  "start": 33.16,
+  "end": 33.32
+ },
+ {
+  "text": "se",
+  "start": 33.36,
+  "end": 33.52
+ },
+ {
+  "text": "pehle,",
+  "start": 33.56,
+  "end": 34.08
+ },
+ {
+  "text": "Christmas",
+  "start": 34.107,
+  "end": 34.48
+ },
+ {
+  "text": "ki",
+  "start": 34.56,
+  "end": 34.64
+ },
+ {
+  "text": "reel",
+  "start": 34.68,
+  "end": 34.88
+ },
+ {
+  "text": "live.",
+  "start": 35.04,
+  "end": 35.68
+ },
+ {
+  "text": "Yaadein",
+  "start": 35.76,
+  "end": 36.16
+ },
+ {
+  "text": "phone",
+  "start": 36.24,
+  "end": 36.48
+ },
+ {
+  "text": "mein",
+  "start": 36.507,
+  "end": 36.6
+ },
+ {
+  "text": "band",
+  "start": 36.64,
+  "end": 36.8
+ },
+ {
+  "text": "rakhne",
+  "start": 36.84,
+  "end": 37.04
+ },
+ {
+  "text": "ke",
+  "start": 37.12,
+  "end": 37.173
+ },
+ {
+  "text": "liye",
+  "start": 37.2,
+  "end": 37.28
+ },
+ {
+  "text": "nahi",
+  "start": 37.32,
+  "end": 37.48
+ },
+ {
+  "text": "hoti.",
+  "start": 37.52,
+  "end": 38.24
+ },
+ {
+  "text": "Yeh",
+  "start": 38.32,
+  "end": 38.4
+ },
+ {
+  "text": "video",
+  "start": 38.44,
+  "end": 38.72
+ },
+ {
+  "text": "save",
+  "start": 38.8,
+  "end": 39.04
+ },
+ {
+  "text": "karo,",
+  "start": 39.08,
+  "end": 39.52
+ },
+ {
+  "text": "aur",
+  "start": 39.56,
+  "end": 39.68
+ },
+ {
+  "text": "comment",
+  "start": 39.72,
+  "end": 40
+ },
+ {
+  "text": "mein",
+  "start": 40.08,
+  "end": 40.4
+ },
+ {
+  "text": "XMAS",
+  "start": 40.56,
+  "end": 40.8
+ },
+ {
+  "text": "likho.",
+  "start": 40.88,
+  "end": 41.134
+ }
+]

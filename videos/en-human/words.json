@@ -1,0 +1,607 @@
+[
+ {
+  "text": "Scroll",
+  "start": 0.24,
+  "end": 0.56
+ },
+ {
+  "text": "your",
+  "start": 0.64,
+  "end": 0.72
+ },
+ {
+  "text": "feed",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "text": "tonight",
+  "start": 1.04,
+  "end": 1.44
+ },
+ {
+  "text": "and",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "text": "count",
+  "start": 1.68,
+  "end": 1.92
+ },
+ {
+  "text": "the",
+  "start": 2.04,
+  "end": 2.16
+ },
+ {
+  "text": "real",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "text": "people.",
+  "start": 2.84,
+  "end": 3.253
+ },
+ {
+  "text": "That",
+  "start": 3.307,
+  "end": 3.36
+ },
+ {
+  "text": "perfect",
+  "start": 3.44,
+  "end": 3.76
+ },
+ {
+  "text": "face?",
+  "start": 3.84,
+  "end": 4.44
+ },
+ {
+  "text": "Generated.",
+  "start": 4.48,
+  "end": 5.413
+ },
+ {
+  "text": "That",
+  "start": 5.467,
+  "end": 5.52
+ },
+ {
+  "text": "flawless",
+  "start": 5.6,
+  "end": 6
+ },
+ {
+  "text": "voice?",
+  "start": 6.32,
+  "end": 6.68
+ },
+ {
+  "text": "Synthetic.",
+  "start": 6.72,
+  "end": 7.84
+ },
+ {
+  "text": "Platforms",
+  "start": 8,
+  "end": 8.16
+ },
+ {
+  "text": "are",
+  "start": 8.24,
+  "end": 8.32
+ },
+ {
+  "text": "pulling",
+  "start": 8.4,
+  "end": 8.64
+ },
+ {
+  "text": "money",
+  "start": 8.76,
+  "end": 8.88
+ },
+ {
+  "text": "from",
+  "start": 8.96,
+  "end": 9.2
+ },
+ {
+  "text": "fake,",
+  "start": 9.28,
+  "end": 9.6
+ },
+ {
+  "text": "mass-produced",
+  "start": 9.68,
+  "end": 10.32
+ },
+ {
+  "text": "videos,",
+  "start": 10.56,
+  "end": 11.04
+ },
+ {
+  "text": "and",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "text": "brands",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "text": "keep",
+  "start": 11.6,
+  "end": 11.76
+ },
+ {
+  "text": "asking",
+  "start": 11.84,
+  "end": 12.16
+ },
+ {
+  "text": "one",
+  "start": 12.24,
+  "end": 12.4
+ },
+ {
+  "text": "question:",
+  "start": 12.48,
+  "end": 13.28
+ },
+ {
+  "text": "is",
+  "start": 13.36,
+  "end": 13.44
+ },
+ {
+  "text": "this",
+  "start": 13.52,
+  "end": 13.6
+ },
+ {
+  "text": "a",
+  "start": 13.68,
+  "end": 13.84
+ },
+ {
+  "text": "human?",
+  "start": 14.04,
+  "end": 14.72
+ },
+ {
+  "text": "Meet",
+  "start": 14.8,
+  "end": 14.96
+ },
+ {
+  "text": "Priya.",
+  "start": 15.04,
+  "end": 15.84
+ },
+ {
+  "text": "Shaky",
+  "start": 15.92,
+  "end": 16.24
+ },
+ {
+  "text": "phone,",
+  "start": 16.32,
+  "end": 16.88
+ },
+ {
+  "text": "messy",
+  "start": 17,
+  "end": 17.2
+ },
+ {
+  "text": "kitchen,",
+  "start": 17.28,
+  "end": 17.92
+ },
+ {
+  "text": "real",
+  "start": 18,
+  "end": 18.24
+ },
+ {
+  "text": "voice.",
+  "start": 18.32,
+  "end": 19.12
+ },
+ {
+  "text": "She",
+  "start": 19.2,
+  "end": 19.28
+ },
+ {
+  "text": "talks",
+  "start": 19.36,
+  "end": 19.56
+ },
+ {
+  "text": "about",
+  "start": 19.6,
+  "end": 19.76
+ },
+ {
+  "text": "her",
+  "start": 19.84,
+  "end": 19.92
+ },
+ {
+  "text": "grandmother's",
+  "start": 20.04,
+  "end": 20.48
+ },
+ {
+  "text": "recipe",
+  "start": 20.72,
+  "end": 20.96
+ },
+ {
+  "text": "and",
+  "start": 21.08,
+  "end": 21.2
+ },
+ {
+  "text": "stumbles",
+  "start": 21.28,
+  "end": 21.68
+ },
+ {
+  "text": "twice.",
+  "start": 21.76,
+  "end": 22.56
+ },
+ {
+  "text": "Her",
+  "start": 22.64,
+  "end": 22.72
+ },
+ {
+  "text": "video",
+  "start": 22.88,
+  "end": 23.04
+ },
+ {
+  "text": "had",
+  "start": 23.12,
+  "end": 23.2
+ },
+ {
+  "text": "something",
+  "start": 23.4,
+  "end": 23.6
+ },
+ {
+  "text": "no",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "text": "machine",
+  "start": 24.04,
+  "end": 24.24
+ },
+ {
+  "text": "could",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "text": "fake.",
+  "start": 24.64,
+  "end": 25.2
+ },
+ {
+  "text": "It",
+  "start": 25.24,
+  "end": 25.28
+ },
+ {
+  "text": "was",
+  "start": 25.36,
+  "end": 25.6
+ },
+ {
+  "text": "true.",
+  "start": 25.96,
+  "end": 26.373
+ },
+ {
+  "text": "She",
+  "start": 26.427,
+  "end": 26.48
+ },
+ {
+  "text": "dropped",
+  "start": 26.56,
+  "end": 26.8
+ },
+ {
+  "text": "the",
+  "start": 26.84,
+  "end": 26.88
+ },
+ {
+  "text": "raw",
+  "start": 27,
+  "end": 27.12
+ },
+ {
+  "text": "clip",
+  "start": 27.24,
+  "end": 27.36
+ },
+ {
+  "text": "into",
+  "start": 27.44,
+  "end": 27.68
+ },
+ {
+  "text": "ShifuCut.",
+  "start": 27.72,
+  "end": 28.64
+ },
+ {
+  "text": "It",
+  "start": 28.68,
+  "end": 28.72
+ },
+ {
+  "text": "didn't",
+  "start": 28.8,
+  "end": 29.04
+ },
+ {
+  "text": "change",
+  "start": 29.16,
+  "end": 29.28
+ },
+ {
+  "text": "her",
+  "start": 29.36,
+  "end": 29.44
+ },
+ {
+  "text": "face",
+  "start": 29.6,
+  "end": 29.76
+ },
+ {
+  "text": "or",
+  "start": 29.84,
+  "end": 30
+ },
+ {
+  "text": "her",
+  "start": 30.08,
+  "end": 30.16
+ },
+ {
+  "text": "voice.",
+  "start": 30.36,
+  "end": 30.8
+ },
+ {
+  "text": "It",
+  "start": 30.84,
+  "end": 30.88
+ },
+ {
+  "text": "just",
+  "start": 30.96,
+  "end": 31.12
+ },
+ {
+  "text": "cut",
+  "start": 31.2,
+  "end": 31.28
+ },
+ {
+  "text": "the",
+  "start": 31.36,
+  "end": 31.44
+ },
+ {
+  "text": "ums,",
+  "start": 31.52,
+  "end": 32
+ },
+ {
+  "text": "the",
+  "start": 32.08,
+  "end": 32.16
+ },
+ {
+  "text": "long",
+  "start": 32.32,
+  "end": 32.48
+ },
+ {
+  "text": "pauses",
+  "start": 32.56,
+  "end": 32.96
+ },
+ {
+  "text": "and",
+  "start": 33,
+  "end": 33.04
+ },
+ {
+  "text": "the",
+  "start": 33.12,
+  "end": 33.2
+ },
+ {
+  "text": "restarts,",
+  "start": 33.44,
+  "end": 34.027
+ },
+ {
+  "text": "put",
+  "start": 34.053,
+  "end": 34.08
+ },
+ {
+  "text": "her",
+  "start": 34.16,
+  "end": 34.32
+ },
+ {
+  "text": "best",
+  "start": 34.44,
+  "end": 34.56
+ },
+ {
+  "text": "line",
+  "start": 34.68,
+  "end": 34.8
+ },
+ {
+  "text": "first",
+  "start": 34.88,
+  "end": 35.28
+ },
+ {
+  "text": "and",
+  "start": 35.36,
+  "end": 35.44
+ },
+ {
+  "text": "added",
+  "start": 35.52,
+  "end": 35.76
+ },
+ {
+  "text": "captions.",
+  "start": 35.92,
+  "end": 36.72
+ },
+ {
+  "text": "Her",
+  "start": 36.84,
+  "end": 36.96
+ },
+ {
+  "text": "face.",
+  "start": 37.28,
+  "end": 37.68
+ },
+ {
+  "text": "Her",
+  "start": 37.76,
+  "end": 37.84
+ },
+ {
+  "text": "voice.",
+  "start": 38.16,
+  "end": 38.56
+ },
+ {
+  "text": "Her",
+  "start": 38.64,
+  "end": 38.72
+ },
+ {
+  "text": "story.",
+  "start": 38.8,
+  "end": 39.56
+ },
+ {
+  "text": "Minus",
+  "start": 39.6,
+  "end": 39.84
+ },
+ {
+  "text": "the",
+  "start": 39.92,
+  "end": 40
+ },
+ {
+  "text": "editing.",
+  "start": 40.36,
+  "end": 40.747
+ },
+ {
+  "text": "In",
+  "start": 40.773,
+  "end": 40.8
+ },
+ {
+  "text": "a",
+  "start": 40.96,
+  "end": 41.067
+ },
+ {
+  "text": "feed",
+  "start": 41.173,
+  "end": 41.28
+ },
+ {
+  "text": "full",
+  "start": 41.36,
+  "end": 41.44
+ },
+ {
+  "text": "of",
+  "start": 41.52,
+  "end": 41.6
+ },
+ {
+  "text": "fakes,",
+  "start": 41.64,
+  "end": 42.28
+ },
+ {
+  "text": "real",
+  "start": 42.32,
+  "end": 42.64
+ },
+ {
+  "text": "wins.",
+  "start": 43,
+  "end": 43.4
+ },
+ {
+  "text": "If",
+  "start": 43.44,
+  "end": 43.52
+ },
+ {
+  "text": "you're",
+  "start": 43.6,
+  "end": 43.68
+ },
+ {
+  "text": "a",
+  "start": 43.84,
+  "end": 43.92
+ },
+ {
+  "text": "real",
+  "start": 44,
+  "end": 44.08
+ },
+ {
+  "text": "human,",
+  "start": 44.36,
+  "end": 44.773
+ },
+ {
+  "text": "comment",
+  "start": 44.907,
+  "end": 45.04
+ },
+ {
+  "text": "HUMAN.",
+  "start": 45.12,
+  "end": 45.426
+ }
+]
