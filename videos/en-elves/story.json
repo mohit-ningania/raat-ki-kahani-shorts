@@ -1,0 +1,176 @@
+{
+ "title": "Santa's 47 takes",
+ "keyword": "A or B",
+ "duration": 48.4,
+ "style": "icy blue aurora night outside, amber timber workshop inside",
+ "beats": [
+  {
+   "t": 0.0,
+   "shot": "snore",
+   "set": "pole",
+   "what": "Santa snores in the parked sleigh under the aurora"
+  },
+  {
+   "t": 1.5,
+   "shot": "northpole",
+   "set": "pole",
+   "what": "crane down to the glowing workshop"
+  },
+  {
+   "t": 2.55,
+   "shot": "list",
+   "set": "shop",
+   "what": "head elf and the TO DO scroll, push in on THANK-YOU VIDEO"
+  },
+  {
+   "t": 5.45,
+   "shot": "everyelf",
+   "set": "shop",
+   "what": "tracking past four elves with cameras, flashes"
+  },
+  {
+   "t": 7.5,
+   "shot": "toy",
+   "set": "shop",
+   "what": "toy testing: jack-in-the-box scares the elf"
+  },
+  {
+   "t": 8.5,
+   "shot": "deer",
+   "set": "pole",
+   "what": "reindeer practice jump, elf filming"
+  },
+  {
+   "t": 9.6,
+   "shot": "speech",
+   "set": "shop",
+   "what": "Santa's speech on the stage"
+  },
+  {
+   "t": 10.95,
+   "shot": "takes",
+   "set": "shop",
+   "what": "take counter runs to TAKE 47"
+  },
+  {
+   "t": 12.28,
+   "shot": "crew",
+   "set": "shop",
+   "what": "tired crew, Santa still cheerful"
+  },
+  {
+   "t": 13.1,
+   "shot": "mountain",
+   "set": "shop",
+   "what": "pull back to a mountain of film reels, 6 HOURS"
+  },
+  {
+   "t": 14.62,
+   "shot": "world",
+   "set": "shop",
+   "what": "the world, bored, scrolling; yawns at 30 SECONDS"
+  },
+  {
+   "t": 17.3,
+   "shot": "byhand",
+   "set": "shop",
+   "what": "head elf cuts film with scissors"
+  },
+  {
+   "t": 19.7,
+   "shot": "midnight",
+   "set": "shop",
+   "what": "clock runs to midnight, 00:11 of 6:00:00"
+  },
+  {
+   "t": 21.9,
+   "shot": "cried",
+   "set": "shop",
+   "what": "crying close-up, CRIED x1, x2"
+  },
+  {
+   "t": 23.55,
+   "shot": "whisper",
+   "set": "shop",
+   "what": "youngest elf pops up and whispers"
+  },
+  {
+   "t": 25.42,
+   "shot": "holdup",
+   "set": "shop",
+   "what": "youngest elf holds up the phone"
+  },
+  {
+   "t": 26.15,
+   "shot": "dropin",
+   "set": "pole",
+   "what": "giant ShifuCut phone in the snow, reels fly in (home)"
+  },
+  {
+   "t": 27.4,
+   "shot": "ums",
+   "set": "pole",
+   "what": "editor: UM labels pop off"
+  },
+  {
+   "t": 28.85,
+   "shot": "pauses",
+   "set": "pole",
+   "what": "timeline close-up: PAUSE labels pop off"
+  },
+  {
+   "t": 30.42,
+   "shot": "front",
+   "set": "pole",
+   "what": "gold hook clip flies to the front: EVERY GIFT STARTS WITH SOMEONE"
+  },
+  {
+   "t": 32.72,
+   "shot": "bestline",
+   "set": "shop",
+   "what": "Santa by the fire with a wooden horse"
+  },
+  {
+   "t": 34.34,
+   "shot": "cared",
+   "set": "shop",
+   "what": "youngest elf working carefully on the horse, Santa watching"
+  },
+  {
+   "t": 36.35,
+   "shot": "captions",
+   "set": "pole",
+   "what": "captions screen"
+  },
+  {
+   "t": 37.65,
+   "shot": "posted",
+   "set": "pole",
+   "what": "dawn, POSTED, reindeer asleep and then awake"
+  },
+  {
+   "t": 40.02,
+   "shot": "whatnext",
+   "set": "shop",
+   "what": "three elves ask what next"
+  },
+  {
+   "t": 42.42,
+   "shot": "A",
+   "set": "pole",
+   "what": "A: sleigh crash"
+  },
+  {
+   "t": 44.42,
+   "shot": "B",
+   "set": "shop",
+   "what": "B: Santa's first reel, ring light"
+  },
+  {
+   "t": 46.72,
+   "shot": "end",
+   "set": "shop",
+   "what": "Comment A or B end card"
+  }
+ ]
+}
