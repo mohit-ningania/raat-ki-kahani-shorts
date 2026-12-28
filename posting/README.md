@@ -40,7 +40,7 @@ Fields filled in as posting happens:
 
 Windsor.ai free plan: 1 YouTube upload per day for the whole team (both channels), resetting at 08:00Z (13:30 IST). The user chose to keep the free plan for now: upload ONE video per day, at the first slot after 08:00Z. Take the oldest not-yet-uploaded entry, alternating between Hinglish (`schedule.json`, channel 146370) and English (`schedule_en.json`, channel 177625); `yt_queue_last` below records which series went last. Instagram is unaffected and posts on schedule. Making an already-uploaded video public (`update_video_details`) is not an upload and can be done any time.
 
-yt_queue_last: hinglish (MUMMY, 2026-12-27)
+yt_queue_last: english (en-elves, 2026-12-28)
 
 Year-end batch (added 2026-12-27): seasonal videos jump the YouTube queue, because in oldest-first order they would go up weeks late. Until 2027-01-02 the daily upload is: Dec 28 `en-elves`, Dec 29 `saal-ka-recap`, Dec 30 `en-wrapped`, Dec 31 `ikattis-december` (its own task), Jan 1 `en-day-one`. After that, back to alternating oldest-first (next English: `en-loop`, next Hinglish: the oldest entry without a `youtube_id`). A seasonal video whose day is missed goes back into the normal queue.
 
