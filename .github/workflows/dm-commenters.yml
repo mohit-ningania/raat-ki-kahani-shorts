@@ -1,0 +1,29 @@
+name: DM commenters
+# Sends the App Store link by DM to people who comment on our reels. Posts no reels. See posting/ig_dm.py.
+on:
+  schedule:
+    - cron: "9,24,39,54 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: post-instagram
+  cancel-in-progress: false
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: posting
+          filter: blob:none
+      - name: Send the link to new commenters
+        env:
+          IG_TOKEN_HINGLISH: ${{ secrets.IG_TOKEN_HINGLISH }}
+          IG_TOKEN_ENGLISH: ${{ secrets.IG_TOKEN_ENGLISH }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 posting/ig_dm.py
