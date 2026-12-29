@@ -1,5 +1,7 @@
 # Posting schedule
 
+**Since 2026-12-29 the user runs posting from T3 Code.** The scheduled tasks of the Claude cloud session are switched off, and the timer of `.github/workflows/post-instagram.yml` is removed. What is already live is recorded in `schedule.json` and `schedule_en.json`: an entry with an `instagram_media_id` is on Instagram, one with a `youtube_id` is on YouTube. Skip those, and record new posts the same way, to avoid duplicates.
+
 Two series, two sets of accounts. Never cross them.
 
 | File | Series | Instagram | YouTube |

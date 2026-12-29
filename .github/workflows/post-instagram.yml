@@ -1,8 +1,9 @@
 name: Post to Instagram
 # Posts due reels to both Instagram accounts. See posting/README.md.
 on:
-  schedule:
-    - cron: "4,19,34,49 * * * *"
+  # Timer removed 2026-12-29: the user posts from T3 Code. To run this on its own again, add back:
+  # schedule:
+  #   - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
     inputs:
       check_only:
