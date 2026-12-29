@@ -75,3 +75,5 @@ Repository secrets: `IG_TOKEN_HINGLISH` (@socialshifuu) and `IG_TOKEN_ENGLISH` (
 5. Year-end batch: its Instagram slots (Dec 28 to Jan 2) already have their own scheduled tasks, so those runs schedule nothing. Only the daily 08:23Z run schedules the next daily 08:23Z run. Otherwise, schedule the next slot: a one-time scheduled task (send_later) at the earliest future `post_at_utc` among unposted entries of BOTH files (entries are not always in time order after rescheduling), with the same short prompt. Skip this if the next entry is the 2027 one, which has its own task.
 
 If a post fails, report the error, retry once at most, and still schedule the next slot.
+
+Results are compared every week by a second scheduled task: see [`LEARN.md`](LEARN.md).
