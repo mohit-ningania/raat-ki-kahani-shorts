@@ -2,6 +2,8 @@
 
 **Since 2026-12-29 the user runs posting from T3 Code.** The scheduled tasks of the Claude cloud session are switched off, and the timer of `.github/workflows/post-instagram.yml` is removed. What is already live is recorded in `schedule.json` and `schedule_en.json`: an entry with an `instagram_media_id` is on Instagram, one with a `youtube_id` is on YouTube. Skip those, and record new posts the same way, to avoid duplicates.
 
+**How it runs now:** a T3 Code scheduled task on the user's Mac runs every 15 minutes and follows [`RUN.md`](RUN.md). `due.py` decides what is due, `rec.py` records it. Each post is claimed (`ig_attempt_at` / `yt_attempt_at`) and pushed before it goes out, so a timeout can never cause a second post. The older routine below is background only; where it differs, `RUN.md` wins.
+
 Two series, two sets of accounts. Never cross them.
 
 | File | Series | Instagram | YouTube |

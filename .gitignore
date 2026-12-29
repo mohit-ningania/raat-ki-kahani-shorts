@@ -10,3 +10,4 @@ videos/*/out/review/
 videos/*/out/*.jpg
 tools/queue.txt
 .DS_Store
+posting/local/
