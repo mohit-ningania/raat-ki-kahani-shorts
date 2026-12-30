@@ -427,13 +427,14 @@
     "instagram_account": "17841480890927520",
     "youtube_account": "177625",
     "instagram_media_id": "18156702085514735",
-    "youtube_id": null,
-    "youtube_status": "not uploaded",
+    "youtube_id": "8ayO1fvm3iQ",
+    "youtube_status": "public",
     "ig_link_comment_id": "18068243279567909",
     "posted_at_utc": "2026-12-29T16:20:06Z",
     "time_window_ist": "21-22",
     "ig_attempt_at": "2026-12-29T16:18:38Z",
-    "yt_attempt_at": "2026-12-30T08:57:20Z"
+    "yt_attempt_at": "2026-12-30T08:57:20Z",
+    "youtube_uploaded_at": "2026-12-30T08:57:48Z"
   },
   {
     "slug": "en-human",
