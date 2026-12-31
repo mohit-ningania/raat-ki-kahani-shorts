@@ -22,8 +22,8 @@ Mohit pre-approved every post in the schedule files and the comment reply below.
 - Instagram: `get_data` connector instagram, date_preset last_30dT, fields account_id, media_id, comment_id, comment_parent_id, comment_username, comment_text, comment_timestamp.
 - Skip: our own comments (@shifukikahani, @shifuCutkikahani, the "Stories with Solutions" channel, shifucutkikahani, socialshifuu, proostoryy, storybyshifu, anything that already carries our link), replies (parent id set), comments that already have our reply, a second comment by the same person on the same video, and insults or obvious spam.
 - Pass the rest to `python3 posting/due.py unseen ID...`. For each id it prints, run `python3 posting/due.py seen ID` first, then reply once. At most 10 replies per run.
-- The text, exactly: `Hey, Thanks for the comment. Here’s the link: https://apps.apple.com/in/app/shifucut-ai-video-editor/id6845928763`
-- YouTube: `youtube_reply_to_comment` (accounts 146370 Hinglish, 177625 English). Instagram: `instagram_reply_to_comment` (accounts 17841469243232191, 17841480890927520), a public reply. Skip a series on Instagram once `posting/ig_dms.json` says `active: true` for it: those commenters get a DM from `.github/workflows/dm-commenters.yml` instead.
+- YouTube text, exactly: `Hey, Thanks for the comment. Here’s the link: https://apps.apple.com/in/app/shifucut-ai-video-editor/id6845928763` with `youtube_reply_to_comment` (accounts 146370 Hinglish, 177625 English). YouTube has no DMs, so the link stays in the reply.
+- Instagram text, exactly, with no link: `Hey, Thanks for the comment, the link has been sent to your DM✨` with `instagram_reply_to_comment` (accounts 17841469243232191 Hinglish, 17841480890927520 English). Zorcha sends the DM itself on both pages (live since 2026-12-30T13:50Z). Skip Instagram comments older than that: they got no DM, so this text would be untrue.
 - Finish with `python3 posting/due.py comments-done`.
 
 Never report a post as live without a returned media or video id. Never change captions, titles or videos. Never put tokens or commenters' names in this repo: it is public.
