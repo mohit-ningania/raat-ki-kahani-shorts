@@ -834,7 +834,8 @@
     "youtube_status": "not uploaded",
     "ig_link_comment_id": null,
     "posted_at_utc": null,
-    "time_window_ist": "11-12"
+    "time_window_ist": "11-12",
+    "ig_attempt_at": "2027-01-01T13:14:42Z"
   },
   {
     "slug": "trend-race",
